@@ -80,9 +80,34 @@ def basis_proxy():
 def structural_proxies(data):
     groups={"PRIVATE_CREDIT":["DRTSCILM","DRTSCIS","DRALACBN","DRCCLACBS"],"MARKET_DEPTH":["SOFR","EFFR","WREPO","VIXCLS"]}
     return {k:{"status":"proxy_only","series":{i:data.get(i,{"status":"missing"}) for i in ids},"limitation":"Indirect stress context, not direct private credit defaults or Treasury order book depth"} for k,ids in groups.items()}
+def gpr():
+    import xlrd
+    from urllib.parse import urljoin
+    import re
+    page="https://www.matteoiacoviello.com/gpr.htm"
+    links=re.findall(r'href=["\']([^"\']*data_gpr_daily_recent[^"\']*\.xls)["\']',get(page),re.I)
+    url=urljoin(page,links[0]) if links else "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.xls"
+    with urllib.request.urlopen(url,timeout=40) as r: raw=r.read()
+    book=xlrd.open_workbook(file_contents=raw)
+    sheet=book.sheet_by_index(0)
+    for i in range(min(10,sheet.nrows)):
+        headers=[str(x).strip().lower() for x in sheet.row_values(i)]
+        if "gprd" in headers and ("date" in headers or "day" in headers): break
+    else: raise ValueError("GPR schema not recognized")
+    dc=headers.index("date" if "date" in headers else "day"); vc=headers.index("gprd")
+    rows=[]
+    for j in range(i+1,sheet.nrows):
+        d=sheet.cell_value(j,dc)
+        try:
+            if isinstance(d,(float,int)): d=xlrd.xldate_as_datetime(d,book.datemode).date().isoformat()
+            rows.append((str(d),sheet.cell_value(j,vc)))
+        except (ValueError,TypeError): continue
+    result=series(rows,"Caldara-Iacoviello daily GPR","index",14)
+    result.update(source_url=url,download_date=dt.date.today().isoformat(),release_frequency="weekly",revisable=True)
+    return result
 def collect_external():
     out={}
-    for key,fn in [("VIX9D",cboe),("OFR_FSI",ofr),("UST10Y_AUCTION_BTC",auction_best),("JGB30",lambda:jgb("30Y")),("JGB10_DAILY",lambda:jgb("10Y")),("GOLD",gold),("MOVE",move),("BASIS_PROXY",basis_proxy)]:
+    for key,fn in [("VIX9D",cboe),("OFR_FSI",ofr),("UST10Y_AUCTION_BTC",auction_best),("JGB30",lambda:jgb("30Y")),("JGB10_DAILY",lambda:jgb("10Y")),("GOLD",gold),("MOVE",move),("BASIS_PROXY",basis_proxy),("GPR",gpr)]:
         try: out[key]=fn()
         except Exception as e: out[key]={"status":"error","error":type(e).__name__,"http_status":getattr(e,"code",None),"source":key}
     return out
