@@ -1,6 +1,6 @@
 {
-  "run_id": "08ff9720-7c50-40cc-92bc-c7986587af2d",
-  "observed_at": "2026-12-06T13:23:49.768168+00:00",
+  "run_id": "becf7961-fcbf-4ea0-b038-7d4f443f7ace",
+  "observed_at": "2026-12-06T13:26:30.613746+00:00",
   "model": "v2.0",
   "baseline": 6.3,
   "baseline_date": "2026-11-18",
@@ -432,6 +432,56 @@
       "age_days": 2,
       "status": "ok",
       "source": "FRED"
+    },
+    "BAA10Y": {
+      "date": "2026-12-03",
+      "value": 1.52,
+      "previous_date": "2026-12-02",
+      "previous_value": 1.55,
+      "change": -0.030000000000000027,
+      "age_days": 3,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "AAA10Y": {
+      "date": "2026-12-03",
+      "value": 1.04,
+      "previous_date": "2026-12-02",
+      "previous_value": 1.07,
+      "change": -0.030000000000000027,
+      "age_days": 3,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "BAA": {
+      "date": "2026-11-01",
+      "value": 6.51,
+      "previous_date": "2026-10-01",
+      "previous_value": 6.59,
+      "change": -0.08000000000000007,
+      "age_days": 35,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "AAA": {
+      "date": "2026-11-01",
+      "value": 6.06,
+      "previous_date": "2026-10-01",
+      "previous_value": 6.12,
+      "change": -0.0600000000000005,
+      "age_days": 35,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "T10Y3M": {
+      "date": "2026-12-04",
+      "value": 0.67,
+      "previous_date": "2026-12-03",
+      "previous_value": 0.74,
+      "change": -0.06999999999999995,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
     }
   },
   "unimplemented": [
@@ -483,8 +533,8 @@
     "signals": []
   },
   "data_quality": {
-    "implemented_count": 42,
-    "fresh_count": 42,
+    "implemented_count": 47,
+    "fresh_count": 47,
     "missing_or_stale": [],
     "not_implemented": [
       "VIX9D",
@@ -513,7 +563,7 @@
       "No notification delivery"
     ]
   },
-  "previous_run_id": "cd16218b-4b1f-4196-b2c8-8b3e6cdc2a1b",
+  "previous_run_id": "08ff9720-7c50-40cc-92bc-c7986587af2d",
   "last_known_good": {
     "DGS2": {
       "date": "2026-12-03",
@@ -932,6 +982,56 @@
       "previous_value": 124.1034,
       "change": -0.11529999999999063,
       "age_days": 9,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "BAA10Y": {
+      "date": "2026-12-03",
+      "value": 1.52,
+      "previous_date": "2026-12-02",
+      "previous_value": 1.55,
+      "change": -0.030000000000000027,
+      "age_days": 3,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "AAA10Y": {
+      "date": "2026-12-03",
+      "value": 1.04,
+      "previous_date": "2026-12-02",
+      "previous_value": 1.07,
+      "change": -0.030000000000000027,
+      "age_days": 3,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "BAA": {
+      "date": "2026-11-01",
+      "value": 6.51,
+      "previous_date": "2026-10-01",
+      "previous_value": 6.59,
+      "change": -0.08000000000000007,
+      "age_days": 35,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "AAA": {
+      "date": "2026-11-01",
+      "value": 6.06,
+      "previous_date": "2026-10-01",
+      "previous_value": 6.12,
+      "change": -0.0600000000000005,
+      "age_days": 35,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "T10Y3M": {
+      "date": "2026-12-04",
+      "value": 0.67,
+      "previous_date": "2026-12-03",
+      "previous_value": 0.74,
+      "change": -0.06999999999999995,
+      "age_days": 2,
       "status": "ok",
       "source": "FRED"
     }
