@@ -1,6 +1,6 @@
 {
-  "run_id": "05acde09-1f94-4a79-8e74-ba748cb5c246",
-  "observed_at": "2026-12-06T13:29:43.883735+00:00",
+  "run_id": "4e81bde2-89e9-446e-b6a3-d4beb2352799",
+  "observed_at": "2026-12-06T13:33:25.883631+00:00",
   "model": "v2.0",
   "baseline": 6.3,
   "baseline_date": "2026-11-18",
@@ -502,6 +502,56 @@
       "age_days": 11,
       "status": "ok",
       "source": "FRED"
+    },
+    "NFCINONFINLEVERAGE": {
+      "date": "2026-11-27",
+      "value": -0.447,
+      "previous_date": "2026-11-20",
+      "previous_value": -0.451,
+      "change": 0.0040000000000000036,
+      "age_days": 9,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DRTSCIS": {
+      "date": "2026-10-01",
+      "value": 5.1,
+      "previous_date": "2026-07-01",
+      "previous_value": 1.8,
+      "change": 3.3,
+      "age_days": 66,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DRTSCLCC": {
+      "date": "2026-10-01",
+      "value": 4.0,
+      "previous_date": "2026-07-01",
+      "previous_value": 6.7,
+      "change": -2.7,
+      "age_days": 66,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "CORCCACBS": {
+      "date": "2026-07-01",
+      "value": 3.64,
+      "previous_date": "2026-04-01",
+      "previous_value": 3.82,
+      "change": -0.17999999999999972,
+      "age_days": 158,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DRCCLACBS": {
+      "date": "2026-07-01",
+      "value": 2.83,
+      "previous_date": "2026-04-01",
+      "previous_value": 2.85,
+      "change": -0.020000000000000018,
+      "age_days": 158,
+      "status": "ok",
+      "source": "FRED"
     }
   },
   "unimplemented": [
@@ -546,6 +596,41 @@
       "Alerts are review triggers, not crisis declarations"
     ]
   },
+  "shadow_score": {
+    "version": "shadow-0.1",
+    "score": 2.9,
+    "components": {
+      "sovereign": 6.05,
+      "credit": 2.38,
+      "funding": 1.28,
+      "leverage": 1.85,
+      "inflation": 2.4,
+      "observed_stress": 0.7
+    },
+    "weights": {
+      "sovereign": 25,
+      "credit": 25,
+      "funding": 20,
+      "leverage": 15,
+      "inflation": 10,
+      "observed_stress": 5
+    },
+    "domain_weight_coverage": 100,
+    "official": false,
+    "limitations": [
+      "Illustrative thresholds; not calibrated to 6.3 baseline",
+      "Missing structural inputs within domains",
+      "No official grade or crisis declaration"
+    ]
+  },
+  "bank_deposit_monitor": {
+    "status": "ok",
+    "weekly_pct": -0.09804943686272236,
+    "experimental": true,
+    "date": "2026-11-25",
+    "source": "FRED DPSACBW027SBOG",
+    "limitation": "Aggregate deposits only; not a bank-run detector; no score contribution"
+  },
   "diagnostics": {
     "sofr_effr_bp": 4.0,
     "sofr_iorb_bp": null,
@@ -553,8 +638,8 @@
     "signals": []
   },
   "data_quality": {
-    "implemented_count": 49,
-    "fresh_count": 49,
+    "implemented_count": 54,
+    "fresh_count": 54,
     "missing_or_stale": [],
     "not_implemented": [
       "VIX9D",
@@ -583,7 +668,7 @@
       "No notification delivery"
     ]
   },
-  "previous_run_id": "becf7961-fcbf-4ea0-b038-7d4f443f7ace",
+  "previous_run_id": "05acde09-1f94-4a79-8e74-ba748cb5c246",
   "last_known_good": {
     "DGS2": {
       "date": "2026-12-03",
@@ -1072,6 +1157,56 @@
       "previous_value": 19912.849,
       "change": -18.047999999998865,
       "age_days": 11,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "NFCINONFINLEVERAGE": {
+      "date": "2026-11-27",
+      "value": -0.447,
+      "previous_date": "2026-11-20",
+      "previous_value": -0.451,
+      "change": 0.0040000000000000036,
+      "age_days": 9,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DRTSCIS": {
+      "date": "2026-10-01",
+      "value": 5.1,
+      "previous_date": "2026-07-01",
+      "previous_value": 1.8,
+      "change": 3.3,
+      "age_days": 66,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DRTSCLCC": {
+      "date": "2026-10-01",
+      "value": 4.0,
+      "previous_date": "2026-07-01",
+      "previous_value": 6.7,
+      "change": -2.7,
+      "age_days": 66,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "CORCCACBS": {
+      "date": "2026-07-01",
+      "value": 3.64,
+      "previous_date": "2026-04-01",
+      "previous_value": 3.82,
+      "change": -0.17999999999999972,
+      "age_days": 158,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DRCCLACBS": {
+      "date": "2026-07-01",
+      "value": 2.83,
+      "previous_date": "2026-04-01",
+      "previous_value": 2.85,
+      "change": -0.020000000000000018,
+      "age_days": 158,
       "status": "ok",
       "source": "FRED"
     }
