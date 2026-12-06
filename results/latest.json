@@ -1,6 +1,6 @@
 {
-  "run_id": "d5180348-9cd3-4c12-8b20-2286e9edbaed",
-  "observed_at": "2026-12-06T14:09:41.431791+00:00",
+  "run_id": "ed33b011-5f35-4de9-b9f6-9b7382c4f5b2",
+  "observed_at": "2026-12-06T14:14:38.175659+00:00",
   "model": "v2.0",
   "baseline": 6.3,
   "baseline_date": "2026-11-18",
@@ -599,12 +599,12 @@
     },
     "JGB30": {
       "status": "ok",
-      "date": "2026-11-30",
-      "value": 3.944,
-      "previous_date": "2026-11-27",
-      "previous_value": 3.931,
-      "change": 0.0129999999999999,
-      "age_days": 6,
+      "date": "2026-12-03",
+      "value": 4.039,
+      "previous_date": "2026-12-02",
+      "previous_value": 3.996,
+      "change": 0.042999999999999705,
+      "age_days": 3,
       "source": "Ministry of Finance Japan JGB 30Y",
       "unit": "percent"
     },
@@ -887,7 +887,7 @@
       "No notification delivery"
     ]
   },
-  "previous_run_id": "c3a5f304-9da1-4a05-9544-b16b32080a72",
+  "previous_run_id": "d5180348-9cd3-4c12-8b20-2286e9edbaed",
   "last_known_good": {
     "DGS2": {
       "date": "2026-12-03",
