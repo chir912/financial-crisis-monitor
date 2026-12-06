@@ -1,0 +1,73 @@
+{
+  "observed_at": "2026-12-06T13:40:25.673899+00:00",
+  "run_id": "11545c14-c320-4c94-821c-89ee5d83b20d",
+  "official_score": null,
+  "baseline": 6.3,
+  "baseline_date": "2026-11-18",
+  "quality": {
+    "implemented_count": 54,
+    "fresh_count": 54,
+    "missing_or_stale": [],
+    "not_implemented": [
+      "VIX9D",
+      "MOVE",
+      "OFR_FSI",
+      "GOLD",
+      "JGB30",
+      "TREASURY_AUCTIONS",
+      "PRIVATE_CREDIT",
+      "BASIS_TRADE",
+      "MARKET_DEPTH",
+      "GEOPOLITICS"
+    ]
+  },
+  "candidate": {
+    "version": "shadow-0.2",
+    "score": 2.7,
+    "components": {
+      "sovereign": 6.05,
+      "credit": 1.48,
+      "funding": 1.28,
+      "leverage": 1.85,
+      "inflation": 2.4,
+      "observed_stress": 0.7
+    },
+    "weights": {
+      "sovereign": 25,
+      "credit": 25,
+      "funding": 20,
+      "leverage": 15,
+      "inflation": 10,
+      "observed_stress": 5
+    },
+    "domain_weight_coverage": 100,
+    "official": false,
+    "limitations": [
+      "Illustrative thresholds; not calibrated to 6.3 baseline",
+      "Missing structural inputs within domains",
+      "No official grade or crisis declaration"
+    ]
+  },
+  "alert": {
+    "version": "experimental-0.2",
+    "level": "no_observed_trigger",
+    "active_groups": [],
+    "legacy_signals": [],
+    "diagnostic_signals": [],
+    "coverage": 1.0,
+    "limitations": [
+      "Not historically validated",
+      "No automatic crisis declaration",
+      "No notification delivery"
+    ]
+  },
+  "bank": {
+    "status": "ok",
+    "weekly_pct": -0.09804943686272236,
+    "experimental": true,
+    "date": "2026-11-25",
+    "source": "FRED DPSACBW027SBOG",
+    "limitation": "Aggregate deposits only; not a bank-run detector; no score contribution"
+  },
+  "notification_enabled": false
+}

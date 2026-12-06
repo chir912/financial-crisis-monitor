@@ -1,6 +1,6 @@
 {
-  "run_id": "4e81bde2-89e9-446e-b6a3-d4beb2352799",
-  "observed_at": "2026-12-06T13:33:25.883631+00:00",
+  "run_id": "11545c14-c320-4c94-821c-89ee5d83b20d",
+  "observed_at": "2026-12-06T13:40:25.673899+00:00",
   "model": "v2.0",
   "baseline": 6.3,
   "baseline_date": "2026-11-18",
@@ -623,6 +623,33 @@
       "No official grade or crisis declaration"
     ]
   },
+  "shadow_candidate": {
+    "version": "shadow-0.2",
+    "score": 2.7,
+    "components": {
+      "sovereign": 6.05,
+      "credit": 1.48,
+      "funding": 1.28,
+      "leverage": 1.85,
+      "inflation": 2.4,
+      "observed_stress": 0.7
+    },
+    "weights": {
+      "sovereign": 25,
+      "credit": 25,
+      "funding": 20,
+      "leverage": 15,
+      "inflation": 10,
+      "observed_stress": 5
+    },
+    "domain_weight_coverage": 100,
+    "official": false,
+    "limitations": [
+      "Illustrative thresholds; not calibrated to 6.3 baseline",
+      "Missing structural inputs within domains",
+      "No official grade or crisis declaration"
+    ]
+  },
   "bank_deposit_monitor": {
     "status": "ok",
     "weekly_pct": -0.09804943686272236,
@@ -668,7 +695,7 @@
       "No notification delivery"
     ]
   },
-  "previous_run_id": "05acde09-1f94-4a79-8e74-ba748cb5c246",
+  "previous_run_id": "4e81bde2-89e9-446e-b6a3-d4beb2352799",
   "last_known_good": {
     "DGS2": {
       "date": "2026-12-03",

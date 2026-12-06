@@ -13,8 +13,8 @@
         "vix_term_spread": 39,
         "WREPO_weekly_increase": 10,
         "DEXJPUS_daily_drop": 12,
-        "VIXCLS": 114,
         "NASDAQCOM_daily_drop": 13,
+        "VIXCLS": 114,
         "SP500_daily_drop": 5
       },
       "policy_levels": {
@@ -22,6 +22,12 @@
         "review": 426,
         "priority_review": 35,
         "no_observed_trigger": 522
+      },
+      "candidate_summary": {
+        "count": 3044,
+        "mean": 1.9227332457293036,
+        "min": 0.4,
+        "max": 6.3
       },
       "shadow_summary": {
         "count": 0,
@@ -38,9 +44,9 @@
       "diagnostic": 41,
       "combined": 87,
       "signals": {
-        "WREPO": 87,
-        "NFCI": 87,
         "STLFSI4": 87,
+        "NFCI": 87,
+        "WREPO": 87,
         "vix_term_spread": 41,
         "NASDAQCOM_daily_drop": 10,
         "VIXCLS": 31,
@@ -50,6 +56,12 @@
       "policy_levels": {
         "review": 46,
         "priority_review": 41
+      },
+      "candidate_summary": {
+        "count": 87,
+        "mean": 5.191954022988506,
+        "min": 4.3,
+        "max": 6.5
       },
       "shadow_summary": {
         "count": 0,
@@ -78,6 +90,12 @@
         "review": 117,
         "no_observed_trigger": 1600,
         "priority_review": 5
+      },
+      "candidate_summary": {
+        "count": 1722,
+        "mean": 1.493437862950058,
+        "min": 0.7,
+        "max": 2.9
       },
       "shadow_summary": {
         "count": 694,
@@ -110,6 +128,12 @@
         "review": 110,
         "priority_review": 31
       },
+      "candidate_summary": {
+        "count": 347,
+        "mean": 1.6458213256484149,
+        "min": 0.7,
+        "max": 3.8
+      },
       "shadow_summary": {
         "count": 87,
         "mean": 1.5114942528735633,
@@ -120,6 +144,288 @@
       "mean_coverage": 0.8797096808624206
     }
   },
+  "paired": {
+    "retrospective_holdout_comparison": {
+      "count": 694,
+      "v01_mean": 1.8762247838616715,
+      "v02_mean": 1.8252161383285304
+    },
+    "retrospective_holdout_event_window": {
+      "count": 87,
+      "v01_mean": 1.5114942528735633,
+      "v02_mean": 1.4264367816091954
+    }
+  },
+  "yearly": {
+    "2007": {
+      "count": 261,
+      "mean": 2.4662835249042145
+    },
+    "2008": {
+      "count": 262,
+      "mean": 4.731297709923664
+    },
+    "2009": {
+      "count": 261,
+      "mean": 3.5992337164750956
+    },
+    "2010": {
+      "count": 261,
+      "mean": 2.1252873563218393
+    },
+    "2011": {
+      "count": 260,
+      "mean": 2.353076923076923
+    },
+    "2012": {
+      "count": 261,
+      "mean": 1.9655172413793103
+    },
+    "2013": {
+      "count": 261,
+      "mean": 1.5873563218390805
+    },
+    "2014": {
+      "count": 261,
+      "mean": 1.289655172413793
+    },
+    "2015": {
+      "count": 261,
+      "mean": 1.2413793103448276
+    },
+    "2016": {
+      "count": 261,
+      "mean": 1.2988505747126438
+    },
+    "2017": {
+      "count": 260,
+      "mean": 0.683076923076923
+    },
+    "2018": {
+      "count": 261,
+      "mean": 0.8076628352490421
+    },
+    "2019": {
+      "count": 261,
+      "mean": 1.0091954022988505
+    },
+    "2020": {
+      "count": 262,
+      "mean": 1.8564885496183205
+    },
+    "2021": {
+      "count": 261,
+      "mean": 0.8808429118773946
+    },
+    "2022": {
+      "count": 260,
+      "mean": 1.4646153846153847
+    },
+    "2023": {
+      "count": 260,
+      "mean": 1.5846153846153845
+    },
+    "2024": {
+      "count": 262,
+      "mean": 1.4099236641221373
+    },
+    "2025": {
+      "count": 261,
+      "mean": 1.706896551724138
+    },
+    "2026": {
+      "count": 242,
+      "mean": 2.2950413223140496
+    }
+  },
+  "rolling_percentile": {
+    "2007": {
+      "count": 9,
+      "event_high": 0,
+      "event_days": 0,
+      "comparison_high": 9,
+      "comparison_days": 9
+    },
+    "2008": {
+      "count": 262,
+      "event_high": 58,
+      "event_days": 87,
+      "comparison_high": 105,
+      "comparison_days": 175
+    },
+    "2009": {
+      "count": 261,
+      "event_high": 0,
+      "event_days": 0,
+      "comparison_high": 0,
+      "comparison_days": 261
+    },
+    "2010": {
+      "count": 261,
+      "event_high": 0,
+      "event_days": 0,
+      "comparison_high": 0,
+      "comparison_days": 261
+    },
+    "2011": {
+      "count": 260,
+      "event_high": 0,
+      "event_days": 0,
+      "comparison_high": 0,
+      "comparison_days": 260
+    },
+    "2012": {
+      "count": 261,
+      "event_high": 0,
+      "event_days": 0,
+      "comparison_high": 0,
+      "comparison_days": 261
+    },
+    "2013": {
+      "count": 261,
+      "event_high": 0,
+      "event_days": 0,
+      "comparison_high": 0,
+      "comparison_days": 261
+    },
+    "2014": {
+      "count": 261,
+      "event_high": 0,
+      "event_days": 0,
+      "comparison_high": 0,
+      "comparison_days": 261
+    },
+    "2015": {
+      "count": 261,
+      "event_high": 0,
+      "event_days": 0,
+      "comparison_high": 0,
+      "comparison_days": 261
+    },
+    "2016": {
+      "count": 261,
+      "event_high": 0,
+      "event_days": 0,
+      "comparison_high": 0,
+      "comparison_days": 261
+    },
+    "2017": {
+      "count": 260,
+      "event_high": 0,
+      "event_days": 0,
+      "comparison_high": 0,
+      "comparison_days": 260
+    },
+    "2018": {
+      "count": 261,
+      "event_high": 0,
+      "event_days": 0,
+      "comparison_high": 0,
+      "comparison_days": 261
+    },
+    "2019": {
+      "count": 261,
+      "event_high": 6,
+      "event_days": 86,
+      "comparison_high": 3,
+      "comparison_days": 175
+    },
+    "2020": {
+      "count": 262,
+      "event_high": 62,
+      "event_days": 87,
+      "comparison_high": 43,
+      "comparison_days": 175
+    },
+    "2021": {
+      "count": 261,
+      "event_high": 0,
+      "event_days": 0,
+      "comparison_high": 0,
+      "comparison_days": 261
+    },
+    "2022": {
+      "count": 260,
+      "event_high": 0,
+      "event_days": 0,
+      "comparison_high": 54,
+      "comparison_days": 260
+    },
+    "2023": {
+      "count": 260,
+      "event_high": 27,
+      "event_days": 87,
+      "comparison_high": 2,
+      "comparison_days": 173
+    },
+    "2024": {
+      "count": 262,
+      "event_high": 0,
+      "event_days": 87,
+      "comparison_high": 0,
+      "comparison_days": 175
+    },
+    "2025": {
+      "count": 261,
+      "event_high": 0,
+      "event_days": 0,
+      "comparison_high": 42,
+      "comparison_days": 261
+    },
+    "2026": {
+      "count": 242,
+      "event_high": 0,
+      "event_days": 0,
+      "comparison_high": 202,
+      "comparison_days": 242
+    }
+  },
+  "signal_counts": {
+    "STLFSI4": {
+      "comparison": 413,
+      "event": 137
+    },
+    "NFCI": {
+      "comparison": 303,
+      "event": 87
+    },
+    "WREPO": {
+      "comparison": 233,
+      "event": 212
+    },
+    "vix_term_spread": {
+      "comparison": 50,
+      "event": 69
+    },
+    "WREPO_weekly_increase": {
+      "comparison": 10,
+      "event": 30
+    },
+    "DEXJPUS_daily_drop": {
+      "comparison": 18,
+      "event": 10
+    },
+    "NASDAQCOM_daily_drop": {
+      "comparison": 27,
+      "event": 15
+    },
+    "VIXCLS": {
+      "comparison": 119,
+      "event": 65
+    },
+    "WPC_weekly_increase": {
+      "comparison": 0,
+      "event": 30
+    },
+    "SP500_daily_drop": {
+      "comparison": 18,
+      "event": 12
+    },
+    "sofr_effr_bp": {
+      "comparison": 7,
+      "event": 4
+    }
+  },
   "pre_event_windows": {
     "2008-09-15": {
       "7": {
@@ -128,9 +434,9 @@
         "diagnostic": 0,
         "combined": 5,
         "signals": {
-          "WREPO": 5,
+          "STLFSI4": 5,
           "NFCI": 5,
-          "STLFSI4": 5
+          "WREPO": 5
         }
       },
       "14": {
@@ -139,9 +445,9 @@
         "diagnostic": 0,
         "combined": 10,
         "signals": {
-          "WREPO": 10,
+          "STLFSI4": 10,
           "NFCI": 10,
-          "STLFSI4": 10
+          "WREPO": 10
         }
       },
       "30": {
@@ -150,9 +456,9 @@
         "diagnostic": 0,
         "combined": 20,
         "signals": {
-          "WREPO": 20,
+          "STLFSI4": 20,
           "NFCI": 20,
-          "STLFSI4": 20
+          "WREPO": 20
         }
       },
       "60": {
@@ -161,9 +467,9 @@
         "diagnostic": 0,
         "combined": 42,
         "signals": {
-          "WREPO": 42,
+          "STLFSI4": 42,
           "NFCI": 42,
-          "STLFSI4": 42
+          "WREPO": 42
         }
       }
     },
@@ -204,12 +510,12 @@
         "diagnostic": 5,
         "combined": 5,
         "signals": {
-          "vix_term_spread": 5,
           "WREPO": 5,
+          "vix_term_spread": 5,
           "VIXCLS": 5,
-          "SP500_daily_drop": 2,
           "DEXJPUS_daily_drop": 1,
           "NASDAQCOM_daily_drop": 2,
+          "SP500_daily_drop": 2,
           "STLFSI4": 1
         }
       },
@@ -219,12 +525,12 @@
         "diagnostic": 10,
         "combined": 10,
         "signals": {
-          "vix_term_spread": 10,
           "WREPO": 10,
+          "vix_term_spread": 10,
           "VIXCLS": 7,
-          "SP500_daily_drop": 2,
           "DEXJPUS_daily_drop": 1,
           "NASDAQCOM_daily_drop": 2,
+          "SP500_daily_drop": 2,
           "STLFSI4": 1
         }
       },
