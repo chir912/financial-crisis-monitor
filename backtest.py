@@ -42,5 +42,5 @@ def main():
                 data[s]=dict(value=v,date=str(d),previous_value=prev,change=v-prev,status="ok" if (day-d).days<=14 else "stale")
             controls[str(day)]=dict(analysis=evaluate(data),diagnostics=diagnostics(data))
     p=pathlib.Path("results");p.mkdir(exist_ok=True)
-    (p/"backtest.json").write_text(json.dumps(dict(method="revised historical observations; observation date is not release date; not out-of-sample",coverage={k:len(v) for k,v in series.items()},events=out,comparison_dates=controls),indent=2))
+    (p/"backtest.json").write_text(json.dumps(dict(method="revised historical observations; observation date is not release date; not out-of-sample",coverage={k:len(v) for k,v in series.items()},events=out,comparison_dates=controls,summary={"sample_count":len(controls),"legacy_alert_count":sum(bool(x["analysis"]["alerts"]) for x in controls.values()),"diagnostic_alert_count":sum(bool(x["diagnostics"]["signals"]) for x in controls.values()),"combined_alert_count":sum(bool(x["analysis"]["alerts"] or x["diagnostics"]["signals"]) for x in controls.values()),"event_day_combined_count":sum(bool(x["0"]["analysis"]["alerts"] or x["0"]["diagnostics"]["signals"]) for x in out.values())}),indent=2))
 if __name__=="__main__":main()
