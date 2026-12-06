@@ -1,6 +1,6 @@
 {
-  "run_id": "4b6658ba-c2e1-4686-8fe6-a5c647cf8023",
-  "observed_at": "2026-12-06T13:51:00.482625+00:00",
+  "run_id": "8d039902-9831-4fc9-b936-791122e10d17",
+  "observed_at": "2026-12-06T13:54:33.008931+00:00",
   "model": "v2.0",
   "baseline": 6.3,
   "baseline_date": "2026-11-18",
@@ -621,17 +621,128 @@
       "unit": "percent"
     },
     "GOLD": {
-      "status": "error",
-      "error": "KeyError",
-      "source": "GOLD"
+      "status": "ok",
+      "date": "2026-12-04",
+      "value": 3783.300048828125,
+      "previous_date": "2026-12-03",
+      "previous_value": 3770.89990234375,
+      "change": 12.400146484375,
+      "age_days": 2,
+      "source": "Yahoo Finance COMEX gold futures proxy (not spot)",
+      "unit": "USD per troy ounce"
     },
     "MOVE": {
+      "status": "ok",
+      "date": "2026-12-04",
+      "value": 90.43000030517578,
+      "previous_date": "2026-12-03",
+      "previous_value": 92.72000122070312,
+      "change": -2.2900009155273438,
+      "age_days": 2,
+      "source": "Yahoo Finance MOVE index",
+      "unit": "index"
+    },
+    "BASIS_PROXY": {
       "status": "error",
-      "error": "KeyError",
-      "source": "MOVE"
+      "error": "HTTPError",
+      "source": "BASIS_PROXY"
     }
   },
-  "external_coverage": 0.5714285714285714,
+  "structural_proxies": {
+    "PRIVATE_CREDIT": {
+      "status": "proxy_only",
+      "series": {
+        "DRTSCILM": {
+          "date": "2026-10-01",
+          "value": 1.7,
+          "previous_date": "2026-07-01",
+          "previous_value": 0.0,
+          "change": 1.7,
+          "age_days": 66,
+          "status": "ok",
+          "source": "FRED"
+        },
+        "DRTSCIS": {
+          "date": "2026-10-01",
+          "value": 5.1,
+          "previous_date": "2026-07-01",
+          "previous_value": 1.8,
+          "change": 3.3,
+          "age_days": 66,
+          "status": "ok",
+          "source": "FRED"
+        },
+        "DRALACBN": {
+          "date": "2026-07-01",
+          "value": 1.38,
+          "previous_date": "2026-04-01",
+          "previous_value": 1.38,
+          "change": 0.0,
+          "age_days": 158,
+          "status": "ok",
+          "source": "FRED"
+        },
+        "DRCCLACBS": {
+          "date": "2026-07-01",
+          "value": 2.83,
+          "previous_date": "2026-04-01",
+          "previous_value": 2.85,
+          "change": -0.020000000000000018,
+          "age_days": 158,
+          "status": "ok",
+          "source": "FRED"
+        }
+      },
+      "limitation": "Indirect stress context, not direct private credit defaults or Treasury order book depth"
+    },
+    "MARKET_DEPTH": {
+      "status": "proxy_only",
+      "series": {
+        "SOFR": {
+          "date": "2026-12-03",
+          "value": 3.93,
+          "previous_date": "2026-12-02",
+          "previous_value": 3.99,
+          "change": -0.06000000000000005,
+          "age_days": 3,
+          "status": "ok",
+          "source": "FRED"
+        },
+        "EFFR": {
+          "date": "2026-12-03",
+          "value": 3.89,
+          "previous_date": "2026-12-02",
+          "previous_value": 3.89,
+          "change": 0.0,
+          "age_days": 3,
+          "status": "ok",
+          "source": "FRED"
+        },
+        "WREPO": {
+          "date": "2026-12-02",
+          "value": 21105.0,
+          "previous_date": "2026-11-25",
+          "previous_value": 4.0,
+          "change": 21101.0,
+          "age_days": 4,
+          "status": "ok",
+          "source": "FRED"
+        },
+        "VIXCLS": {
+          "date": "2026-12-03",
+          "value": 18.46,
+          "previous_date": "2026-12-02",
+          "previous_value": 18.38,
+          "change": 0.08000000000000185,
+          "age_days": 3,
+          "status": "ok",
+          "source": "FRED"
+        }
+      },
+      "limitation": "Indirect stress context, not direct private credit defaults or Treasury order book depth"
+    }
+  },
+  "external_coverage": 0.75,
   "analytics": {
     "version": "experimental-0.1",
     "component_proxies": {
@@ -736,11 +847,10 @@
       "MARKET_DEPTH",
       "GEOPOLITICS"
     ],
-    "external_fresh_count": 4,
+    "external_fresh_count": 6,
     "external_unavailable": [
       "UST10Y_AUCTION_BTC",
-      "GOLD",
-      "MOVE"
+      "BASIS_PROXY"
     ]
   },
   "review_required": false,
@@ -757,7 +867,7 @@
       "No notification delivery"
     ]
   },
-  "previous_run_id": "7a973031-56b8-439a-9b66-338b5dd40472",
+  "previous_run_id": "4b6658ba-c2e1-4686-8fe6-a5c647cf8023",
   "last_known_good": {
     "DGS2": {
       "date": "2026-12-03",
