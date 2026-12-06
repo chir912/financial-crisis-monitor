@@ -1,6 +1,6 @@
 {
-  "run_id": "cd16218b-4b1f-4196-b2c8-8b3e6cdc2a1b",
-  "observed_at": "2026-12-06T13:19:28.094337+00:00",
+  "run_id": "08ff9720-7c50-40cc-92bc-c7986587af2d",
+  "observed_at": "2026-12-06T13:23:49.768168+00:00",
   "model": "v2.0",
   "baseline": 6.3,
   "baseline_date": "2026-11-18",
@@ -500,7 +500,20 @@
     ]
   },
   "review_required": false,
-  "previous_run_id": "68a8d71f-6397-477f-8cb0-941172fc8323",
+  "alert_policy": {
+    "version": "experimental-0.2",
+    "level": "no_observed_trigger",
+    "active_groups": [],
+    "legacy_signals": [],
+    "diagnostic_signals": [],
+    "coverage": 1.0,
+    "limitations": [
+      "Not historically validated",
+      "No automatic crisis declaration",
+      "No notification delivery"
+    ]
+  },
+  "previous_run_id": "cd16218b-4b1f-4196-b2c8-8b3e6cdc2a1b",
   "last_known_good": {
     "DGS2": {
       "date": "2026-12-03",
