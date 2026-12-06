@@ -58,10 +58,18 @@ def jgb(tenor):
 def market_csv(symbol,source,unit):
     rows=csv.DictReader(io.StringIO(get("https://stooq.com/q/d/l/?s="+symbol+"&i=d")))
     return series([(r["Date"],r["Close"]) for r in rows],source,unit)
+def yahoo(symbol,source,unit):
+    from urllib.parse import quote
+    payload=json.loads(get("https://query1.finance.yahoo.com/v8/finance/chart/"+quote(symbol,safe="")+"?range=1mo&interval=1d"))
+    result=payload["chart"]["result"][0]
+    rows=[(dt.datetime.fromtimestamp(t,dt.timezone.utc).date().isoformat(),v) for t,v in zip(result["timestamp"],result["indicators"]["quote"][0]["close"])]
+    return series(rows,source,unit)
 def gold():
-    return market_csv("xauusd","Stooq XAUUSD spot quote","USD per troy ounce")
+    try: return market_csv("xauusd","Stooq XAUUSD spot quote","USD per troy ounce")
+    except Exception: return yahoo("GC=F","Yahoo Finance COMEX gold futures proxy (not spot)","USD per troy ounce")
 def move():
-    return market_csv("^move","Stooq MOVE index candidate","index")
+    try: return market_csv("^move","Stooq MOVE index candidate","index")
+    except Exception: return yahoo("^MOVE","Yahoo Finance MOVE index","index")
 def collect_external():
     out={}
     for key,fn in [("VIX9D",cboe),("OFR_FSI",ofr),("UST10Y_AUCTION_BTC",auction_best),("JGB30",lambda:jgb("30Y")),("JGB10_DAILY",lambda:jgb("10Y")),("GOLD",gold),("MOVE",move)]:
