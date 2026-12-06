@@ -25,6 +25,7 @@ jobs:
           python -m unittest test_models
           python collect.py
           python report_payload.py
+          python v21_monitor.py
           python backtest.py
           python daily_validation.py
           python external_validation.py
