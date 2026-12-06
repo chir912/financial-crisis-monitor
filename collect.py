@@ -53,7 +53,7 @@ def main():
     report["bank_deposit_monitor"]["limitation"]="Aggregate deposits only; not a bank-run detector; no score contribution"
     report["diagnostics"]=diagnostics(data)
     report["data_quality"]={"implemented_count":len(data),"fresh_count":sum(v["status"]=="ok" for v in data.values()),"missing_or_stale":[k for k,v in data.items() if v["status"]!="ok"],"not_implemented":["VIX9D","MOVE","OFR_FSI","GOLD","JGB30","TREASURY_AUCTIONS","PRIVATE_CREDIT","BASIS_TRADE","MARKET_DEPTH","GEOPOLITICS"]}
-    external_map={"VIX9D":"VIX9D","OFR_FSI":"OFR_FSI","JGB30":"JGB30","GOLD":"GOLD","MOVE":"MOVE","TREASURY_AUCTIONS":"UST10Y_AUCTION_BTC"}
+    external_map={"VIX9D":"VIX9D","OFR_FSI":"OFR_FSI","JGB30":"JGB30","GOLD":"GOLD","MOVE":"MOVE","TREASURY_AUCTIONS":"UST10Y_AUCTION_BTC","GEOPOLITICS":"GPR"}
     report["data_quality"]["external_fresh_count"]=sum(v["status"]=="ok" for v in report["external_series"].values())
     report["data_quality"]["not_implemented"]=[k for k in report["data_quality"]["not_implemented"] if k not in external_map]
     report["data_quality"]["external_unavailable"]=[k for k,v in report["external_series"].items() if v["status"]!="ok"]
