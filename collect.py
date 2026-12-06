@@ -38,6 +38,8 @@ def main():
     report=dict(run_id=str(uuid.uuid4()),observed_at=now.isoformat(),model="v2.0",baseline=6.3,baseline_date="2026-11-18",weights=[25,25,20,15,10,5],series=data,unimplemented=missing,score=None,score_status="not_calibrated",status="partial",coverage=sum(x["status"]=="ok" for x in data.values())/len(data))
     from external_sources import collect_external
     report["external_series"]=collect_external()
+    from external_sources import structural_proxies
+    report["structural_proxies"]=structural_proxies(data)
     report["external_coverage"]=sum(x["status"]=="ok" for x in report["external_series"].values())/len(report["external_series"])
     report["analytics"]=evaluate(data)
     from shadow_score import shadow
