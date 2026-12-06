@@ -1,0 +1,102 @@
+{
+  "method": "revised data with assumed release lags; thresholds previously examined on holdout events; not independent validation",
+  "stats": {
+    "development_comparison": {
+      "days": 3044,
+      "legacy": 432,
+      "diagnostic": 67,
+      "combined": 461,
+      "signals": {
+        "STLFSI4": 413,
+        "NFCI": 303,
+        "WREPO": 148,
+        "vix_term_spread": 39,
+        "WREPO_weekly_increase": 10,
+        "DEXJPUS_daily_drop": 12,
+        "NASDAQCOM_daily_drop": 13,
+        "VIXCLS": 114,
+        "SP500_daily_drop": 5
+      },
+      "combined_frequency": 0.1514454664914586,
+      "mean_coverage": 0.7218884925849659
+    },
+    "development_event_window": {
+      "days": 87,
+      "legacy": 87,
+      "diagnostic": 41,
+      "combined": 87,
+      "signals": {
+        "STLFSI4": 87,
+        "WREPO": 87,
+        "NFCI": 87,
+        "vix_term_spread": 41,
+        "NASDAQCOM_daily_drop": 10,
+        "WPC_weekly_increase": 15,
+        "VIXCLS": 31,
+        "DEXJPUS_daily_drop": 5
+      },
+      "combined_frequency": 1.0,
+      "mean_coverage": 0.7142857142857149
+    },
+    "retrospective_holdout_comparison": {
+      "days": 1722,
+      "legacy": 90,
+      "diagnostic": 37,
+      "combined": 122,
+      "signals": {
+        "vix_term_spread": 11,
+        "sofr_effr_bp": 7,
+        "WREPO": 85,
+        "NASDAQCOM_daily_drop": 14,
+        "SP500_daily_drop": 13,
+        "VIXCLS": 5,
+        "DEXJPUS_daily_drop": 6
+      },
+      "combined_frequency": 0.07084785133565621,
+      "mean_coverage": 0.9007521707870172
+    },
+    "retrospective_holdout_event_window": {
+      "days": 347,
+      "legacy": 130,
+      "diagnostic": 63,
+      "combined": 141,
+      "signals": {
+        "sofr_effr_bp": 4,
+        "WREPO": 125,
+        "WREPO_weekly_increase": 30,
+        "vix_term_spread": 28,
+        "SP500_daily_drop": 12,
+        "VIXCLS": 34,
+        "DEXJPUS_daily_drop": 5,
+        "NASDAQCOM_daily_drop": 5,
+        "STLFSI4": 50,
+        "WPC_weekly_increase": 15
+      },
+      "combined_frequency": 0.40634005763688763,
+      "mean_coverage": 0.8692191574035962
+    }
+  },
+  "series_counts": {
+    "DGS10": 5234,
+    "DGS30": 5234,
+    "BAMLH0A0HYM2": 786,
+    "BAMLH0A3HYC": 786,
+    "BAMLC0A0CM": 785,
+    "SOFR": 2165,
+    "IORB": 1958,
+    "WPC": 1092,
+    "WREPO": 1092,
+    "DCOILBRENTEU": 5261,
+    "T10YIE": 5235,
+    "STLFSI4": 1091,
+    "NFCI": 1091,
+    "ANFCI": 1091,
+    "VIXCLS": 5297,
+    "EFFR": 5254,
+    "VXVCLS": 4780,
+    "DEXJPUS": 5234,
+    "SP500": 2513,
+    "NASDAQCOM": 5265,
+    "DTWEXBGS": 5240
+  }
+}

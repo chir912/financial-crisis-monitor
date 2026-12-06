@@ -9486,5 +9486,12 @@
         "signals": []
       }
     }
+  },
+  "summary": {
+    "sample_count": 220,
+    "legacy_alert_count": 24,
+    "diagnostic_alert_count": 1,
+    "combined_alert_count": 24,
+    "event_day_combined_count": 4
   }
 }
