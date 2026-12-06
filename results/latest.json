@@ -1,6 +1,6 @@
 {
-  "run_id": "7a973031-56b8-439a-9b66-338b5dd40472",
-  "observed_at": "2026-12-06T13:47:59.120817+00:00",
+  "run_id": "4b6658ba-c2e1-4686-8fe6-a5c647cf8023",
+  "observed_at": "2026-12-06T13:51:00.482625+00:00",
   "model": "v2.0",
   "baseline": 6.3,
   "baseline_date": "2026-11-18",
@@ -555,15 +555,9 @@
     }
   },
   "unimplemented": [
-    "JGB10",
-    "JGB30",
-    "MOVE",
-    "OFR_FSI",
-    "GOLD",
-    "TREASURY_AUCTIONS",
-    "MARKET_DEPTH",
-    "BASIS_TRADE",
     "PRIVATE_CREDIT",
+    "BASIS_TRADE",
+    "MARKET_DEPTH",
     "GEOPOLITICS"
   ],
   "score": null,
@@ -603,9 +597,41 @@
       "age_days": 116,
       "source": "Treasury Fiscal Data 10-year note auction",
       "unit": "bid-to-cover ratio"
+    },
+    "JGB30": {
+      "status": "ok",
+      "date": "2026-12-03",
+      "value": 4.039,
+      "previous_date": "2026-12-02",
+      "previous_value": 3.996,
+      "change": 0.042999999999999705,
+      "age_days": 3,
+      "source": "Ministry of Finance Japan JGB 30Y",
+      "unit": "percent"
+    },
+    "JGB10_DAILY": {
+      "status": "ok",
+      "date": "2026-12-03",
+      "value": 2.81,
+      "previous_date": "2026-12-02",
+      "previous_value": 2.783,
+      "change": 0.027000000000000135,
+      "age_days": 3,
+      "source": "Ministry of Finance Japan JGB 10Y",
+      "unit": "percent"
+    },
+    "GOLD": {
+      "status": "error",
+      "error": "KeyError",
+      "source": "GOLD"
+    },
+    "MOVE": {
+      "status": "error",
+      "error": "KeyError",
+      "source": "MOVE"
     }
   },
-  "external_coverage": 0.6666666666666666,
+  "external_coverage": 0.5714285714285714,
   "analytics": {
     "version": "experimental-0.1",
     "component_proxies": {
@@ -705,16 +731,16 @@
     "fresh_count": 54,
     "missing_or_stale": [],
     "not_implemented": [
-      "VIX9D",
-      "MOVE",
-      "OFR_FSI",
-      "GOLD",
-      "JGB30",
-      "TREASURY_AUCTIONS",
       "PRIVATE_CREDIT",
       "BASIS_TRADE",
       "MARKET_DEPTH",
       "GEOPOLITICS"
+    ],
+    "external_fresh_count": 4,
+    "external_unavailable": [
+      "UST10Y_AUCTION_BTC",
+      "GOLD",
+      "MOVE"
     ]
   },
   "review_required": false,
@@ -731,7 +757,7 @@
       "No notification delivery"
     ]
   },
-  "previous_run_id": "5e67f10e-7b31-4ceb-a2fa-47d7a8385d6b",
+  "previous_run_id": "7a973031-56b8-439a-9b66-338b5dd40472",
   "last_known_good": {
     "DGS2": {
       "date": "2026-12-03",
