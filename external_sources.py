@@ -38,9 +38,33 @@ def auction_best():
         except Exception: continue
     if not candidates: raise ValueError("No valid auction observations")
     return max(candidates,key=lambda r:r["date"])
+def jgb(tenor):
+    base="https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/"
+    observations=[]
+    for path in ("historical/jgbcme_all.csv","jgbcme.csv"):
+        try:
+            with urllib.request.urlopen(base+path,timeout=30) as r:
+                raw=r.read().decode("cp932",errors="replace")
+            rows=list(csv.reader(io.StringIO(raw)))
+            i=next(i for i,row in enumerate(rows) if row and row[0].strip()=="Date")
+            col=[x.strip() for x in rows[i]].index(tenor)
+            for row in rows[i+1:]:
+                try:
+                    d=dt.datetime.strptime(row[0].strip(),"%Y/%m/%d").date()
+                    observations.append((str(d),row[col]))
+                except (ValueError,IndexError): continue
+        except Exception: continue
+    return series(observations,"Ministry of Finance Japan JGB "+tenor,"percent",10)
+def market_csv(symbol,source,unit):
+    rows=csv.DictReader(io.StringIO(get("https://stooq.com/q/d/l/?s="+symbol+"&i=d")))
+    return series([(r["Date"],r["Close"]) for r in rows],source,unit)
+def gold():
+    return market_csv("xauusd","Stooq XAUUSD spot quote","USD per troy ounce")
+def move():
+    return market_csv("^move","Stooq MOVE index candidate","index")
 def collect_external():
     out={}
-    for key,fn in [("VIX9D",cboe),("OFR_FSI",ofr),("UST10Y_AUCTION_BTC",auction_best)]:
+    for key,fn in [("VIX9D",cboe),("OFR_FSI",ofr),("UST10Y_AUCTION_BTC",auction_best),("JGB30",lambda:jgb("30Y")),("JGB10_DAILY",lambda:jgb("10Y")),("GOLD",gold),("MOVE",move)]:
         try: out[key]=fn()
         except Exception as e: out[key]={"status":"error","error":type(e).__name__,"source":key}
     return out
