@@ -10,6 +10,7 @@ SERIES.update({"BAA10Y":7,"AAA10Y":7,"BAA":45,"AAA":45,"TEDRATE":7,"T10Y3M":7,"S
 SERIES.pop("TEDRATE")
 # STLPPM is not a verified live source; do not collect.
 SERIES.pop("STLPPM")
+SERIES.update({"DPSACBW027SBOG":14,"DPSACBW027NBOG":14})
 def collect(item):
     sid,limit=item
     for attempt in range(3):
