@@ -63,6 +63,15 @@ def market_csv(symbol,source,unit):
     return series([(r["Date"],r["Close"]) for r in rows],source,unit)
 def yahoo(symbol,source,unit):
     from urllib.parse import quote
+    if CAPTURE_HISTORY:
+        allrows=[]
+        for year in range(2000,dt.date.today().year+1):
+            start=int(dt.datetime(year,1,1,tzinfo=dt.timezone.utc).timestamp()); end=int(dt.datetime(year+1,1,1,tzinfo=dt.timezone.utc).timestamp())
+            try:
+                p=json.loads(get("https://query1.finance.yahoo.com/v8/finance/chart/"+quote(symbol,safe="")+f"?period1={start}&period2={end}&interval=1d"))["chart"]["result"][0]
+                allrows.extend((dt.datetime.fromtimestamp(t,dt.timezone.utc).date().isoformat(),v) for t,v in zip(p["timestamp"],p["indicators"]["quote"][0]["close"]))
+            except Exception: continue
+        if len(allrows)>500: return series(allrows,source,unit)
     payload=json.loads(get("https://query1.finance.yahoo.com/v8/finance/chart/"+quote(symbol,safe="")+("?range=max&interval=1d" if CAPTURE_HISTORY else "?range=1mo&interval=1d")))
     result=payload["chart"]["result"][0]
     rows=[(dt.datetime.fromtimestamp(t,dt.timezone.utc).date().isoformat(),v) for t,v in zip(result["timestamp"],result["indicators"]["quote"][0]["close"])]
