@@ -1,16 +1,24 @@
 import os,json,time,datetime,urllib.request,urllib.parse,pathlib,uuid
+from analytics import evaluate
 from concurrent.futures import ThreadPoolExecutor
 SERIES={"DGS2":7,"DGS10":7,"DGS30":7,"DEXJPUS":7,"BAMLH0A0HYM2":7,"BAMLC0A0CM":7,"BAMLH0A3HYC":7,"SOFR":7,"IORB":7,"RRPONTSYD":7,"WRESBAL":14,"WALCL":14,"TREAST":14,"WREPO":14,"WPC":14,"VIXCLS":7,"DCOILWTICO":10,"DCOILBRENTEU":10,"CPIAUCSL":45,"CPILFESL":45,"T10YIE":7,"STLFSI4":14,"NFCI":14,"ANFCI":14,"DRTSCILM":120,"DRALACBN":120}
+SERIES.update({"IRLTLT01JPM156N":75,"NFCICREDIT":14,"NFCILEVERAGE":14,"NFCIRISK":14,"BAMLC0A4CBBB":7,"DFF":7,"DPRIME":7,"T10Y2Y":7,"T5YIE":7,"DRSFRMACBS":180})
+SERIES.update({"CPIAUCSL":75,"CPILFESL":75,"DRALACBN":180,"DEXJPUS":14})
 def collect(item):
     sid,limit=item
     for attempt in range(3):
         try:
-            q=urllib.parse.urlencode(dict(series_id=sid,api_key=os.environ["FRED_API_KEY"],file_type="json",sort_order="desc",limit=30))
+            q=urllib.parse.urlencode(dict(series_id=sid,api_key=os.environ["FRED_API_KEY"],file_type="json",sort_order="desc",limit=40,observation_end=datetime.date.today().isoformat()))
             with urllib.request.urlopen("https://api.stlouisfed.org/fred/series/observations?"+q,timeout=30) as r:
                 rows=json.load(r)["observations"]
-            valid=[(x["date"],float(x["value"])) for x in rows if x["value"]!="."]
+            valid=[(x["date"],float(x["value"])) for x in rows if x["value"]!="." and x["date"]<=datetime.date.today().isoformat()]
             d,v=valid[0]; age=(datetime.date.today()-datetime.date.fromisoformat(d)).days
-            return sid,dict(date=d,value=v,previous_date=valid[1][0],previous_value=valid[1][1],change=v-valid[1][1],age_days=age,status="stale" if age>limit else "ok",source="FRED")
+            extra={}
+            if sid in ("CPIAUCSL","CPILFESL"):
+                target=datetime.date.fromisoformat(d).replace(year=datetime.date.fromisoformat(d).year-1).isoformat()
+                old=next((y for x,y in valid if x==target),None)
+                if old: extra["yoy_pct"]=100*(v/old-1)
+            return sid,dict(**extra,date=d,value=v,previous_date=valid[1][0],previous_value=valid[1][1],change=v-valid[1][1],age_days=age,status="stale" if age>limit else "ok",source="FRED")
         except Exception as e:
             error=type(e).__name__
             time.sleep(2**attempt)
@@ -20,7 +28,15 @@ def main():
     now=datetime.datetime.now(datetime.timezone.utc)
     missing=["JGB10","JGB30","MOVE","OFR_FSI","GOLD","TREASURY_AUCTIONS","MARKET_DEPTH","BASIS_TRADE","PRIVATE_CREDIT","GEOPOLITICS"]
     report=dict(run_id=str(uuid.uuid4()),observed_at=now.isoformat(),model="v2.0",baseline=6.3,baseline_date="2026-11-18",weights=[25,25,20,15,10,5],series=data,unimplemented=missing,score=None,score_status="not_calibrated",status="partial",coverage=sum(x["status"]=="ok" for x in data.values())/len(data))
+    report["analytics"]=evaluate(data)
     p=pathlib.Path("results");p.mkdir(exist_ok=True)
+    if (p/"latest.json").exists():
+        prior=json.loads((p/"latest.json").read_text())
+        report["previous_run_id"]=prior.get("run_id")
+        report["last_known_good"]={k:v for k,v in prior.get("last_known_good",{}).items()}
+        report["last_known_good"].update({k:v for k,v in prior.get("series",{}).items() if v.get("status")=="ok" and v.get("age_days",0)>=0})
+    else: report["last_known_good"]={}
+    report["last_known_good"].update({k:v for k,v in data.items() if v.get("status")=="ok"})
     (p/"latest.json").write_text(json.dumps(report,indent=2))
     h=p/"history";h.mkdir(exist_ok=True)
     (h/(now.strftime("%Y%m%dT%H%M%SZ")+".json")).write_text(json.dumps(report,indent=2))
