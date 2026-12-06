@@ -17,8 +17,20 @@
         "NASDAQCOM_daily_drop": 13,
         "SP500_daily_drop": 5
       },
+      "policy_levels": {
+        "insufficient_data": 2061,
+        "review": 426,
+        "priority_review": 35,
+        "no_observed_trigger": 522
+      },
+      "shadow_summary": {
+        "count": 0,
+        "mean": null,
+        "min": null,
+        "max": null
+      },
       "combined_frequency": 0.1514454664914586,
-      "mean_coverage": 0.7663863337713622
+      "mean_coverage": 0.7836910497883087
     },
     "development_event_window": {
       "days": 87,
@@ -26,17 +38,27 @@
       "diagnostic": 41,
       "combined": 87,
       "signals": {
-        "STLFSI4": 87,
         "WREPO": 87,
         "NFCI": 87,
+        "STLFSI4": 87,
         "vix_term_spread": 41,
         "NASDAQCOM_daily_drop": 10,
-        "WPC_weekly_increase": 15,
         "VIXCLS": 31,
+        "WPC_weekly_increase": 15,
         "DEXJPUS_daily_drop": 5
       },
+      "policy_levels": {
+        "review": 46,
+        "priority_review": 41
+      },
+      "shadow_summary": {
+        "count": 0,
+        "mean": null,
+        "min": null,
+        "max": null
+      },
       "combined_frequency": 1.0,
-      "mean_coverage": 0.7599999999999996
+      "mean_coverage": 0.777777777777778
     },
     "retrospective_holdout_comparison": {
       "days": 1722,
@@ -52,8 +74,19 @@
         "VIXCLS": 5,
         "DEXJPUS_daily_drop": 6
       },
+      "policy_levels": {
+        "review": 117,
+        "no_observed_trigger": 1600,
+        "priority_review": 5
+      },
+      "shadow_summary": {
+        "count": 694,
+        "mean": 1.8762247838616712,
+        "min": 1.2,
+        "max": 3.1
+      },
       "combined_frequency": 0.07084785133565621,
-      "mean_coverage": 0.8912891986062912
+      "mean_coverage": 0.8993418505613865
     },
     "retrospective_holdout_event_window": {
       "days": 347,
@@ -62,18 +95,29 @@
       "combined": 141,
       "signals": {
         "sofr_effr_bp": 4,
-        "WREPO_weekly_increase": 30,
         "WREPO": 125,
+        "WREPO_weekly_increase": 30,
         "SP500_daily_drop": 12,
         "vix_term_spread": 28,
         "VIXCLS": 34,
-        "NASDAQCOM_daily_drop": 5,
         "DEXJPUS_daily_drop": 5,
+        "NASDAQCOM_daily_drop": 5,
         "STLFSI4": 50,
         "WPC_weekly_increase": 15
       },
+      "policy_levels": {
+        "no_observed_trigger": 206,
+        "review": 110,
+        "priority_review": 31
+      },
+      "shadow_summary": {
+        "count": 87,
+        "mean": 1.5114942528735633,
+        "min": 1.2,
+        "max": 2.0
+      },
       "combined_frequency": 0.40634005763688763,
-      "mean_coverage": 0.8700864553314123
+      "mean_coverage": 0.8797096808624206
     }
   },
   "pre_event_windows": {
@@ -84,9 +128,9 @@
         "diagnostic": 0,
         "combined": 5,
         "signals": {
-          "STLFSI4": 5,
           "WREPO": 5,
-          "NFCI": 5
+          "NFCI": 5,
+          "STLFSI4": 5
         }
       },
       "14": {
@@ -95,9 +139,9 @@
         "diagnostic": 0,
         "combined": 10,
         "signals": {
-          "STLFSI4": 10,
           "WREPO": 10,
-          "NFCI": 10
+          "NFCI": 10,
+          "STLFSI4": 10
         }
       },
       "30": {
@@ -106,9 +150,9 @@
         "diagnostic": 0,
         "combined": 20,
         "signals": {
-          "STLFSI4": 20,
           "WREPO": 20,
-          "NFCI": 20
+          "NFCI": 20,
+          "STLFSI4": 20
         }
       },
       "60": {
@@ -117,9 +161,9 @@
         "diagnostic": 0,
         "combined": 42,
         "signals": {
-          "STLFSI4": 42,
           "WREPO": 42,
-          "NFCI": 42
+          "NFCI": 42,
+          "STLFSI4": 42
         }
       }
     },
@@ -160,12 +204,12 @@
         "diagnostic": 5,
         "combined": 5,
         "signals": {
-          "VIXCLS": 5,
           "vix_term_spread": 5,
           "WREPO": 5,
+          "VIXCLS": 5,
           "SP500_daily_drop": 2,
-          "NASDAQCOM_daily_drop": 2,
           "DEXJPUS_daily_drop": 1,
+          "NASDAQCOM_daily_drop": 2,
           "STLFSI4": 1
         }
       },
@@ -175,12 +219,12 @@
         "diagnostic": 10,
         "combined": 10,
         "signals": {
-          "VIXCLS": 7,
           "vix_term_spread": 10,
           "WREPO": 10,
+          "VIXCLS": 7,
           "SP500_daily_drop": 2,
-          "NASDAQCOM_daily_drop": 2,
           "DEXJPUS_daily_drop": 1,
+          "NASDAQCOM_daily_drop": 2,
           "STLFSI4": 1
         }
       },
@@ -194,8 +238,8 @@
           "SP500_daily_drop": 4,
           "vix_term_spread": 13,
           "VIXCLS": 7,
-          "NASDAQCOM_daily_drop": 2,
           "DEXJPUS_daily_drop": 1,
+          "NASDAQCOM_daily_drop": 2,
           "STLFSI4": 1
         }
       },
@@ -209,8 +253,8 @@
           "SP500_daily_drop": 4,
           "vix_term_spread": 13,
           "VIXCLS": 7,
-          "NASDAQCOM_daily_drop": 2,
           "DEXJPUS_daily_drop": 1,
+          "NASDAQCOM_daily_drop": 2,
           "STLFSI4": 1
         }
       }
@@ -309,6 +353,8 @@
     "BAA10Y": 5229,
     "AAA10Y": 5229,
     "T10Y3M": 5235,
-    "TEDRATE": 3942
+    "TEDRATE": 3942,
+    "IRLTLT01JPM156N": 250,
+    "NFCILEVERAGE": 1091
   }
 }
