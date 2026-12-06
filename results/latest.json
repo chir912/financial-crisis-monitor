@@ -1,6 +1,6 @@
 {
-  "run_id": "68a8d71f-6397-477f-8cb0-941172fc8323",
-  "observed_at": "2026-12-06T13:14:14.568850+00:00",
+  "run_id": "cd16218b-4b1f-4196-b2c8-8b3e6cdc2a1b",
+  "observed_at": "2026-12-06T13:19:28.094337+00:00",
   "model": "v2.0",
   "baseline": 6.3,
   "baseline_date": "2026-11-18",
@@ -383,11 +383,6 @@
       "status": "ok",
       "source": "FRED"
     },
-    "VIX9D": {
-      "status": "error",
-      "error": "HTTPError",
-      "source": "FRED"
-    },
     "EFFR": {
       "date": "2026-12-03",
       "value": 3.89,
@@ -415,7 +410,7 @@
       "previous_value": 124.1034,
       "change": -0.11529999999999063,
       "age_days": 9,
-      "status": "stale",
+      "status": "ok",
       "source": "FRED"
     },
     "SP500": {
@@ -454,7 +449,7 @@
   "score": null,
   "score_status": "not_calibrated",
   "status": "partial",
-  "coverage": 0.9534883720930233,
+  "coverage": 1.0,
   "analytics": {
     "version": "experimental-0.1",
     "component_proxies": {
@@ -487,7 +482,25 @@
     "vix_term_spread": -1.8499999999999979,
     "signals": []
   },
-  "previous_run_id": "95a92592-6138-49fb-a0b4-2f748518b0b7",
+  "data_quality": {
+    "implemented_count": 42,
+    "fresh_count": 42,
+    "missing_or_stale": [],
+    "not_implemented": [
+      "VIX9D",
+      "MOVE",
+      "OFR_FSI",
+      "GOLD",
+      "JGB30",
+      "TREASURY_AUCTIONS",
+      "PRIVATE_CREDIT",
+      "BASIS_TRADE",
+      "MARKET_DEPTH",
+      "GEOPOLITICS"
+    ]
+  },
+  "review_required": false,
+  "previous_run_id": "68a8d71f-6397-477f-8cb0-941172fc8323",
   "last_known_good": {
     "DGS2": {
       "date": "2026-12-03",
@@ -896,6 +909,16 @@
       "previous_value": 24773.02,
       "change": -586.2400000000016,
       "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DTWEXBGS": {
+      "date": "2026-11-27",
+      "value": 123.9881,
+      "previous_date": "2026-11-25",
+      "previous_value": 124.1034,
+      "change": -0.11529999999999063,
+      "age_days": 9,
       "status": "ok",
       "source": "FRED"
     }
