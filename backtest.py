@@ -1,7 +1,9 @@
 """Exploratory retrospective backtest; not point-in-time or predictive validation."""
 import os,json,urllib.request,urllib.parse,datetime,pathlib,time
 from analytics import evaluate
+from diagnostics import diagnostics
 IDS=["DGS10","DGS30","BAMLH0A0HYM2","BAMLH0A3HYC","BAMLC0A0CM","SOFR","IORB","WPC","WREPO","DCOILBRENTEU","T10YIE","STLFSI4","NFCI","ANFCI","VIXCLS"]
+IDS += ["EFFR","VXVCLS","DEXJPUS","SP500","NASDAQCOM","DTWEXBGS"]
 def fetch(s):
     for i in range(3):
         try:
@@ -23,8 +25,22 @@ def main():
                 eligible=[(d,v) for d,v in rows if d<=day]
                 if eligible:
                     d,v=eligible[-1]; age=(day-d).days
-                    data[s]=dict(value=v,date=str(d),status="ok" if age<=14 else "stale")
-            out[name][str(offset)]=dict(date=str(day),analysis=evaluate(data))
+                    prev=eligible[-2][1] if len(eligible)>1 else v
+                    data[s]=dict(value=v,date=str(d),previous_value=prev,change=v-prev,status="ok" if age<= (7 if s not in ("WPC","WREPO","STLFSI4","NFCI","ANFCI") else 14) else "stale")
+            out[name][str(offset)]=dict(date=str(day),analysis=evaluate(data),diagnostics=diagnostics(data))
+    controls={}
+    for year in range(2007,2027):
+        for month in range(1,13):
+            day=datetime.date(year,month,15)
+            if day>datetime.date.today(): continue
+            if any(abs((day-datetime.date.fromisoformat(x)).days)<=60 for x in events.values()): continue
+            data={}
+            for s,rows in series.items():
+                eligible=[(d,v) for d,v in rows if d<=day]
+                if len(eligible)<2: continue
+                d,v=eligible[-1]; prev=eligible[-2][1]
+                data[s]=dict(value=v,date=str(d),previous_value=prev,change=v-prev,status="ok" if (day-d).days<=14 else "stale")
+            controls[str(day)]=dict(analysis=evaluate(data),diagnostics=diagnostics(data))
     p=pathlib.Path("results");p.mkdir(exist_ok=True)
-    (p/"backtest.json").write_text(json.dumps(dict(method="revised historical observations; observation date is not release date; not out-of-sample",coverage={k:len(v) for k,v in series.items()},events=out),indent=2))
+    (p/"backtest.json").write_text(json.dumps(dict(method="revised historical observations; observation date is not release date; not out-of-sample",coverage={k:len(v) for k,v in series.items()},events=out,comparison_dates=controls),indent=2))
 if __name__=="__main__":main()
