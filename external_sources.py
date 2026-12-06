@@ -2,6 +2,8 @@ import csv,io,json,datetime as dt,urllib.request,math
 def get(url):
     with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"financial-crisis-monitor/1.0"}),timeout=30) as r:
         return r.read().decode("utf-8-sig")
+HISTORY={}
+CAPTURE_HISTORY=False
 def series(rows,source,unit,limit=10):
     today=dt.date.today()
     valid={}
@@ -10,6 +12,7 @@ def series(rows,source,unit,limit=10):
             d=dt.date.fromisoformat(date[:10]); v=float(value)
             if d<=today and math.isfinite(v): valid[d]=v
         except (ValueError,TypeError): continue
+    if CAPTURE_HISTORY: HISTORY[source]={str(k):v for k,v in sorted(valid.items())}
     d,p=sorted(valid,reverse=True)[:2]
     age=(today-d).days
     return dict(status="ok" if age<=limit else "stale",date=str(d),value=valid[d],previous_date=str(p),previous_value=valid[p],change=valid[d]-valid[p],age_days=age,source=source,unit=unit)
@@ -60,7 +63,7 @@ def market_csv(symbol,source,unit):
     return series([(r["Date"],r["Close"]) for r in rows],source,unit)
 def yahoo(symbol,source,unit):
     from urllib.parse import quote
-    payload=json.loads(get("https://query1.finance.yahoo.com/v8/finance/chart/"+quote(symbol,safe="")+"?range=1mo&interval=1d"))
+    payload=json.loads(get("https://query1.finance.yahoo.com/v8/finance/chart/"+quote(symbol,safe="")+("?range=max&interval=1d" if CAPTURE_HISTORY else "?range=1mo&interval=1d")))
     result=payload["chart"]["result"][0]
     rows=[(dt.datetime.fromtimestamp(t,dt.timezone.utc).date().isoformat(),v) for t,v in zip(result["timestamp"],result["indicators"]["quote"][0]["close"])]
     return series(rows,source,unit)
@@ -72,7 +75,7 @@ def move():
     except Exception: return yahoo("^MOVE","Yahoo Finance MOVE index","index")
 def basis_proxy():
     from urllib.parse import urlencode
-    q=urlencode({"$where":"cftc_contract_market_code='043602'","$order":"report_date_as_yyyy_mm_dd DESC","$limit":12})
+    q=urlencode({"$where":"cftc_contract_market_code='043602'","$order":"report_date_as_yyyy_mm_dd DESC","$limit":5000 if CAPTURE_HISTORY else 12})
     rows=json.loads(get("https://publicreporting.cftc.gov/resource/gpe5-46if.json?"+q))
     r=series([(x["report_date_as_yyyy_mm_dd"],float(x["lev_money_positions_short"])-float(x["lev_money_positions_long"])) for x in rows],"CFTC TFF 10-year Treasury futures leveraged funds","net short contracts",18)
     r.update(proxy=True,limitation="Net futures shorts are not identified basis trades")
@@ -85,7 +88,7 @@ def gpr():
     from urllib.parse import urljoin
     import re
     page="https://www.matteoiacoviello.com/gpr.htm"
-    links=re.findall(r'href=["\']([^"\']*data_gpr_daily_recent[^"\']*\.xls)["\']',get(page),re.I)
+    links=re.findall(r'href=["\']([^"\']*data_gpr_daily[_a-z]*[^"\']*\.xls)["\']',get(page),re.I)
     url=urljoin(page,links[0]) if links else "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.xls"
     with urllib.request.urlopen(url,timeout=40) as r: raw=r.read()
     book=xlrd.open_workbook(file_contents=raw)
