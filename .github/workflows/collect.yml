@@ -27,6 +27,7 @@ jobs:
           python -m unittest test_models
           python collect.py
           python report_payload.py
+          python v21_monitor.py
       - name: Save observations
         run: |
           git config user.name "github-actions[bot]"
