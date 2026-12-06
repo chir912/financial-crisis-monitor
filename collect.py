@@ -36,6 +36,11 @@ def main():
     missing=["JGB10","JGB30","MOVE","OFR_FSI","GOLD","TREASURY_AUCTIONS","MARKET_DEPTH","BASIS_TRADE","PRIVATE_CREDIT","GEOPOLITICS"]
     report=dict(run_id=str(uuid.uuid4()),observed_at=now.isoformat(),model="v2.0",baseline=6.3,baseline_date="2026-11-18",weights=[25,25,20,15,10,5],series=data,unimplemented=missing,score=None,score_status="not_calibrated",status="partial",coverage=sum(x["status"]=="ok" for x in data.values())/len(data))
     report["analytics"]=evaluate(data)
+    dep=data.get("DPSACBW027SBOG",{})
+    report["bank_deposit_monitor"]={"status":"unavailable","weekly_pct":None,"experimental":True}
+    if dep.get("status")=="ok" and dep.get("previous_value") and (datetime.date.fromisoformat(dep["date"])-datetime.date.fromisoformat(dep["previous_date"])).days==7:
+        report["bank_deposit_monitor"].update(status="ok",weekly_pct=100*dep["change"]/dep["previous_value"],date=dep["date"],source="FRED DPSACBW027SBOG")
+    report["bank_deposit_monitor"]["limitation"]="Aggregate deposits only; not a bank-run detector; no score contribution"
     report["diagnostics"]=diagnostics(data)
     report["data_quality"]={"implemented_count":len(data),"fresh_count":sum(v["status"]=="ok" for v in data.values()),"missing_or_stale":[k for k,v in data.items() if v["status"]!="ok"],"not_implemented":["VIX9D","MOVE","OFR_FSI","GOLD","JGB30","TREASURY_AUCTIONS","PRIVATE_CREDIT","BASIS_TRADE","MARKET_DEPTH","GEOPOLITICS"]}
     report["review_required"]=bool(report["analytics"]["alerts"] or report["diagnostics"]["signals"])
