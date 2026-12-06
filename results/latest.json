@@ -1,6 +1,6 @@
 {
-  "run_id": "becf7961-fcbf-4ea0-b038-7d4f443f7ace",
-  "observed_at": "2026-12-06T13:26:30.613746+00:00",
+  "run_id": "05acde09-1f94-4a79-8e74-ba748cb5c246",
+  "observed_at": "2026-12-06T13:29:43.883735+00:00",
   "model": "v2.0",
   "baseline": 6.3,
   "baseline_date": "2026-11-18",
@@ -482,6 +482,26 @@
       "age_days": 2,
       "status": "ok",
       "source": "FRED"
+    },
+    "DPSACBW027SBOG": {
+      "date": "2026-11-25",
+      "value": 19899.7066,
+      "previous_date": "2026-11-18",
+      "previous_value": 19919.2373,
+      "change": -19.530699999999342,
+      "age_days": 11,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DPSACBW027NBOG": {
+      "date": "2026-11-25",
+      "value": 19894.801,
+      "previous_date": "2026-11-18",
+      "previous_value": 19912.849,
+      "change": -18.047999999998865,
+      "age_days": 11,
+      "status": "ok",
+      "source": "FRED"
     }
   },
   "unimplemented": [
@@ -533,8 +553,8 @@
     "signals": []
   },
   "data_quality": {
-    "implemented_count": 47,
-    "fresh_count": 47,
+    "implemented_count": 49,
+    "fresh_count": 49,
     "missing_or_stale": [],
     "not_implemented": [
       "VIX9D",
@@ -563,7 +583,7 @@
       "No notification delivery"
     ]
   },
-  "previous_run_id": "08ff9720-7c50-40cc-92bc-c7986587af2d",
+  "previous_run_id": "becf7961-fcbf-4ea0-b038-7d4f443f7ace",
   "last_known_good": {
     "DGS2": {
       "date": "2026-12-03",
@@ -1032,6 +1052,26 @@
       "previous_value": 0.74,
       "change": -0.06999999999999995,
       "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DPSACBW027SBOG": {
+      "date": "2026-11-25",
+      "value": 19899.7066,
+      "previous_date": "2026-11-18",
+      "previous_value": 19919.2373,
+      "change": -19.530699999999342,
+      "age_days": 11,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DPSACBW027NBOG": {
+      "date": "2026-11-25",
+      "value": 19894.801,
+      "previous_date": "2026-11-18",
+      "previous_value": 19912.849,
+      "change": -18.047999999998865,
+      "age_days": 11,
       "status": "ok",
       "source": "FRED"
     }
