@@ -1,6 +1,6 @@
 {
-  "observed_at": "2026-12-06T13:46:38.413524+00:00",
-  "run_id": "5e67f10e-7b31-4ceb-a2fa-47d7a8385d6b",
+  "observed_at": "2026-12-06T13:47:59.120817+00:00",
+  "run_id": "7a973031-56b8-439a-9b66-338b5dd40472",
   "official_score": null,
   "baseline": 6.3,
   "baseline_date": "2026-11-18",
@@ -69,5 +69,41 @@
     "source": "FRED DPSACBW027SBOG",
     "limitation": "Aggregate deposits only; not a bank-run detector; no score contribution"
   },
-  "notification_enabled": false
+  "notification_enabled": false,
+  "external_series": {
+    "VIX9D": {
+      "status": "ok",
+      "date": "2026-12-04",
+      "value": 22.55,
+      "previous_date": "2026-12-03",
+      "previous_value": 17.99,
+      "change": 4.560000000000002,
+      "age_days": 2,
+      "source": "Cboe VIX9D",
+      "unit": "index"
+    },
+    "OFR_FSI": {
+      "status": "ok",
+      "date": "2026-12-02",
+      "value": -1.783,
+      "previous_date": "2026-12-01",
+      "previous_value": -1.747,
+      "change": -0.03599999999999981,
+      "age_days": 4,
+      "source": "OFR FSI",
+      "unit": "index"
+    },
+    "UST10Y_AUCTION_BTC": {
+      "status": "stale",
+      "date": "2026-08-12",
+      "value": 2.53,
+      "previous_date": "2026-07-23",
+      "previous_value": 2.3,
+      "change": 0.22999999999999998,
+      "age_days": 116,
+      "source": "Treasury Fiscal Data 10-year note auction",
+      "unit": "bid-to-cover ratio"
+    }
+  },
+  "external_coverage": 0.6666666666666666
 }

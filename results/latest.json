@@ -1,6 +1,6 @@
 {
-  "run_id": "5e67f10e-7b31-4ceb-a2fa-47d7a8385d6b",
-  "observed_at": "2026-12-06T13:46:38.413524+00:00",
+  "run_id": "7a973031-56b8-439a-9b66-338b5dd40472",
+  "observed_at": "2026-12-06T13:47:59.120817+00:00",
   "model": "v2.0",
   "baseline": 6.3,
   "baseline_date": "2026-11-18",
@@ -594,9 +594,15 @@
       "unit": "index"
     },
     "UST10Y_AUCTION_BTC": {
-      "status": "error",
-      "error": "KeyError",
-      "source": "UST10Y_AUCTION_BTC"
+      "status": "stale",
+      "date": "2026-08-12",
+      "value": 2.53,
+      "previous_date": "2026-07-23",
+      "previous_value": 2.3,
+      "change": 0.22999999999999998,
+      "age_days": 116,
+      "source": "Treasury Fiscal Data 10-year note auction",
+      "unit": "bid-to-cover ratio"
     }
   },
   "external_coverage": 0.6666666666666666,
@@ -725,7 +731,7 @@
       "No notification delivery"
     ]
   },
-  "previous_run_id": "11545c14-c320-4c94-821c-89ee5d83b20d",
+  "previous_run_id": "5e67f10e-7b31-4ceb-a2fa-47d7a8385d6b",
   "last_known_good": {
     "DGS2": {
       "date": "2026-12-03",
