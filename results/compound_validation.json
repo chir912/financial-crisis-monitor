@@ -1,0 +1,805 @@
+{
+  "official": false,
+  "method": "Fixed prior-only rolling change percentile, both >=90th; annual chronological evaluation, revised data and assumed lags; not independent walk-forward training",
+  "source_status": {
+    "VIX9D": {
+      "status": "ok",
+      "date": "2026-12-04",
+      "value": 22.55,
+      "previous_date": "2026-12-03",
+      "previous_value": 17.99,
+      "change": 4.560000000000002,
+      "age_days": 2,
+      "source": "Cboe VIX9D",
+      "unit": "index"
+    },
+    "OFR_FSI": {
+      "status": "ok",
+      "date": "2026-12-02",
+      "value": -1.783,
+      "previous_date": "2026-12-01",
+      "previous_value": -1.747,
+      "change": -0.03599999999999981,
+      "age_days": 4,
+      "source": "OFR FSI",
+      "unit": "index"
+    },
+    "UST10Y_AUCTION_BTC": {
+      "status": "stale",
+      "date": "2026-08-12",
+      "value": 2.53,
+      "previous_date": "2026-07-23",
+      "previous_value": 2.3,
+      "change": 0.22999999999999998,
+      "age_days": 116,
+      "source": "Treasury Fiscal Data 10-year note auction",
+      "unit": "bid-to-cover ratio"
+    },
+    "JGB30": {
+      "status": "ok",
+      "date": "2026-12-03",
+      "value": 4.039,
+      "previous_date": "2026-12-02",
+      "previous_value": 3.996,
+      "change": 0.042999999999999705,
+      "age_days": 3,
+      "source": "Ministry of Finance Japan JGB 30Y",
+      "unit": "percent"
+    },
+    "JGB10_DAILY": {
+      "status": "ok",
+      "date": "2026-12-03",
+      "value": 2.81,
+      "previous_date": "2026-12-02",
+      "previous_value": 2.783,
+      "change": 0.027000000000000135,
+      "age_days": 3,
+      "source": "Ministry of Finance Japan JGB 10Y",
+      "unit": "percent"
+    },
+    "GOLD": {
+      "status": "ok",
+      "date": "2026-12-04",
+      "value": 3783.300048828125,
+      "previous_date": "2026-12-03",
+      "previous_value": 3770.89990234375,
+      "change": 12.400146484375,
+      "age_days": 2,
+      "source": "Yahoo Finance COMEX gold futures proxy (not spot)",
+      "unit": "USD per troy ounce"
+    },
+    "MOVE": {
+      "status": "ok",
+      "date": "2026-12-04",
+      "value": 90.43000030517578,
+      "previous_date": "2026-12-03",
+      "previous_value": 92.72000122070312,
+      "change": -2.2900009155273438,
+      "age_days": 2,
+      "source": "Yahoo Finance MOVE index",
+      "unit": "index"
+    },
+    "BASIS_PROXY": {
+      "status": "ok",
+      "date": "2026-12-01",
+      "value": 2468464.0,
+      "previous_date": "2026-11-24",
+      "previous_value": 2566916.0,
+      "change": -98452.0,
+      "age_days": 5,
+      "source": "CFTC TFF 10-year Treasury futures leveraged funds",
+      "unit": "net short contracts",
+      "proxy": true,
+      "limitation": "Net futures shorts are not identified basis trades"
+    },
+    "GPR": {
+      "status": "ok",
+      "date": "2026-12-01",
+      "value": 136.60072326660156,
+      "previous_date": "2026-11-30",
+      "previous_value": 118.60856628417969,
+      "change": 17.992156982421875,
+      "age_days": 5,
+      "source": "Caldara-Iacoviello daily GPR",
+      "unit": "index",
+      "source_url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.xls",
+      "download_date": "2026-12-06",
+      "release_frequency": "weekly",
+      "revisable": true
+    }
+  },
+  "feature_counts": {
+    "Cboe VIX9D": 3747,
+    "OFR FSI": 6554,
+    "Treasury Fiscal Data 10-year note auction": 0,
+    "TreasuryDirect 10-year note auction": 0,
+    "Ministry of Finance Japan JGB 30Y": 6336,
+    "Ministry of Finance Japan JGB 10Y": 9623,
+    "Yahoo Finance COMEX gold futures proxy (not spot)": 6333,
+    "Yahoo Finance MOVE index": 5688,
+    "CFTC TFF 10-year Treasury futures leveraged funds": 1013,
+    "Caldara-Iacoviello daily GPR": 15053
+  },
+  "groups": {
+    "market": {
+      "inputs": [
+        "Cboe VIX9D",
+        "Yahoo Finance MOVE index"
+      ],
+      "events": {
+        "GFC": {
+          "7": {
+            "eligible": 0,
+            "signals": 0
+          },
+          "14": {
+            "eligible": 0,
+            "signals": 0
+          },
+          "30": {
+            "eligible": 0,
+            "signals": 0
+          },
+          "60": {
+            "eligible": 0,
+            "signals": 0
+          }
+        },
+        "Repo": {
+          "7": {
+            "eligible": 5,
+            "signals": 0
+          },
+          "14": {
+            "eligible": 10,
+            "signals": 0
+          },
+          "30": {
+            "eligible": 21,
+            "signals": 0
+          },
+          "60": {
+            "eligible": 42,
+            "signals": 4
+          }
+        },
+        "Covid": {
+          "7": {
+            "eligible": 5,
+            "signals": 3
+          },
+          "14": {
+            "eligible": 10,
+            "signals": 7
+          },
+          "30": {
+            "eligible": 20,
+            "signals": 10
+          },
+          "60": {
+            "eligible": 42,
+            "signals": 17
+          }
+        },
+        "SVB": {
+          "7": {
+            "eligible": 5,
+            "signals": 0
+          },
+          "14": {
+            "eligible": 10,
+            "signals": 0
+          },
+          "30": {
+            "eligible": 22,
+            "signals": 0
+          },
+          "60": {
+            "eligible": 44,
+            "signals": 0
+          }
+        },
+        "Carry": {
+          "7": {
+            "eligible": 5,
+            "signals": 0
+          },
+          "14": {
+            "eligible": 10,
+            "signals": 0
+          },
+          "30": {
+            "eligible": 20,
+            "signals": 0
+          },
+          "60": {
+            "eligible": 42,
+            "signals": 0
+          }
+        }
+      },
+      "annual_comparison": {
+        "2012": {
+          "eligible": 251,
+          "signals": 0
+        },
+        "2013": {
+          "eligible": 251,
+          "signals": 1
+        },
+        "2014": {
+          "eligible": 261,
+          "signals": 4
+        },
+        "2015": {
+          "eligible": 261,
+          "signals": 9
+        },
+        "2016": {
+          "eligible": 261,
+          "signals": 11
+        },
+        "2017": {
+          "eligible": 260,
+          "signals": 1
+        },
+        "2018": {
+          "eligible": 261,
+          "signals": 16
+        },
+        "2019": {
+          "eligible": 175,
+          "signals": 5
+        },
+        "2020": {
+          "eligible": 175,
+          "signals": 0
+        },
+        "2021": {
+          "eligible": 261,
+          "signals": 10
+        },
+        "2022": {
+          "eligible": 260,
+          "signals": 15
+        },
+        "2023": {
+          "eligible": 173,
+          "signals": 1
+        },
+        "2024": {
+          "eligible": 175,
+          "signals": 1
+        },
+        "2025": {
+          "eligible": 261,
+          "signals": 12
+        },
+        "2026": {
+          "eligible": 242,
+          "signals": 3
+        }
+      }
+    },
+    "system": {
+      "inputs": [
+        "OFR FSI",
+        "Cboe VIX9D"
+      ],
+      "events": {
+        "GFC": {
+          "7": {
+            "eligible": 0,
+            "signals": 0
+          },
+          "14": {
+            "eligible": 0,
+            "signals": 0
+          },
+          "30": {
+            "eligible": 0,
+            "signals": 0
+          },
+          "60": {
+            "eligible": 0,
+            "signals": 0
+          }
+        },
+        "Repo": {
+          "7": {
+            "eligible": 5,
+            "signals": 0
+          },
+          "14": {
+            "eligible": 10,
+            "signals": 0
+          },
+          "30": {
+            "eligible": 21,
+            "signals": 0
+          },
+          "60": {
+            "eligible": 42,
+            "signals": 2
+          }
+        },
+        "Covid": {
+          "7": {
+            "eligible": 5,
+            "signals": 3
+          },
+          "14": {
+            "eligible": 10,
+            "signals": 7
+          },
+          "30": {
+            "eligible": 20,
+            "signals": 7
+          },
+          "60": {
+            "eligible": 42,
+            "signals": 9
+          }
+        },
+        "SVB": {
+          "7": {
+            "eligible": 5,
+            "signals": 0
+          },
+          "14": {
+            "eligible": 10,
+            "signals": 0
+          },
+          "30": {
+            "eligible": 22,
+            "signals": 0
+          },
+          "60": {
+            "eligible": 44,
+            "signals": 0
+          }
+        },
+        "Carry": {
+          "7": {
+            "eligible": 5,
+            "signals": 0
+          },
+          "14": {
+            "eligible": 10,
+            "signals": 0
+          },
+          "30": {
+            "eligible": 20,
+            "signals": 0
+          },
+          "60": {
+            "eligible": 42,
+            "signals": 0
+          }
+        }
+      },
+      "annual_comparison": {
+        "2012": {
+          "eligible": 252,
+          "signals": 1
+        },
+        "2013": {
+          "eligible": 261,
+          "signals": 0
+        },
+        "2014": {
+          "eligible": 261,
+          "signals": 11
+        },
+        "2015": {
+          "eligible": 261,
+          "signals": 7
+        },
+        "2016": {
+          "eligible": 261,
+          "signals": 13
+        },
+        "2017": {
+          "eligible": 260,
+          "signals": 1
+        },
+        "2018": {
+          "eligible": 261,
+          "signals": 21
+        },
+        "2019": {
+          "eligible": 175,
+          "signals": 3
+        },
+        "2020": {
+          "eligible": 175,
+          "signals": 8
+        },
+        "2021": {
+          "eligible": 261,
+          "signals": 8
+        },
+        "2022": {
+          "eligible": 260,
+          "signals": 13
+        },
+        "2023": {
+          "eligible": 173,
+          "signals": 0
+        },
+        "2024": {
+          "eligible": 175,
+          "signals": 0
+        },
+        "2025": {
+          "eligible": 261,
+          "signals": 8
+        },
+        "2026": {
+          "eligible": 242,
+          "signals": 7
+        }
+      }
+    },
+    "japan": {
+      "inputs": [
+        "Ministry of Finance Japan JGB 10Y",
+        "Ministry of Finance Japan JGB 30Y"
+      ],
+      "events": {
+        "GFC": {
+          "7": {
+            "eligible": 5,
+            "signals": 0
+          },
+          "14": {
+            "eligible": 10,
+            "signals": 0
+          },
+          "30": {
+            "eligible": 20,
+            "signals": 0
+          },
+          "60": {
+            "eligible": 42,
+            "signals": 1
+          }
+        },
+        "Repo": {
+          "7": {
+            "eligible": 5,
+            "signals": 4
+          },
+          "14": {
+            "eligible": 10,
+            "signals": 5
+          },
+          "30": {
+            "eligible": 21,
+            "signals": 5
+          },
+          "60": {
+            "eligible": 42,
+            "signals": 5
+          }
+        },
+        "Covid": {
+          "7": {
+            "eligible": 5,
+            "signals": 0
+          },
+          "14": {
+            "eligible": 10,
+            "signals": 0
+          },
+          "30": {
+            "eligible": 20,
+            "signals": 0
+          },
+          "60": {
+            "eligible": 42,
+            "signals": 0
+          }
+        },
+        "SVB": {
+          "7": {
+            "eligible": 5,
+            "signals": 0
+          },
+          "14": {
+            "eligible": 10,
+            "signals": 0
+          },
+          "30": {
+            "eligible": 22,
+            "signals": 0
+          },
+          "60": {
+            "eligible": 44,
+            "signals": 1
+          }
+        },
+        "Carry": {
+          "7": {
+            "eligible": 5,
+            "signals": 0
+          },
+          "14": {
+            "eligible": 10,
+            "signals": 0
+          },
+          "30": {
+            "eligible": 20,
+            "signals": 0
+          },
+          "60": {
+            "eligible": 42,
+            "signals": 3
+          }
+        }
+      },
+      "annual_comparison": {
+        "2007": {
+          "eligible": 259,
+          "signals": 11
+        },
+        "2008": {
+          "eligible": 169,
+          "signals": 6
+        },
+        "2009": {
+          "eligible": 258,
+          "signals": 6
+        },
+        "2010": {
+          "eligible": 260,
+          "signals": 11
+        },
+        "2011": {
+          "eligible": 259,
+          "signals": 2
+        },
+        "2012": {
+          "eligible": 261,
+          "signals": 2
+        },
+        "2013": {
+          "eligible": 255,
+          "signals": 13
+        },
+        "2014": {
+          "eligible": 256,
+          "signals": 0
+        },
+        "2015": {
+          "eligible": 258,
+          "signals": 25
+        },
+        "2016": {
+          "eligible": 260,
+          "signals": 28
+        },
+        "2017": {
+          "eligible": 259,
+          "signals": 0
+        },
+        "2018": {
+          "eligible": 259,
+          "signals": 5
+        },
+        "2019": {
+          "eligible": 160,
+          "signals": 4
+        },
+        "2020": {
+          "eligible": 170,
+          "signals": 4
+        },
+        "2021": {
+          "eligible": 260,
+          "signals": 3
+        },
+        "2022": {
+          "eligible": 259,
+          "signals": 19
+        },
+        "2023": {
+          "eligible": 173,
+          "signals": 29
+        },
+        "2024": {
+          "eligible": 173,
+          "signals": 22
+        },
+        "2025": {
+          "eligible": 256,
+          "signals": 31
+        },
+        "2026": {
+          "eligible": 239,
+          "signals": 35
+        }
+      }
+    },
+    "leverage": {
+      "inputs": [
+        "CFTC TFF 10-year Treasury futures leveraged funds",
+        "Yahoo Finance MOVE index"
+      ],
+      "events": {
+        "GFC": {
+          "7": {
+            "eligible": 5,
+            "signals": 0
+          },
+          "14": {
+            "eligible": 10,
+            "signals": 0
+          },
+          "30": {
+            "eligible": 20,
+            "signals": 0
+          },
+          "60": {
+            "eligible": 42,
+            "signals": 0
+          }
+        },
+        "Repo": {
+          "7": {
+            "eligible": 5,
+            "signals": 0
+          },
+          "14": {
+            "eligible": 10,
+            "signals": 0
+          },
+          "30": {
+            "eligible": 21,
+            "signals": 0
+          },
+          "60": {
+            "eligible": 42,
+            "signals": 5
+          }
+        },
+        "Covid": {
+          "7": {
+            "eligible": 5,
+            "signals": 0
+          },
+          "14": {
+            "eligible": 10,
+            "signals": 0
+          },
+          "30": {
+            "eligible": 20,
+            "signals": 0
+          },
+          "60": {
+            "eligible": 42,
+            "signals": 0
+          }
+        },
+        "SVB": {
+          "7": {
+            "eligible": 5,
+            "signals": 0
+          },
+          "14": {
+            "eligible": 10,
+            "signals": 0
+          },
+          "30": {
+            "eligible": 22,
+            "signals": 0
+          },
+          "60": {
+            "eligible": 44,
+            "signals": 0
+          }
+        },
+        "Carry": {
+          "7": {
+            "eligible": 5,
+            "signals": 0
+          },
+          "14": {
+            "eligible": 10,
+            "signals": 0
+          },
+          "30": {
+            "eligible": 20,
+            "signals": 0
+          },
+          "60": {
+            "eligible": 42,
+            "signals": 0
+          }
+        }
+      },
+      "annual_comparison": {
+        "2007": {
+          "eligible": 120,
+          "signals": 3
+        },
+        "2008": {
+          "eligible": 175,
+          "signals": 0
+        },
+        "2009": {
+          "eligible": 261,
+          "signals": 0
+        },
+        "2010": {
+          "eligible": 261,
+          "signals": 0
+        },
+        "2011": {
+          "eligible": 260,
+          "signals": 0
+        },
+        "2012": {
+          "eligible": 260,
+          "signals": 3
+        },
+        "2013": {
+          "eligible": 251,
+          "signals": 1
+        },
+        "2014": {
+          "eligible": 261,
+          "signals": 3
+        },
+        "2015": {
+          "eligible": 261,
+          "signals": 0
+        },
+        "2016": {
+          "eligible": 261,
+          "signals": 0
+        },
+        "2017": {
+          "eligible": 260,
+          "signals": 3
+        },
+        "2018": {
+          "eligible": 261,
+          "signals": 1
+        },
+        "2019": {
+          "eligible": 175,
+          "signals": 0
+        },
+        "2020": {
+          "eligible": 175,
+          "signals": 1
+        },
+        "2021": {
+          "eligible": 261,
+          "signals": 13
+        },
+        "2022": {
+          "eligible": 260,
+          "signals": 14
+        },
+        "2023": {
+          "eligible": 173,
+          "signals": 0
+        },
+        "2024": {
+          "eligible": 175,
+          "signals": 0
+        },
+        "2025": {
+          "eligible": 261,
+          "signals": 1
+        },
+        "2026": {
+          "eligible": 242,
+          "signals": 2
+        }
+      }
+    }
+  }
+}

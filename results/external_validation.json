@@ -61,9 +61,9 @@
       "status": "ok",
       "date": "2026-12-04",
       "value": 3783.300048828125,
-      "previous_date": "2026-12-01",
-      "previous_value": 3783.300048828125,
-      "change": 0.0,
+      "previous_date": "2026-12-03",
+      "previous_value": 3770.89990234375,
+      "change": 12.400146484375,
       "age_days": 2,
       "source": "Yahoo Finance COMEX gold futures proxy (not spot)",
       "unit": "USD per troy ounce"
@@ -71,10 +71,10 @@
     "MOVE": {
       "status": "ok",
       "date": "2026-12-04",
-      "value": 90.42780303955078,
-      "previous_date": "2026-12-01",
-      "previous_value": 90.43000030517578,
-      "change": -0.002197265625,
+      "value": 90.43000030517578,
+      "previous_date": "2026-12-03",
+      "previous_value": 92.72000122070312,
+      "change": -2.2900009155273438,
       "age_days": 2,
       "source": "Yahoo Finance MOVE index",
       "unit": "index"
@@ -720,248 +720,248 @@
       "holdout_comparison_signals": 917
     },
     "Yahoo Finance COMEX gold futures proxy (not spot)": {
-      "count": 270,
-      "first": "2000-09-01",
+      "count": 6592,
+      "first": "2000-08-30",
       "last": "2026-12-04",
       "assumed_lag_days": 2,
       "events": {
         "GFC": {
           "7": {
-            "observations": 0,
+            "observations": 5,
             "signals": 0,
-            "detected": null
+            "detected": false
           },
           "14": {
-            "observations": 0,
+            "observations": 9,
             "signals": 0,
-            "detected": null
+            "detected": false
           },
           "30": {
-            "observations": 0,
+            "observations": 21,
             "signals": 0,
-            "detected": null
+            "detected": false
           },
           "60": {
-            "observations": 0,
-            "signals": 0,
-            "detected": null
+            "observations": 43,
+            "signals": 10,
+            "detected": true
           }
         },
         "Repo": {
           "7": {
-            "observations": 0,
-            "signals": 0,
-            "detected": null
+            "observations": 5,
+            "signals": 5,
+            "detected": true
           },
           "14": {
-            "observations": 0,
-            "signals": 0,
-            "detected": null
+            "observations": 9,
+            "signals": 9,
+            "detected": true
           },
           "30": {
-            "observations": 0,
-            "signals": 0,
-            "detected": null
+            "observations": 20,
+            "signals": 20,
+            "detected": true
           },
           "60": {
-            "observations": 0,
-            "signals": 0,
-            "detected": null
+            "observations": 42,
+            "signals": 42,
+            "detected": true
           }
         },
         "Covid": {
           "7": {
-            "observations": 0,
-            "signals": 0,
-            "detected": null
+            "observations": 5,
+            "signals": 5,
+            "detected": true
           },
           "14": {
-            "observations": 0,
-            "signals": 0,
-            "detected": null
+            "observations": 10,
+            "signals": 10,
+            "detected": true
           },
           "30": {
-            "observations": 0,
-            "signals": 0,
-            "detected": null
+            "observations": 21,
+            "signals": 21,
+            "detected": true
           },
           "60": {
-            "observations": 0,
-            "signals": 0,
-            "detected": null
+            "observations": 42,
+            "signals": 42,
+            "detected": true
           }
         },
         "SVB": {
           "7": {
-            "observations": 0,
+            "observations": 5,
             "signals": 0,
-            "detected": null
+            "detected": false
           },
           "14": {
-            "observations": 0,
+            "observations": 10,
             "signals": 0,
-            "detected": null
+            "detected": false
           },
           "30": {
-            "observations": 0,
+            "observations": 21,
             "signals": 0,
-            "detected": null
+            "detected": false
           },
           "60": {
-            "observations": 0,
-            "signals": 0,
-            "detected": null
+            "observations": 40,
+            "signals": 2,
+            "detected": true
           }
         },
         "Carry": {
           "7": {
-            "observations": 0,
-            "signals": 0,
-            "detected": null
+            "observations": 5,
+            "signals": 5,
+            "detected": true
           },
           "14": {
-            "observations": 0,
-            "signals": 0,
-            "detected": null
+            "observations": 10,
+            "signals": 10,
+            "detected": true
           },
           "30": {
-            "observations": 0,
-            "signals": 0,
-            "detected": null
+            "observations": 21,
+            "signals": 21,
+            "detected": true
           },
           "60": {
-            "observations": 0,
-            "signals": 0,
-            "detected": null
+            "observations": 42,
+            "signals": 42,
+            "detected": true
           }
         }
       },
-      "comparison_count": 18,
-      "comparison_signals": 18,
-      "holdout_comparison_count": 18,
-      "holdout_comparison_signals": 18
+      "comparison_count": 5918,
+      "comparison_signals": 2481,
+      "holdout_comparison_count": 1661,
+      "holdout_comparison_signals": 776
     },
     "Yahoo Finance MOVE index": {
-      "count": 290,
-      "first": "2002-12-01",
+      "count": 5950,
+      "first": "2002-11-12",
       "last": "2026-12-04",
       "assumed_lag_days": 2,
       "events": {
         "GFC": {
           "7": {
-            "observations": 0,
+            "observations": 5,
             "signals": 0,
-            "detected": null
+            "detected": false
           },
           "14": {
-            "observations": 0,
+            "observations": 9,
             "signals": 0,
-            "detected": null
+            "detected": false
           },
           "30": {
-            "observations": 0,
+            "observations": 21,
             "signals": 0,
-            "detected": null
+            "detected": false
           },
           "60": {
-            "observations": 0,
+            "observations": 43,
             "signals": 0,
-            "detected": null
+            "detected": false
           }
         },
         "Repo": {
           "7": {
-            "observations": 0,
+            "observations": 5,
             "signals": 0,
-            "detected": null
+            "detected": false
           },
           "14": {
-            "observations": 0,
+            "observations": 9,
             "signals": 0,
-            "detected": null
+            "detected": false
           },
           "30": {
-            "observations": 0,
-            "signals": 0,
-            "detected": null
+            "observations": 20,
+            "signals": 5,
+            "detected": true
           },
           "60": {
-            "observations": 0,
-            "signals": 0,
-            "detected": null
+            "observations": 42,
+            "signals": 6,
+            "detected": true
           }
         },
         "Covid": {
           "7": {
-            "observations": 0,
-            "signals": 0,
-            "detected": null
+            "observations": 5,
+            "signals": 5,
+            "detected": true
           },
           "14": {
-            "observations": 0,
-            "signals": 0,
-            "detected": null
+            "observations": 10,
+            "signals": 10,
+            "detected": true
           },
           "30": {
-            "observations": 0,
-            "signals": 0,
-            "detected": null
+            "observations": 21,
+            "signals": 12,
+            "detected": true
           },
           "60": {
-            "observations": 0,
-            "signals": 0,
-            "detected": null
+            "observations": 42,
+            "signals": 12,
+            "detected": true
           }
         },
         "SVB": {
           "7": {
-            "observations": 0,
+            "observations": 5,
             "signals": 0,
-            "detected": null
+            "detected": false
           },
           "14": {
-            "observations": 0,
+            "observations": 10,
             "signals": 0,
-            "detected": null
+            "detected": false
           },
           "30": {
-            "observations": 0,
+            "observations": 21,
             "signals": 0,
-            "detected": null
+            "detected": false
           },
           "60": {
-            "observations": 0,
+            "observations": 40,
             "signals": 0,
-            "detected": null
+            "detected": false
           }
         },
         "Carry": {
           "7": {
-            "observations": 1,
+            "observations": 5,
             "signals": 0,
             "detected": false
           },
           "14": {
-            "observations": 1,
+            "observations": 10,
             "signals": 0,
             "detected": false
           },
           "30": {
-            "observations": 1,
+            "observations": 21,
             "signals": 0,
             "detected": false
           },
           "60": {
-            "observations": 2,
+            "observations": 42,
             "signals": 0,
             "detected": false
           }
         }
       },
-      "comparison_count": 34,
-      "comparison_signals": 0,
-      "holdout_comparison_count": 34,
-      "holdout_comparison_signals": 0
+      "comparison_count": 5278,
+      "comparison_signals": 324,
+      "holdout_comparison_count": 1644,
+      "holdout_comparison_signals": 189
     },
     "CFTC TFF 10-year Treasury futures leveraged funds": {
       "count": 1069,
