@@ -33,6 +33,8 @@ def main():
     report["diagnostics"]=diagnostics(data)
     report["data_quality"]={"implemented_count":len(data),"fresh_count":sum(v["status"]=="ok" for v in data.values()),"missing_or_stale":[k for k,v in data.items() if v["status"]!="ok"],"not_implemented":["VIX9D","MOVE","OFR_FSI","GOLD","JGB30","TREASURY_AUCTIONS","PRIVATE_CREDIT","BASIS_TRADE","MARKET_DEPTH","GEOPOLITICS"]}
     report["review_required"]=bool(report["analytics"]["alerts"] or report["diagnostics"]["signals"])
+    from alert_policy import classify
+    report["alert_policy"]=classify(report)
     p=pathlib.Path("results");p.mkdir(exist_ok=True)
     if (p/"latest.json").exists():
         prior=json.loads((p/"latest.json").read_text())
