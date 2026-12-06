@@ -72,8 +72,8 @@ def move():
     except Exception: return yahoo("^MOVE","Yahoo Finance MOVE index","index")
 def basis_proxy():
     from urllib.parse import urlencode
-    q=urlencode({"$where":"cftc_contract_market_code='043602' AND futures_or_options='FutOnly'","$order":"report_date_as_yyyy_mm_dd DESC","$limit":12})
-    rows=json.loads(get("https://publicreporting.cftc.gov/resource/udgc-27he.json?"+q))
+    q=urlencode({"$where":"cftc_contract_market_code='043602'","$order":"report_date_as_yyyy_mm_dd DESC","$limit":12})
+    rows=json.loads(get("https://publicreporting.cftc.gov/resource/gpe5-46if.json?"+q))
     r=series([(x["report_date_as_yyyy_mm_dd"],float(x["lev_money_positions_short"])-float(x["lev_money_positions_long"])) for x in rows],"CFTC TFF 10-year Treasury futures leveraged funds","net short contracts",18)
     r.update(proxy=True,limitation="Net futures shorts are not identified basis trades")
     return r
@@ -84,5 +84,5 @@ def collect_external():
     out={}
     for key,fn in [("VIX9D",cboe),("OFR_FSI",ofr),("UST10Y_AUCTION_BTC",auction_best),("JGB30",lambda:jgb("30Y")),("JGB10_DAILY",lambda:jgb("10Y")),("GOLD",gold),("MOVE",move),("BASIS_PROXY",basis_proxy)]:
         try: out[key]=fn()
-        except Exception as e: out[key]={"status":"error","error":type(e).__name__,"source":key}
+        except Exception as e: out[key]={"status":"error","error":type(e).__name__,"http_status":getattr(e,"code",None),"source":key}
     return out
