@@ -4,6 +4,7 @@ from analytics import evaluate
 from diagnostics import diagnostics
 IDS=["DGS10","DGS30","BAMLH0A0HYM2","BAMLH0A3HYC","BAMLC0A0CM","SOFR","IORB","WPC","WREPO","DCOILBRENTEU","T10YIE","STLFSI4","NFCI","ANFCI","VIXCLS"]
 IDS += ["EFFR","VXVCLS","DEXJPUS","SP500","NASDAQCOM","DTWEXBGS"]
+IDS += ["BAA10Y","AAA10Y","T10Y3M","TEDRATE"]
 def fetch(s):
     for i in range(3):
         try:
