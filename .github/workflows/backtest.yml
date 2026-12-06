@@ -9,7 +9,7 @@ concurrency:
 jobs:
   backtest:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,6 +28,7 @@ jobs:
           python backtest.py
           python daily_validation.py
           python external_validation.py
+          python compound_validation.py
       - name: Save results
         run: |
           git config user.name "github-actions[bot]"
