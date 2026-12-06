@@ -20,12 +20,16 @@ jobs:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: |
           test -n "$FRED_API_KEY"
+          python -m py_compile *.py
+          python -m unittest test_models
+          python collect.py
+          python report_payload.py
           python backtest.py
           python daily_validation.py
       - name: Save results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add results/backtest.json results/daily_validation.json
+          git add results/
           git diff --cached --quiet || git commit -m "Update exploratory backtest"
           git push
