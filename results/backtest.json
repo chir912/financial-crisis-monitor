@@ -21,7 +21,11 @@
     "DEXJPUS": 5234,
     "SP500": 2513,
     "NASDAQCOM": 5265,
-    "DTWEXBGS": 5240
+    "DTWEXBGS": 5240,
+    "BAA10Y": 5229,
+    "AAA10Y": 5229,
+    "T10Y3M": 5235,
+    "TEDRATE": 3942
   },
   "events": {
     "GFC": {
