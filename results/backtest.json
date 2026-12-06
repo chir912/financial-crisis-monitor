@@ -1,0 +1,1436 @@
+{
+  "method": "revised historical observations; observation date is not release date; not out-of-sample",
+  "coverage": {
+    "DGS10": 5234,
+    "DGS30": 5234,
+    "BAMLH0A0HYM2": 786,
+    "BAMLH0A3HYC": 786,
+    "BAMLC0A0CM": 785,
+    "SOFR": 2165,
+    "IORB": 1958,
+    "WPC": 1092,
+    "WREPO": 1092,
+    "DCOILBRENTEU": 5261,
+    "T10YIE": 5235,
+    "STLFSI4": 1091,
+    "NFCI": 1091,
+    "ANFCI": 1091,
+    "VIXCLS": 5297
+  },
+  "events": {
+    "GFC": {
+      "-60": {
+        "date": "2008-07-17",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 3.41,
+            "credit": null,
+            "funding": 5.7,
+            "leverage": null,
+            "inflation": 5.29,
+            "observed_stress": 7.2
+          },
+          "official_score": null,
+          "alerts": [
+            {
+              "series": "STLFSI4",
+              "value": 1.8183,
+              "threshold": 1
+            },
+            {
+              "series": "NFCI",
+              "value": 0.757,
+              "threshold": 0.5
+            },
+            {
+              "series": "WREPO",
+              "value": 111143.0,
+              "threshold": 50000
+            }
+          ],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": 1.8183,
+            "NFCI": 0.757,
+            "ANFCI": 1.327,
+            "VIXCLS": 25.01
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "-30": {
+        "date": "2008-08-16",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 2.88,
+            "credit": null,
+            "funding": 5.88,
+            "leverage": null,
+            "inflation": 3.16,
+            "observed_stress": 6.55
+          },
+          "official_score": null,
+          "alerts": [
+            {
+              "series": "STLFSI4",
+              "value": 1.5586,
+              "threshold": 1
+            },
+            {
+              "series": "NFCI",
+              "value": 0.682,
+              "threshold": 0.5
+            },
+            {
+              "series": "WREPO",
+              "value": 105786.0,
+              "threshold": 50000
+            }
+          ],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": 1.5586,
+            "NFCI": 0.682,
+            "ANFCI": 1.171,
+            "VIXCLS": 19.58
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "-14": {
+        "date": "2008-09-01",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 2.83,
+            "credit": null,
+            "funding": 5.92,
+            "leverage": null,
+            "inflation": 3.35,
+            "observed_stress": 6.89
+          },
+          "official_score": null,
+          "alerts": [
+            {
+              "series": "STLFSI4",
+              "value": 1.5802,
+              "threshold": 1
+            },
+            {
+              "series": "NFCI",
+              "value": 0.848,
+              "threshold": 0.5
+            },
+            {
+              "series": "WREPO",
+              "value": 103393.0,
+              "threshold": 50000
+            }
+          ],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": 1.5802,
+            "NFCI": 0.848,
+            "ANFCI": 1.242,
+            "VIXCLS": 20.65
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "-7": {
+        "date": "2008-09-08",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 2.4,
+            "credit": null,
+            "funding": 5.95,
+            "leverage": null,
+            "inflation": 2.28,
+            "observed_stress": 7.67
+          },
+          "official_score": null,
+          "alerts": [
+            {
+              "series": "STLFSI4",
+              "value": 1.852,
+              "threshold": 1
+            },
+            {
+              "series": "NFCI",
+              "value": 1.017,
+              "threshold": 0.5
+            },
+            {
+              "series": "WREPO",
+              "value": 115893.0,
+              "threshold": 50000
+            }
+          ],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": 1.852,
+            "NFCI": 1.017,
+            "ANFCI": 1.382,
+            "VIXCLS": 22.64
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "0": {
+        "date": "2008-09-15",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 1.99,
+            "credit": null,
+            "funding": 5.99,
+            "leverage": null,
+            "inflation": 1.69,
+            "observed_stress": 8.53
+          },
+          "official_score": null,
+          "alerts": [
+            {
+              "series": "STLFSI4",
+              "value": 2.0094,
+              "threshold": 1
+            },
+            {
+              "series": "NFCI",
+              "value": 1.238,
+              "threshold": 0.5
+            },
+            {
+              "series": "WREPO",
+              "value": 110821.0,
+              "threshold": 50000
+            }
+          ],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": 2.0094,
+            "NFCI": 1.238,
+            "ANFCI": 1.663,
+            "VIXCLS": 31.7
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "7": {
+        "date": "2008-09-22",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 2.8,
+            "credit": null,
+            "funding": 6.08,
+            "leverage": null,
+            "inflation": 2.25,
+            "observed_stress": 9.36
+          },
+          "official_score": null,
+          "alerts": [
+            {
+              "series": "STLFSI4",
+              "value": 4.172,
+              "threshold": 1
+            },
+            {
+              "series": "NFCI",
+              "value": 1.518,
+              "threshold": 0.5
+            },
+            {
+              "series": "WREPO",
+              "value": 124500.0,
+              "threshold": 50000
+            }
+          ],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": 4.172,
+            "NFCI": 1.518,
+            "ANFCI": 2.121,
+            "VIXCLS": 33.85
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "30": {
+        "date": "2008-10-15",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 2.86,
+            "credit": null,
+            "funding": 8.98,
+            "leverage": null,
+            "inflation": 0.38,
+            "observed_stress": 10.0
+          },
+          "official_score": null,
+          "alerts": [
+            {
+              "series": "VIXCLS",
+              "value": 69.25,
+              "threshold": 40
+            },
+            {
+              "series": "STLFSI4",
+              "value": 9.682,
+              "threshold": 1
+            },
+            {
+              "series": "NFCI",
+              "value": 2.331,
+              "threshold": 0.5
+            },
+            {
+              "series": "WREPO",
+              "value": 80000.0,
+              "threshold": 50000
+            }
+          ],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": 9.682,
+            "NFCI": 2.331,
+            "ANFCI": 3.425,
+            "VIXCLS": 69.25
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "60": {
+        "date": "2008-11-14",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 2.42,
+            "credit": null,
+            "funding": 8.77,
+            "leverage": null,
+            "inflation": 0.0,
+            "observed_stress": 10.0
+          },
+          "official_score": null,
+          "alerts": [
+            {
+              "series": "VIXCLS",
+              "value": 66.31,
+              "threshold": 40
+            },
+            {
+              "series": "STLFSI4",
+              "value": 6.0619,
+              "threshold": 1
+            },
+            {
+              "series": "NFCI",
+              "value": 2.985,
+              "threshold": 0.5
+            },
+            {
+              "series": "WREPO",
+              "value": 80000.0,
+              "threshold": 50000
+            }
+          ],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": 6.0619,
+            "NFCI": 2.985,
+            "ANFCI": 3.682,
+            "VIXCLS": 66.31
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      }
+    },
+    "repo": {
+      "-60": {
+        "date": "2019-07-19",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 0.0,
+            "credit": null,
+            "funding": 0.0,
+            "leverage": null,
+            "inflation": 0.06,
+            "observed_stress": 0.2
+          },
+          "official_score": null,
+          "alerts": [],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": -0.3493,
+            "NFCI": -0.579,
+            "ANFCI": -0.607,
+            "VIXCLS": 14.45
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "-30": {
+        "date": "2019-08-18",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 0.0,
+            "credit": null,
+            "funding": 0.0,
+            "leverage": null,
+            "inflation": 0.0,
+            "observed_stress": 0.9
+          },
+          "official_score": null,
+          "alerts": [],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": 0.1718,
+            "NFCI": -0.546,
+            "ANFCI": -0.548,
+            "VIXCLS": 18.47
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "-14": {
+        "date": "2019-09-03",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 0.0,
+            "credit": null,
+            "funding": 0.0,
+            "leverage": null,
+            "inflation": 0.0,
+            "observed_stress": 0.62
+          },
+          "official_score": null,
+          "alerts": [],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": -0.0383,
+            "NFCI": -0.525,
+            "ANFCI": -0.524,
+            "VIXCLS": 19.66
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "-7": {
+        "date": "2019-09-10",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 0.0,
+            "credit": null,
+            "funding": 0.0,
+            "leverage": null,
+            "inflation": 0.26,
+            "observed_stress": 0.56
+          },
+          "official_score": null,
+          "alerts": [],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": -0.0778,
+            "NFCI": -0.518,
+            "ANFCI": -0.529,
+            "VIXCLS": 15.2
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "0": {
+        "date": "2019-09-17",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 0.0,
+            "credit": null,
+            "funding": 0.0,
+            "leverage": null,
+            "inflation": 0.31,
+            "observed_stress": 0.18
+          },
+          "official_score": null,
+          "alerts": [],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": -0.3635,
+            "NFCI": -0.512,
+            "ANFCI": -0.538,
+            "VIXCLS": 14.44
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "7": {
+        "date": "2019-09-24",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 0.0,
+            "credit": null,
+            "funding": 0.92,
+            "leverage": null,
+            "inflation": 0.23,
+            "observed_stress": 0.47
+          },
+          "official_score": null,
+          "alerts": [],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": -0.1512,
+            "NFCI": -0.509,
+            "ANFCI": -0.542,
+            "VIXCLS": 17.05
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "30": {
+        "date": "2019-10-17",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 0.0,
+            "credit": null,
+            "funding": 5.0,
+            "leverage": null,
+            "inflation": 0.0,
+            "observed_stress": 0.87
+          },
+          "official_score": null,
+          "alerts": [
+            {
+              "series": "WREPO",
+              "value": 174364.0,
+              "threshold": 50000
+            }
+          ],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": 0.1553,
+            "NFCI": -0.522,
+            "ANFCI": -0.522,
+            "VIXCLS": 13.79
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "60": {
+        "date": "2019-11-16",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 0.0,
+            "credit": null,
+            "funding": 5.0,
+            "leverage": null,
+            "inflation": 0.18,
+            "observed_stress": 0.53
+          },
+          "official_score": null,
+          "alerts": [
+            {
+              "series": "WREPO",
+              "value": 213514.0,
+              "threshold": 50000
+            }
+          ],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": -0.1016,
+            "NFCI": -0.574,
+            "ANFCI": -0.602,
+            "VIXCLS": 12.05
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      }
+    },
+    "covid": {
+      "-60": {
+        "date": "2020-01-16",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 0.0,
+            "credit": null,
+            "funding": 5.0,
+            "leverage": null,
+            "inflation": 0.26,
+            "observed_stress": 0.2
+          },
+          "official_score": null,
+          "alerts": [
+            {
+              "series": "WREPO",
+              "value": 223850.0,
+              "threshold": 50000
+            }
+          ],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": -0.347,
+            "NFCI": -0.587,
+            "ANFCI": -0.579,
+            "VIXCLS": 12.32
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "-30": {
+        "date": "2020-02-15",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 0.0,
+            "credit": null,
+            "funding": 5.0,
+            "leverage": null,
+            "inflation": 0.0,
+            "observed_stress": 0.0
+          },
+          "official_score": null,
+          "alerts": [
+            {
+              "series": "WREPO",
+              "value": 164724.0,
+              "threshold": 50000
+            }
+          ],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": -0.5616,
+            "NFCI": -0.531,
+            "ANFCI": -0.649,
+            "VIXCLS": 13.68
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "-14": {
+        "date": "2020-03-02",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 0.0,
+            "credit": null,
+            "funding": 5.0,
+            "leverage": null,
+            "inflation": 0.0,
+            "observed_stress": 1.95
+          },
+          "official_score": null,
+          "alerts": [
+            {
+              "series": "WREPO",
+              "value": 143843.0,
+              "threshold": 50000
+            }
+          ],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": 0.6855,
+            "NFCI": -0.293,
+            "ANFCI": -0.429,
+            "VIXCLS": 33.42
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "-7": {
+        "date": "2020-03-09",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 0.0,
+            "credit": null,
+            "funding": 5.0,
+            "leverage": null,
+            "inflation": 0.0,
+            "observed_stress": 3.37
+          },
+          "official_score": null,
+          "alerts": [
+            {
+              "series": "VIXCLS",
+              "value": 54.46,
+              "threshold": 40
+            },
+            {
+              "series": "STLFSI4",
+              "value": 1.3661,
+              "threshold": 1
+            },
+            {
+              "series": "WREPO",
+              "value": 150293.0,
+              "threshold": 50000
+            }
+          ],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": 1.3661,
+            "NFCI": -0.133,
+            "ANFCI": -0.205,
+            "VIXCLS": 54.46
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "0": {
+        "date": "2020-03-16",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 0.0,
+            "credit": null,
+            "funding": 5.0,
+            "leverage": null,
+            "inflation": 0.0,
+            "observed_stress": 4.78
+          },
+          "official_score": null,
+          "alerts": [
+            {
+              "series": "VIXCLS",
+              "value": 82.69,
+              "threshold": 40
+            },
+            {
+              "series": "STLFSI4",
+              "value": 3.5158,
+              "threshold": 1
+            },
+            {
+              "series": "WREPO",
+              "value": 199301.0,
+              "threshold": 50000
+            }
+          ],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": 3.5158,
+            "NFCI": 0.031,
+            "ANFCI": 0.054,
+            "VIXCLS": 82.69
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "7": {
+        "date": "2020-03-23",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 0.0,
+            "credit": null,
+            "funding": 5.33,
+            "leverage": null,
+            "inflation": 0.0,
+            "observed_stress": 5.29
+          },
+          "official_score": null,
+          "alerts": [
+            {
+              "series": "VIXCLS",
+              "value": 61.59,
+              "threshold": 40
+            },
+            {
+              "series": "STLFSI4",
+              "value": 5.6434,
+              "threshold": 1
+            },
+            {
+              "series": "WREPO",
+              "value": 388806.0,
+              "threshold": 50000
+            }
+          ],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": 5.6434,
+            "NFCI": 0.174,
+            "ANFCI": 0.289,
+            "VIXCLS": 61.59
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "30": {
+        "date": "2020-04-15",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 0.0,
+            "credit": null,
+            "funding": 7.05,
+            "leverage": null,
+            "inflation": 0.0,
+            "observed_stress": 5.63
+          },
+          "official_score": null,
+          "alerts": [
+            {
+              "series": "VIXCLS",
+              "value": 40.84,
+              "threshold": 40
+            },
+            {
+              "series": "STLFSI4",
+              "value": 2.6402,
+              "threshold": 1
+            },
+            {
+              "series": "WREPO",
+              "value": 201596.0,
+              "threshold": 50000
+            }
+          ],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": 2.6402,
+            "NFCI": 0.292,
+            "ANFCI": 0.427,
+            "VIXCLS": 40.84
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "60": {
+        "date": "2020-05-15",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 0.0,
+            "credit": null,
+            "funding": 6.25,
+            "leverage": null,
+            "inflation": 0.0,
+            "observed_stress": 2.96
+          },
+          "official_score": null,
+          "alerts": [
+            {
+              "series": "WREPO",
+              "value": 182487.0,
+              "threshold": 50000
+            }
+          ],
+          "sofr_iorb_bp": null,
+          "stress_values": {
+            "STLFSI4": 0.9378,
+            "NFCI": -0.126,
+            "ANFCI": -0.093,
+            "VIXCLS": 31.89
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      }
+    },
+    "SVB": {
+      "-60": {
+        "date": "2023-01-09",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 1.48,
+            "credit": null,
+            "funding": 0.16,
+            "leverage": null,
+            "inflation": 1.52,
+            "observed_stress": 1.14
+          },
+          "official_score": null,
+          "alerts": [],
+          "sofr_iorb_bp": -9.000000000000075,
+          "stress_values": {
+            "STLFSI4": -0.1459,
+            "NFCI": -0.245,
+            "ANFCI": -0.252,
+            "VIXCLS": 21.97
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "-30": {
+        "date": "2023-02-08",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 1.66,
+            "credit": null,
+            "funding": 0.14,
+            "leverage": null,
+            "inflation": 2.19,
+            "observed_stress": 0.48
+          },
+          "official_score": null,
+          "alerts": [],
+          "sofr_iorb_bp": -10.000000000000053,
+          "stress_values": {
+            "STLFSI4": -0.5392,
+            "NFCI": -0.313,
+            "ANFCI": -0.326,
+            "VIXCLS": 19.63
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "-14": {
+        "date": "2023-02-24",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 2.35,
+            "credit": null,
+            "funding": 0.16,
+            "leverage": null,
+            "inflation": 2.19,
+            "observed_stress": 0.97
+          },
+          "official_score": null,
+          "alerts": [],
+          "sofr_iorb_bp": -10.000000000000053,
+          "stress_values": {
+            "STLFSI4": -0.2304,
+            "NFCI": -0.27,
+            "ANFCI": -0.275,
+            "VIXCLS": 21.67
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "-7": {
+        "date": "2023-03-03",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 2.34,
+            "credit": null,
+            "funding": 0.15,
+            "leverage": null,
+            "inflation": 2.73,
+            "observed_stress": 0.8
+          },
+          "official_score": null,
+          "alerts": [],
+          "sofr_iorb_bp": -10.000000000000053,
+          "stress_values": {
+            "STLFSI4": -0.4419,
+            "NFCI": -0.239,
+            "ANFCI": -0.219,
+            "VIXCLS": 18.49
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "0": {
+        "date": "2023-03-10",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 1.75,
+            "credit": null,
+            "funding": 0.15,
+            "leverage": null,
+            "inflation": 1.89,
+            "observed_stress": 1.41
+          },
+          "official_score": null,
+          "alerts": [],
+          "sofr_iorb_bp": -10.000000000000053,
+          "stress_values": {
+            "STLFSI4": -0.077,
+            "NFCI": -0.206,
+            "ANFCI": -0.16,
+            "VIXCLS": 24.8
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "7": {
+        "date": "2023-03-17",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 1.24,
+            "credit": null,
+            "funding": 2.83,
+            "leverage": null,
+            "inflation": 0.86,
+            "observed_stress": 3.13
+          },
+          "official_score": null,
+          "alerts": [
+            {
+              "series": "STLFSI4",
+              "value": 1.1354,
+              "threshold": 1
+            }
+          ],
+          "sofr_iorb_bp": -10.000000000000053,
+          "stress_values": {
+            "STLFSI4": 1.1354,
+            "NFCI": -0.175,
+            "ANFCI": -0.111,
+            "VIXCLS": 25.51
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "30": {
+        "date": "2023-04-09",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 1.25,
+            "credit": null,
+            "funding": 3.84,
+            "leverage": null,
+            "inflation": 2.1,
+            "observed_stress": 1.51
+          },
+          "official_score": null,
+          "alerts": [],
+          "sofr_iorb_bp": -9.000000000000075,
+          "stress_values": {
+            "STLFSI4": -0.07,
+            "NFCI": -0.154,
+            "ANFCI": -0.14,
+            "VIXCLS": 18.4
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "60": {
+        "date": "2023-05-09",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 1.72,
+            "credit": null,
+            "funding": 1.69,
+            "leverage": null,
+            "inflation": 1.56,
+            "observed_stress": 0.97
+          },
+          "official_score": null,
+          "alerts": [],
+          "sofr_iorb_bp": -9.000000000000075,
+          "stress_values": {
+            "STLFSI4": -0.3228,
+            "NFCI": -0.198,
+            "ANFCI": -0.252,
+            "VIXCLS": 17.71
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      }
+    },
+    "carry": {
+      "-60": {
+        "date": "2024-06-06",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 3.38,
+            "credit": 1.61,
+            "funding": 0.22,
+            "leverage": null,
+            "inflation": 1.68,
+            "observed_stress": 0.17
+          },
+          "official_score": null,
+          "alerts": [],
+          "sofr_iorb_bp": -7.000000000000028,
+          "stress_values": {
+            "STLFSI4": -0.8499,
+            "NFCI": -0.41,
+            "ANFCI": -0.46,
+            "VIXCLS": 12.58
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "-30": {
+        "date": "2024-07-06",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 3.44,
+            "credit": 1.69,
+            "funding": 0.24,
+            "leverage": null,
+            "inflation": 2.29,
+            "observed_stress": 0.31
+          },
+          "official_score": null,
+          "alerts": [],
+          "sofr_iorb_bp": -8.000000000000007,
+          "stress_values": {
+            "STLFSI4": -0.8261,
+            "NFCI": -0.376,
+            "ANFCI": -0.395,
+            "VIXCLS": 12.48
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "-14": {
+        "date": "2024-07-22",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 3.42,
+            "credit": 1.57,
+            "funding": 0.23,
+            "leverage": null,
+            "inflation": 2.05,
+            "observed_stress": 0.34
+          },
+          "official_score": null,
+          "alerts": [],
+          "sofr_iorb_bp": -7.000000000000028,
+          "stress_values": {
+            "STLFSI4": -0.6529,
+            "NFCI": -0.366,
+            "ANFCI": -0.38,
+            "VIXCLS": 14.91
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "-7": {
+        "date": "2024-07-29",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 3.23,
+            "credit": 1.6,
+            "funding": 0.22,
+            "leverage": null,
+            "inflation": 1.79,
+            "observed_stress": 0.35
+          },
+          "official_score": null,
+          "alerts": [],
+          "sofr_iorb_bp": -7.000000000000028,
+          "stress_values": {
+            "STLFSI4": -0.617,
+            "NFCI": -0.362,
+            "ANFCI": -0.374,
+            "VIXCLS": 16.6
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "0": {
+        "date": "2024-08-05",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 2.3,
+            "credit": 2.32,
+            "funding": 0.22,
+            "leverage": null,
+            "inflation": 1.15,
+            "observed_stress": 0.6
+          },
+          "official_score": null,
+          "alerts": [],
+          "sofr_iorb_bp": -8.000000000000007,
+          "stress_values": {
+            "STLFSI4": -0.3195,
+            "NFCI": -0.361,
+            "ANFCI": -0.371,
+            "VIXCLS": 38.57
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "7": {
+        "date": "2024-08-12",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 2.62,
+            "credit": 1.96,
+            "funding": 0.15,
+            "leverage": null,
+            "inflation": 1.56,
+            "observed_stress": 0.82
+          },
+          "official_score": null,
+          "alerts": [],
+          "sofr_iorb_bp": -6.00000000000005,
+          "stress_values": {
+            "STLFSI4": -0.1448,
+            "NFCI": -0.362,
+            "ANFCI": -0.374,
+            "VIXCLS": 20.71
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "30": {
+        "date": "2024-09-04",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 2.29,
+            "credit": 1.79,
+            "funding": 0.07,
+            "leverage": null,
+            "inflation": 0.99,
+            "observed_stress": 0.24
+          },
+          "official_score": null,
+          "alerts": [],
+          "sofr_iorb_bp": -5.000000000000071,
+          "stress_values": {
+            "STLFSI4": -0.6409,
+            "NFCI": -0.392,
+            "ANFCI": -0.43,
+            "VIXCLS": 21.32
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      },
+      "60": {
+        "date": "2024-10-04",
+        "analysis": {
+          "version": "experimental-0.1",
+          "component_proxies": {
+            "sovereign": 2.8,
+            "credit": 1.2,
+            "funding": 0.07,
+            "leverage": null,
+            "inflation": 1.65,
+            "observed_stress": 0.1
+          },
+          "official_score": null,
+          "alerts": [],
+          "sofr_iorb_bp": -7.000000000000028,
+          "stress_values": {
+            "STLFSI4": -0.6066,
+            "NFCI": -0.433,
+            "ANFCI": -0.496,
+            "VIXCLS": 19.21
+          },
+          "limitations": [
+            "Thresholds uncalibrated",
+            "SOFR and IORB may have different observation dates",
+            "No complete six-domain score",
+            "Alerts are review triggers, not crisis declarations"
+          ]
+        }
+      }
+    }
+  }
+}
