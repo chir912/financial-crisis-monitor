@@ -1,0 +1,36 @@
+name: Financial data collection
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 22 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: financial-collection
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Collect FRED data
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: |
+          test -n "$FRED_API_KEY" || { echo "Missing FRED_API_KEY"; exit 1; }
+          python -m py_compile collect.py
+          python collect.py
+      - name: Save observations
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results/
+          git diff --cached --quiet || git commit -m "Update financial observations"
+          git push
+      - name: Verify collection
+        run: |
+          python -c 'import json; d=json.load(open("results/latest.json")); print("FRED coverage:",d["coverage"]); assert d["coverage"] >= 0.8, "Insufficient FRED coverage"'
