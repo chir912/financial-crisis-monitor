@@ -22,7 +22,8 @@ jobs:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: |
           test -n "$FRED_API_KEY" || { echo "Missing FRED_API_KEY"; exit 1; }
-          python -m py_compile collect.py
+          python -m py_compile *.py
+          python -m unittest test_models
           python collect.py
       - name: Save observations
         run: |
