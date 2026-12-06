@@ -1,6 +1,6 @@
 {
-  "run_id": "ed33b011-5f35-4de9-b9f6-9b7382c4f5b2",
-  "observed_at": "2026-12-06T14:14:38.175659+00:00",
+  "run_id": "849edf2a-3e47-4d32-88ce-6600d0f8235a",
+  "observed_at": "2026-12-06T14:21:33.969365+00:00",
   "model": "v2.0",
   "baseline": 6.3,
   "baseline_date": "2026-11-18",
@@ -887,7 +887,7 @@
       "No notification delivery"
     ]
   },
-  "previous_run_id": "d5180348-9cd3-4c12-8b20-2286e9edbaed",
+  "previous_run_id": "ed33b011-5f35-4de9-b9f6-9b7382c4f5b2",
   "last_known_good": {
     "DGS2": {
       "date": "2026-12-03",
