@@ -39,6 +39,8 @@ def main():
     report["analytics"]=evaluate(data)
     from shadow_score import shadow
     report["shadow_score"]=shadow(data)
+    from shadow_candidate import shadow as candidate
+    report["shadow_candidate"]=candidate(data)
     dep=data.get("DPSACBW027SBOG",{})
     report["bank_deposit_monitor"]={"status":"unavailable","weekly_pct":None,"experimental":True}
     if dep.get("status")=="ok" and dep.get("previous_value") and (datetime.date.fromisoformat(dep["date"])-datetime.date.fromisoformat(dep["previous_date"])).days==7:
