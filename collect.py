@@ -11,6 +11,7 @@ SERIES.pop("TEDRATE")
 # STLPPM is not a verified live source; do not collect.
 SERIES.pop("STLPPM")
 SERIES.update({"DPSACBW027SBOG":14,"DPSACBW027NBOG":14})
+SERIES.update({"NFCINONFINLEVERAGE":14,"DRTSCIS":180,"DRTSCLCC":180,"CORCCACBS":180,"DRCCLACBS":180,"IRLTLT01JPM156N":75})
 def collect(item):
     sid,limit=item
     for attempt in range(3):
@@ -36,6 +37,8 @@ def main():
     missing=["JGB10","JGB30","MOVE","OFR_FSI","GOLD","TREASURY_AUCTIONS","MARKET_DEPTH","BASIS_TRADE","PRIVATE_CREDIT","GEOPOLITICS"]
     report=dict(run_id=str(uuid.uuid4()),observed_at=now.isoformat(),model="v2.0",baseline=6.3,baseline_date="2026-11-18",weights=[25,25,20,15,10,5],series=data,unimplemented=missing,score=None,score_status="not_calibrated",status="partial",coverage=sum(x["status"]=="ok" for x in data.values())/len(data))
     report["analytics"]=evaluate(data)
+    from shadow_score import shadow
+    report["shadow_score"]=shadow(data)
     dep=data.get("DPSACBW027SBOG",{})
     report["bank_deposit_monitor"]={"status":"unavailable","weekly_pct":None,"experimental":True}
     if dep.get("status")=="ok" and dep.get("previous_value") and (datetime.date.fromisoformat(dep["date"])-datetime.date.fromisoformat(dep["previous_date"])).days==7:
