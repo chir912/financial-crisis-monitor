@@ -1,6 +1,6 @@
 {
-  "observed_at": "2026-12-06T13:57:33.381098+00:00",
-  "run_id": "b8f1c589-e32e-4b29-87d4-9ad2b58b821f",
+  "observed_at": "2026-12-06T14:01:31.699451+00:00",
+  "run_id": "c3a5f304-9da1-4a05-9544-b16b32080a72",
   "official_score": null,
   "baseline": 6.3,
   "baseline_date": "2026-11-18",
@@ -11,8 +11,7 @@
     "not_implemented": [
       "PRIVATE_CREDIT",
       "BASIS_TRADE",
-      "MARKET_DEPTH",
-      "GEOPOLITICS"
+      "MARKET_DEPTH"
     ],
     "external_fresh_count": 8,
     "external_unavailable": [

@@ -1,0 +1,1211 @@
+{
+  "method": "Retrospective revised observations; prior-only rolling percentile; assumed publication lags; not independent predictive validation",
+  "official_score": null,
+  "source_status": {
+    "VIX9D": {
+      "status": "ok",
+      "date": "2026-12-04",
+      "value": 22.55,
+      "previous_date": "2026-12-03",
+      "previous_value": 17.99,
+      "change": 4.560000000000002,
+      "age_days": 2,
+      "source": "Cboe VIX9D",
+      "unit": "index"
+    },
+    "OFR_FSI": {
+      "status": "ok",
+      "date": "2026-12-02",
+      "value": -1.783,
+      "previous_date": "2026-12-01",
+      "previous_value": -1.747,
+      "change": -0.03599999999999981,
+      "age_days": 4,
+      "source": "OFR FSI",
+      "unit": "index"
+    },
+    "UST10Y_AUCTION_BTC": {
+      "status": "stale",
+      "date": "2026-08-12",
+      "value": 2.53,
+      "previous_date": "2026-07-23",
+      "previous_value": 2.3,
+      "change": 0.22999999999999998,
+      "age_days": 116,
+      "source": "Treasury Fiscal Data 10-year note auction",
+      "unit": "bid-to-cover ratio"
+    },
+    "JGB30": {
+      "status": "ok",
+      "date": "2026-12-03",
+      "value": 4.039,
+      "previous_date": "2026-12-02",
+      "previous_value": 3.996,
+      "change": 0.042999999999999705,
+      "age_days": 3,
+      "source": "Ministry of Finance Japan JGB 30Y",
+      "unit": "percent"
+    },
+    "JGB10_DAILY": {
+      "status": "ok",
+      "date": "2026-12-03",
+      "value": 2.81,
+      "previous_date": "2026-12-02",
+      "previous_value": 2.783,
+      "change": 0.027000000000000135,
+      "age_days": 3,
+      "source": "Ministry of Finance Japan JGB 10Y",
+      "unit": "percent"
+    },
+    "GOLD": {
+      "status": "ok",
+      "date": "2026-12-04",
+      "value": 3783.300048828125,
+      "previous_date": "2026-12-01",
+      "previous_value": 3783.300048828125,
+      "change": 0.0,
+      "age_days": 2,
+      "source": "Yahoo Finance COMEX gold futures proxy (not spot)",
+      "unit": "USD per troy ounce"
+    },
+    "MOVE": {
+      "status": "ok",
+      "date": "2026-12-04",
+      "value": 90.42780303955078,
+      "previous_date": "2026-12-01",
+      "previous_value": 90.43000030517578,
+      "change": -0.002197265625,
+      "age_days": 2,
+      "source": "Yahoo Finance MOVE index",
+      "unit": "index"
+    },
+    "BASIS_PROXY": {
+      "status": "ok",
+      "date": "2026-12-01",
+      "value": 2468464.0,
+      "previous_date": "2026-11-24",
+      "previous_value": 2566916.0,
+      "change": -98452.0,
+      "age_days": 5,
+      "source": "CFTC TFF 10-year Treasury futures leveraged funds",
+      "unit": "net short contracts",
+      "proxy": true,
+      "limitation": "Net futures shorts are not identified basis trades"
+    },
+    "GPR": {
+      "status": "ok",
+      "date": "2026-12-01",
+      "value": 136.60072326660156,
+      "previous_date": "2026-11-30",
+      "previous_value": 118.60856628417969,
+      "change": 17.992156982421875,
+      "age_days": 5,
+      "source": "Caldara-Iacoviello daily GPR",
+      "unit": "index",
+      "source_url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.xls",
+      "download_date": "2026-12-06",
+      "release_frequency": "weekly",
+      "revisable": true
+    }
+  },
+  "series": {
+    "Cboe VIX9D": {
+      "count": 4004,
+      "first": "2011-01-04",
+      "last": "2026-12-04",
+      "assumed_lag_days": 2,
+      "events": {
+        "GFC": {
+          "7": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "14": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "30": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "60": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          }
+        },
+        "Repo": {
+          "7": {
+            "observations": 5,
+            "signals": 0,
+            "detected": false
+          },
+          "14": {
+            "observations": 9,
+            "signals": 0,
+            "detected": false
+          },
+          "30": {
+            "observations": 20,
+            "signals": 0,
+            "detected": false
+          },
+          "60": {
+            "observations": 42,
+            "signals": 1,
+            "detected": true
+          }
+        },
+        "Covid": {
+          "7": {
+            "observations": 5,
+            "signals": 5,
+            "detected": true
+          },
+          "14": {
+            "observations": 10,
+            "signals": 10,
+            "detected": true
+          },
+          "30": {
+            "observations": 21,
+            "signals": 15,
+            "detected": true
+          },
+          "60": {
+            "observations": 42,
+            "signals": 15,
+            "detected": true
+          }
+        },
+        "SVB": {
+          "7": {
+            "observations": 5,
+            "signals": 0,
+            "detected": false
+          },
+          "14": {
+            "observations": 10,
+            "signals": 0,
+            "detected": false
+          },
+          "30": {
+            "observations": 21,
+            "signals": 0,
+            "detected": false
+          },
+          "60": {
+            "observations": 40,
+            "signals": 0,
+            "detected": false
+          }
+        },
+        "Carry": {
+          "7": {
+            "observations": 5,
+            "signals": 0,
+            "detected": false
+          },
+          "14": {
+            "observations": 10,
+            "signals": 0,
+            "detected": false
+          },
+          "30": {
+            "observations": 21,
+            "signals": 0,
+            "detected": false
+          },
+          "60": {
+            "observations": 42,
+            "signals": 0,
+            "detected": false
+          }
+        }
+      },
+      "comparison_count": 3416,
+      "comparison_signals": 83,
+      "holdout_comparison_count": 1658,
+      "holdout_comparison_signals": 43
+    },
+    "OFR FSI": {
+      "count": 6815,
+      "first": "2000-01-03",
+      "last": "2026-12-02",
+      "assumed_lag_days": 5,
+      "events": {
+        "GFC": {
+          "7": {
+            "observations": 5,
+            "signals": 3,
+            "detected": true
+          },
+          "14": {
+            "observations": 9,
+            "signals": 3,
+            "detected": true
+          },
+          "30": {
+            "observations": 21,
+            "signals": 3,
+            "detected": true
+          },
+          "60": {
+            "observations": 41,
+            "signals": 13,
+            "detected": true
+          }
+        },
+        "Repo": {
+          "7": {
+            "observations": 5,
+            "signals": 0,
+            "detected": false
+          },
+          "14": {
+            "observations": 9,
+            "signals": 0,
+            "detected": false
+          },
+          "30": {
+            "observations": 21,
+            "signals": 0,
+            "detected": false
+          },
+          "60": {
+            "observations": 42,
+            "signals": 0,
+            "detected": false
+          }
+        },
+        "Covid": {
+          "7": {
+            "observations": 5,
+            "signals": 3,
+            "detected": true
+          },
+          "14": {
+            "observations": 10,
+            "signals": 4,
+            "detected": true
+          },
+          "30": {
+            "observations": 21,
+            "signals": 4,
+            "detected": true
+          },
+          "60": {
+            "observations": 40,
+            "signals": 4,
+            "detected": true
+          }
+        },
+        "SVB": {
+          "7": {
+            "observations": 5,
+            "signals": 0,
+            "detected": false
+          },
+          "14": {
+            "observations": 10,
+            "signals": 0,
+            "detected": false
+          },
+          "30": {
+            "observations": 21,
+            "signals": 0,
+            "detected": false
+          },
+          "60": {
+            "observations": 43,
+            "signals": 0,
+            "detected": false
+          }
+        },
+        "Carry": {
+          "7": {
+            "observations": 5,
+            "signals": 0,
+            "detected": false
+          },
+          "14": {
+            "observations": 10,
+            "signals": 0,
+            "detected": false
+          },
+          "30": {
+            "observations": 22,
+            "signals": 0,
+            "detected": false
+          },
+          "60": {
+            "observations": 42,
+            "signals": 0,
+            "detected": false
+          }
+        }
+      },
+      "comparison_count": 6140,
+      "comparison_signals": 326,
+      "holdout_comparison_count": 1700,
+      "holdout_comparison_signals": 75
+    },
+    "Treasury Fiscal Data 10-year note auction": {
+      "count": 100,
+      "first": "2010-02-10",
+      "last": "2026-08-12",
+      "assumed_lag_days": 2,
+      "events": {
+        "GFC": {
+          "7": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "14": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "30": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "60": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          }
+        },
+        "Repo": {
+          "7": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "14": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "30": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "60": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          }
+        },
+        "Covid": {
+          "7": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "14": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "30": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "60": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          }
+        },
+        "SVB": {
+          "7": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "14": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "30": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "60": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          }
+        },
+        "Carry": {
+          "7": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "14": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "30": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "60": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          }
+        }
+      },
+      "comparison_count": 0,
+      "comparison_signals": 0,
+      "holdout_comparison_count": 0,
+      "holdout_comparison_signals": 0
+    },
+    "Ministry of Finance Japan JGB 30Y": {
+      "count": 6675,
+      "first": "1999-09-02",
+      "last": "2026-12-03",
+      "assumed_lag_days": 2,
+      "events": {
+        "GFC": {
+          "7": {
+            "observations": 5,
+            "signals": 0,
+            "detected": false
+          },
+          "14": {
+            "observations": 10,
+            "signals": 0,
+            "detected": false
+          },
+          "30": {
+            "observations": 22,
+            "signals": 0,
+            "detected": false
+          },
+          "60": {
+            "observations": 43,
+            "signals": 0,
+            "detected": false
+          }
+        },
+        "Repo": {
+          "7": {
+            "observations": 5,
+            "signals": 0,
+            "detected": false
+          },
+          "14": {
+            "observations": 10,
+            "signals": 0,
+            "detected": false
+          },
+          "30": {
+            "observations": 21,
+            "signals": 0,
+            "detected": false
+          },
+          "60": {
+            "observations": 42,
+            "signals": 0,
+            "detected": false
+          }
+        },
+        "Covid": {
+          "7": {
+            "observations": 5,
+            "signals": 0,
+            "detected": false
+          },
+          "14": {
+            "observations": 10,
+            "signals": 0,
+            "detected": false
+          },
+          "30": {
+            "observations": 21,
+            "signals": 0,
+            "detected": false
+          },
+          "60": {
+            "observations": 42,
+            "signals": 0,
+            "detected": false
+          }
+        },
+        "SVB": {
+          "7": {
+            "observations": 5,
+            "signals": 0,
+            "detected": false
+          },
+          "14": {
+            "observations": 9,
+            "signals": 0,
+            "detected": false
+          },
+          "30": {
+            "observations": 21,
+            "signals": 12,
+            "detected": true
+          },
+          "60": {
+            "observations": 40,
+            "signals": 31,
+            "detected": true
+          }
+        },
+        "Carry": {
+          "7": {
+            "observations": 5,
+            "signals": 5,
+            "detected": true
+          },
+          "14": {
+            "observations": 10,
+            "signals": 10,
+            "detected": true
+          },
+          "30": {
+            "observations": 21,
+            "signals": 21,
+            "detected": true
+          },
+          "60": {
+            "observations": 43,
+            "signals": 43,
+            "detected": true
+          }
+        }
+      },
+      "comparison_count": 6018,
+      "comparison_signals": 956,
+      "holdout_comparison_count": 1607,
+      "holdout_comparison_signals": 910
+    },
+    "Ministry of Finance Japan JGB 10Y": {
+      "count": 9991,
+      "first": "1986-07-05",
+      "last": "2026-12-03",
+      "assumed_lag_days": 2,
+      "events": {
+        "GFC": {
+          "7": {
+            "observations": 5,
+            "signals": 0,
+            "detected": false
+          },
+          "14": {
+            "observations": 10,
+            "signals": 0,
+            "detected": false
+          },
+          "30": {
+            "observations": 22,
+            "signals": 0,
+            "detected": false
+          },
+          "60": {
+            "observations": 43,
+            "signals": 0,
+            "detected": false
+          }
+        },
+        "Repo": {
+          "7": {
+            "observations": 5,
+            "signals": 0,
+            "detected": false
+          },
+          "14": {
+            "observations": 10,
+            "signals": 0,
+            "detected": false
+          },
+          "30": {
+            "observations": 21,
+            "signals": 0,
+            "detected": false
+          },
+          "60": {
+            "observations": 42,
+            "signals": 0,
+            "detected": false
+          }
+        },
+        "Covid": {
+          "7": {
+            "observations": 5,
+            "signals": 0,
+            "detected": false
+          },
+          "14": {
+            "observations": 10,
+            "signals": 0,
+            "detected": false
+          },
+          "30": {
+            "observations": 21,
+            "signals": 0,
+            "detected": false
+          },
+          "60": {
+            "observations": 42,
+            "signals": 0,
+            "detected": false
+          }
+        },
+        "SVB": {
+          "7": {
+            "observations": 5,
+            "signals": 5,
+            "detected": true
+          },
+          "14": {
+            "observations": 9,
+            "signals": 9,
+            "detected": true
+          },
+          "30": {
+            "observations": 21,
+            "signals": 21,
+            "detected": true
+          },
+          "60": {
+            "observations": 40,
+            "signals": 40,
+            "detected": true
+          }
+        },
+        "Carry": {
+          "7": {
+            "observations": 5,
+            "signals": 5,
+            "detected": true
+          },
+          "14": {
+            "observations": 10,
+            "signals": 10,
+            "detected": true
+          },
+          "30": {
+            "observations": 21,
+            "signals": 21,
+            "detected": true
+          },
+          "60": {
+            "observations": 43,
+            "signals": 43,
+            "detected": true
+          }
+        }
+      },
+      "comparison_count": 9334,
+      "comparison_signals": 1270,
+      "holdout_comparison_count": 1607,
+      "holdout_comparison_signals": 917
+    },
+    "Yahoo Finance COMEX gold futures proxy (not spot)": {
+      "count": 270,
+      "first": "2000-09-01",
+      "last": "2026-12-04",
+      "assumed_lag_days": 2,
+      "events": {
+        "GFC": {
+          "7": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "14": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "30": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "60": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          }
+        },
+        "Repo": {
+          "7": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "14": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "30": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "60": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          }
+        },
+        "Covid": {
+          "7": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "14": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "30": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "60": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          }
+        },
+        "SVB": {
+          "7": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "14": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "30": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "60": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          }
+        },
+        "Carry": {
+          "7": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "14": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "30": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "60": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          }
+        }
+      },
+      "comparison_count": 18,
+      "comparison_signals": 18,
+      "holdout_comparison_count": 18,
+      "holdout_comparison_signals": 18
+    },
+    "Yahoo Finance MOVE index": {
+      "count": 290,
+      "first": "2002-12-01",
+      "last": "2026-12-04",
+      "assumed_lag_days": 2,
+      "events": {
+        "GFC": {
+          "7": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "14": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "30": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "60": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          }
+        },
+        "Repo": {
+          "7": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "14": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "30": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "60": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          }
+        },
+        "Covid": {
+          "7": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "14": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "30": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "60": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          }
+        },
+        "SVB": {
+          "7": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "14": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "30": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "60": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          }
+        },
+        "Carry": {
+          "7": {
+            "observations": 1,
+            "signals": 0,
+            "detected": false
+          },
+          "14": {
+            "observations": 1,
+            "signals": 0,
+            "detected": false
+          },
+          "30": {
+            "observations": 1,
+            "signals": 0,
+            "detected": false
+          },
+          "60": {
+            "observations": 2,
+            "signals": 0,
+            "detected": false
+          }
+        }
+      },
+      "comparison_count": 34,
+      "comparison_signals": 0,
+      "holdout_comparison_count": 34,
+      "holdout_comparison_signals": 0
+    },
+    "CFTC TFF 10-year Treasury futures leveraged funds": {
+      "count": 1069,
+      "first": "2006-06-13",
+      "last": "2026-12-01",
+      "assumed_lag_days": 7,
+      "events": {
+        "GFC": {
+          "7": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "14": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "30": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          },
+          "60": {
+            "observations": 0,
+            "signals": 0,
+            "detected": null
+          }
+        },
+        "Repo": {
+          "7": {
+            "observations": 1,
+            "signals": 1,
+            "detected": true
+          },
+          "14": {
+            "observations": 2,
+            "signals": 2,
+            "detected": true
+          },
+          "30": {
+            "observations": 4,
+            "signals": 4,
+            "detected": true
+          },
+          "60": {
+            "observations": 8,
+            "signals": 8,
+            "detected": true
+          }
+        },
+        "Covid": {
+          "7": {
+            "observations": 1,
+            "signals": 0,
+            "detected": false
+          },
+          "14": {
+            "observations": 2,
+            "signals": 0,
+            "detected": false
+          },
+          "30": {
+            "observations": 4,
+            "signals": 0,
+            "detected": false
+          },
+          "60": {
+            "observations": 8,
+            "signals": 0,
+            "detected": false
+          }
+        },
+        "SVB": {
+          "7": {
+            "observations": 1,
+            "signals": 0,
+            "detected": false
+          },
+          "14": {
+            "observations": 2,
+            "signals": 0,
+            "detected": false
+          },
+          "30": {
+            "observations": 4,
+            "signals": 2,
+            "detected": true
+          },
+          "60": {
+            "observations": 9,
+            "signals": 5,
+            "detected": true
+          }
+        },
+        "Carry": {
+          "7": {
+            "observations": 1,
+            "signals": 1,
+            "detected": true
+          },
+          "14": {
+            "observations": 2,
+            "signals": 2,
+            "detected": true
+          },
+          "30": {
+            "observations": 4,
+            "signals": 3,
+            "detected": true
+          },
+          "60": {
+            "observations": 8,
+            "signals": 3,
+            "detected": true
+          }
+        }
+      },
+      "comparison_count": 748,
+      "comparison_signals": 251,
+      "holdout_comparison_count": 345,
+      "holdout_comparison_signals": 183
+    },
+    "Caldara-Iacoviello daily GPR": {
+      "count": 15310,
+      "first": "1985-01-01",
+      "last": "2026-12-01",
+      "assumed_lag_days": 14,
+      "events": {
+        "GFC": {
+          "7": {
+            "observations": 7,
+            "signals": 0,
+            "detected": false
+          },
+          "14": {
+            "observations": 14,
+            "signals": 0,
+            "detected": false
+          },
+          "30": {
+            "observations": 30,
+            "signals": 0,
+            "detected": false
+          },
+          "60": {
+            "observations": 60,
+            "signals": 0,
+            "detected": false
+          }
+        },
+        "Repo": {
+          "7": {
+            "observations": 7,
+            "signals": 0,
+            "detected": false
+          },
+          "14": {
+            "observations": 14,
+            "signals": 0,
+            "detected": false
+          },
+          "30": {
+            "observations": 30,
+            "signals": 1,
+            "detected": true
+          },
+          "60": {
+            "observations": 60,
+            "signals": 2,
+            "detected": true
+          }
+        },
+        "Covid": {
+          "7": {
+            "observations": 7,
+            "signals": 0,
+            "detected": false
+          },
+          "14": {
+            "observations": 14,
+            "signals": 0,
+            "detected": false
+          },
+          "30": {
+            "observations": 30,
+            "signals": 0,
+            "detected": false
+          },
+          "60": {
+            "observations": 60,
+            "signals": 7,
+            "detected": true
+          }
+        },
+        "SVB": {
+          "7": {
+            "observations": 7,
+            "signals": 0,
+            "detected": false
+          },
+          "14": {
+            "observations": 14,
+            "signals": 0,
+            "detected": false
+          },
+          "30": {
+            "observations": 30,
+            "signals": 0,
+            "detected": false
+          },
+          "60": {
+            "observations": 60,
+            "signals": 0,
+            "detected": false
+          }
+        },
+        "Carry": {
+          "7": {
+            "observations": 7,
+            "signals": 0,
+            "detected": false
+          },
+          "14": {
+            "observations": 14,
+            "signals": 0,
+            "detected": false
+          },
+          "30": {
+            "observations": 30,
+            "signals": 0,
+            "detected": false
+          },
+          "60": {
+            "observations": 60,
+            "signals": 0,
+            "detected": false
+          }
+        }
+      },
+      "comparison_count": 14453,
+      "comparison_signals": 794,
+      "holdout_comparison_count": 2422,
+      "holdout_comparison_signals": 203
+    }
+  }
+}
