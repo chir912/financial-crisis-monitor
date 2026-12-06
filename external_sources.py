@@ -23,9 +23,10 @@ def ofr():
     value=next(keys[k] for k in ("ofr fsi","fsi","ofr financial stress index") if k in keys)
     return series([(r[date],r[value]) for r in rows],"OFR FSI","index")
 def auctions():
-    rows=json.loads(get("https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&type=Note"))
-    rows=[r for r in rows if r.get("securityTerm")=="10-Year" and r.get("auctionDate","")[:10]<=dt.date.today().isoformat()]
-    return series([(r["auctionDate"],r.get("bidToCoverRatio")) for r in rows],"TreasuryDirect 10-year note auction","bid-to-cover ratio",45)
+    rows=json.loads(get("https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=security_type:eq:Note,security_term:eq:10-Year&sort=-auction_date&page%5Bsize%5D=100"))
+    rows=rows["data"]
+    rows=[r for r in rows if r.get("auction_date","")[:10]<=dt.date.today().isoformat()]
+    return series([(r["auction_date"],r.get("bid_to_cover_ratio")) for r in rows],"Treasury Fiscal Data 10-year note auction","bid-to-cover ratio",45)
 def collect_external():
     out={}
     for key,fn in [("VIX9D",cboe),("OFR_FSI",ofr),("UST10Y_AUCTION_BTC",auctions)]:
