@@ -3,7 +3,7 @@ from analytics import evaluate
 from diagnostics import diagnostics
 from concurrent.futures import ThreadPoolExecutor
 SERIES={"DGS2":7,"DGS10":7,"DGS30":7,"DEXJPUS":7,"BAMLH0A0HYM2":7,"BAMLC0A0CM":7,"BAMLH0A3HYC":7,"SOFR":7,"IORB":7,"RRPONTSYD":7,"WRESBAL":14,"WALCL":14,"TREAST":14,"WREPO":14,"WPC":14,"VIXCLS":7,"DCOILWTICO":10,"DCOILBRENTEU":10,"CPIAUCSL":45,"CPILFESL":45,"T10YIE":7,"STLFSI4":14,"NFCI":14,"ANFCI":14,"DRTSCILM":120,"DRALACBN":120}
-SERIES.update({"IRLTLT01JPM156N":75,"NFCICREDIT":14,"NFCILEVERAGE":14,"NFCIRISK":14,"BAMLC0A4CBBB":7,"DFF":7,"DPRIME":7,"T10Y2Y":7,"T5YIE":7,"DRSFRMACBS":180,"VXVCLS":7,"VIX9D":7,"EFFR":7,"OBFR":7,"DTWEXBGS":7,"SP500":7,"NASDAQCOM":7})
+SERIES.update({"IRLTLT01JPM156N":75,"NFCICREDIT":14,"NFCILEVERAGE":14,"NFCIRISK":14,"BAMLC0A4CBBB":7,"DFF":7,"DPRIME":7,"T10Y2Y":7,"T5YIE":7,"DRSFRMACBS":180,"VXVCLS":7,"EFFR":7,"OBFR":7,"DTWEXBGS":14,"SP500":7,"NASDAQCOM":7})
 SERIES.update({"CPIAUCSL":75,"CPILFESL":75,"DRALACBN":180,"DEXJPUS":14})
 def collect(item):
     sid,limit=item
@@ -31,6 +31,8 @@ def main():
     report=dict(run_id=str(uuid.uuid4()),observed_at=now.isoformat(),model="v2.0",baseline=6.3,baseline_date="2026-11-18",weights=[25,25,20,15,10,5],series=data,unimplemented=missing,score=None,score_status="not_calibrated",status="partial",coverage=sum(x["status"]=="ok" for x in data.values())/len(data))
     report["analytics"]=evaluate(data)
     report["diagnostics"]=diagnostics(data)
+    report["data_quality"]={"implemented_count":len(data),"fresh_count":sum(v["status"]=="ok" for v in data.values()),"missing_or_stale":[k for k,v in data.items() if v["status"]!="ok"],"not_implemented":["VIX9D","MOVE","OFR_FSI","GOLD","JGB30","TREASURY_AUCTIONS","PRIVATE_CREDIT","BASIS_TRADE","MARKET_DEPTH","GEOPOLITICS"]}
+    report["review_required"]=bool(report["analytics"]["alerts"] or report["diagnostics"]["signals"])
     p=pathlib.Path("results");p.mkdir(exist_ok=True)
     if (p/"latest.json").exists():
         prior=json.loads((p/"latest.json").read_text())
