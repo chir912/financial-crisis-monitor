@@ -6,3 +6,5 @@ Use weighted average rounded to one decimal. No new official score until compone
 V1 collection runs daily at 07:15 KST (22:15 UTC). Reports remain Wed/Sun 08:00 KST. GitHub scheduling can be delayed.
 FRED_API_KEY must be stored in Actions secrets. Results are public if repository is public.
 Current coverage metric covers only implemented FRED series, not all model requirements. CPI observations are index levels, not inflation rates; weekly Fed changes are not gross purchases. Further source adapters and historical calibration are pending.
+
+Shadow v0.1 failed retrospective discrimination: comparison mean 1.88 (694/1722), event mean 1.51 (87/347), no complete development scores. Do not promote. Shadow candidate v0.2 is isolated and unvalidated. Grouped alert frequency is descriptive, not predictive validation.
