@@ -1,6 +1,6 @@
 {
-  "run_id": "95a92592-6138-49fb-a0b4-2f748518b0b7",
-  "observed_at": "2026-12-06T13:11:33.104465+00:00",
+  "run_id": "68a8d71f-6397-477f-8cb0-941172fc8323",
+  "observed_at": "2026-12-06T13:14:14.568850+00:00",
   "model": "v2.0",
   "baseline": 6.3,
   "baseline_date": "2026-11-18",
@@ -372,6 +372,71 @@
       "age_days": 158,
       "status": "ok",
       "source": "FRED"
+    },
+    "VXVCLS": {
+      "date": "2026-12-03",
+      "value": 20.31,
+      "previous_date": "2026-12-02",
+      "previous_value": 20.25,
+      "change": 0.05999999999999872,
+      "age_days": 3,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "VIX9D": {
+      "status": "error",
+      "error": "HTTPError",
+      "source": "FRED"
+    },
+    "EFFR": {
+      "date": "2026-12-03",
+      "value": 3.89,
+      "previous_date": "2026-12-02",
+      "previous_value": 3.89,
+      "change": 0.0,
+      "age_days": 3,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "OBFR": {
+      "date": "2026-12-03",
+      "value": 3.88,
+      "previous_date": "2026-12-02",
+      "previous_value": 3.88,
+      "change": 0.0,
+      "age_days": 3,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DTWEXBGS": {
+      "date": "2026-11-27",
+      "value": 123.9881,
+      "previous_date": "2026-11-25",
+      "previous_value": 124.1034,
+      "change": -0.11529999999999063,
+      "age_days": 9,
+      "status": "stale",
+      "source": "FRED"
+    },
+    "SP500": {
+      "date": "2026-12-03",
+      "value": 7405.98,
+      "previous_date": "2026-12-02",
+      "previous_value": 7401.26,
+      "change": 4.719999999999345,
+      "age_days": 3,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "NASDAQCOM": {
+      "date": "2026-12-04",
+      "value": 24186.78,
+      "previous_date": "2026-12-03",
+      "previous_value": 24773.02,
+      "change": -586.2400000000016,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
     }
   },
   "unimplemented": [
@@ -389,7 +454,7 @@
   "score": null,
   "score_status": "not_calibrated",
   "status": "partial",
-  "coverage": 1.0,
+  "coverage": 0.9534883720930233,
   "analytics": {
     "version": "experimental-0.1",
     "component_proxies": {
@@ -416,7 +481,13 @@
       "Alerts are review triggers, not crisis declarations"
     ]
   },
-  "previous_run_id": "2163817b-5231-44cc-b3f3-67b765fe90a0",
+  "diagnostics": {
+    "sofr_effr_bp": 4.0,
+    "sofr_iorb_bp": null,
+    "vix_term_spread": -1.8499999999999979,
+    "signals": []
+  },
+  "previous_run_id": "95a92592-6138-49fb-a0b4-2f748518b0b7",
   "last_known_good": {
     "DGS2": {
       "date": "2026-12-03",
@@ -775,6 +846,56 @@
       "previous_value": 1.85,
       "change": -0.040000000000000036,
       "age_days": 158,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "VXVCLS": {
+      "date": "2026-12-03",
+      "value": 20.31,
+      "previous_date": "2026-12-02",
+      "previous_value": 20.25,
+      "change": 0.05999999999999872,
+      "age_days": 3,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "EFFR": {
+      "date": "2026-12-03",
+      "value": 3.89,
+      "previous_date": "2026-12-02",
+      "previous_value": 3.89,
+      "change": 0.0,
+      "age_days": 3,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "OBFR": {
+      "date": "2026-12-03",
+      "value": 3.88,
+      "previous_date": "2026-12-02",
+      "previous_value": 3.88,
+      "change": 0.0,
+      "age_days": 3,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "SP500": {
+      "date": "2026-12-03",
+      "value": 7405.98,
+      "previous_date": "2026-12-02",
+      "previous_value": 7401.26,
+      "change": 4.719999999999345,
+      "age_days": 3,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "NASDAQCOM": {
+      "date": "2026-12-04",
+      "value": 24186.78,
+      "previous_date": "2026-12-03",
+      "previous_value": 24773.02,
+      "change": -586.2400000000016,
+      "age_days": 2,
       "status": "ok",
       "source": "FRED"
     }
