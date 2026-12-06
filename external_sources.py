@@ -70,9 +70,19 @@ def gold():
 def move():
     try: return market_csv("^move","Stooq MOVE index candidate","index")
     except Exception: return yahoo("^MOVE","Yahoo Finance MOVE index","index")
+def basis_proxy():
+    from urllib.parse import urlencode
+    q=urlencode({"$where":"cftc_contract_market_code='043602' AND futures_or_options='FutOnly'","$order":"report_date_as_yyyy_mm_dd DESC","$limit":12})
+    rows=json.loads(get("https://publicreporting.cftc.gov/resource/udgc-27he.json?"+q))
+    r=series([(x["report_date_as_yyyy_mm_dd"],float(x["lev_money_positions_short"])-float(x["lev_money_positions_long"])) for x in rows],"CFTC TFF 10-year Treasury futures leveraged funds","net short contracts",18)
+    r.update(proxy=True,limitation="Net futures shorts are not identified basis trades")
+    return r
+def structural_proxies(data):
+    groups={"PRIVATE_CREDIT":["DRTSCILM","DRTSCIS","DRALACBN","DRCCLACBS"],"MARKET_DEPTH":["SOFR","EFFR","WREPO","VIXCLS"]}
+    return {k:{"status":"proxy_only","series":{i:data.get(i,{"status":"missing"}) for i in ids},"limitation":"Indirect stress context, not direct private credit defaults or Treasury order book depth"} for k,ids in groups.items()}
 def collect_external():
     out={}
-    for key,fn in [("VIX9D",cboe),("OFR_FSI",ofr),("UST10Y_AUCTION_BTC",auction_best),("JGB30",lambda:jgb("30Y")),("JGB10_DAILY",lambda:jgb("10Y")),("GOLD",gold),("MOVE",move)]:
+    for key,fn in [("VIX9D",cboe),("OFR_FSI",ofr),("UST10Y_AUCTION_BTC",auction_best),("JGB30",lambda:jgb("30Y")),("JGB10_DAILY",lambda:jgb("10Y")),("GOLD",gold),("MOVE",move),("BASIS_PROXY",basis_proxy)]:
         try: out[key]=fn()
         except Exception as e: out[key]={"status":"error","error":type(e).__name__,"source":key}
     return out
