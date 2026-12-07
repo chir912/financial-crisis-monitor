@@ -1,7 +1,7 @@
 {
   "version": "v2.1-monitoring-preview",
-  "observed_at": "2026-12-06T14:21:33.969365+00:00",
-  "run_id": "849edf2a-3e47-4d32-88ce-6600d0f8235a",
+  "observed_at": "2026-12-07T03:29:21.597798+00:00",
+  "run_id": "6e2f7e80-9866-43ac-8091-c48ba93ce48d",
   "official_score": null,
   "baseline": 6.3,
   "baseline_date": "2026-11-18",
@@ -27,7 +27,7 @@
       "UST10Y_AUCTION_BTC"
     ]
   },
-  "history_days": 1,
+  "history_days": 2,
   "trends": {
     "7": {
       "status": "insufficient_history"
@@ -77,7 +77,7 @@
     },
     "IORB": {
       "value": 3.9,
-      "date": "2026-12-06"
+      "date": "2026-12-07"
     },
     "RRPONTSYD": {
       "value": 0.504,
@@ -268,16 +268,16 @@
       "date": "2026-12-02"
     },
     "JGB30": {
-      "value": 4.039,
-      "date": "2026-12-03"
+      "value": 4.043,
+      "date": "2026-12-04"
     },
     "JGB10_DAILY": {
-      "value": 2.81,
-      "date": "2026-12-03"
+      "value": 2.783,
+      "date": "2026-12-04"
     },
     "GOLD": {
-      "value": 3783.300048828125,
-      "date": "2026-12-04"
+      "value": 3802.699951171875,
+      "date": "2026-12-07"
     },
     "MOVE": {
       "value": 90.43000030517578,
