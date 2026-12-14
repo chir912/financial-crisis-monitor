@@ -1,7 +1,7 @@
 {
   "version": "v2.1-monitoring-preview",
-  "observed_at": "2026-12-13T09:40:03.333674+00:00",
-  "run_id": "ade550e9-7adb-4bcb-a5b2-fd3181ec90bf",
+  "observed_at": "2026-12-14T09:59:02.596528+00:00",
+  "run_id": "553fe635-f09f-4b61-b61b-9dbd36aed726",
   "official_score": null,
   "baseline": 6.3,
   "baseline_date": "2026-11-18",
@@ -29,17 +29,17 @@
       "UST10Y_AUCTION_BTC"
     ]
   },
-  "history_days": 8,
+  "history_days": 9,
   "trends": {
     "7": {
       "status": "available",
-      "reference": "2026-12-06T14:21:33.969365+00:00",
+      "reference": "2026-12-07T03:29:21.597798+00:00",
       "domains": {
         "sovereign": {
           "matched": 4,
           "configured": 5,
           "up": 0,
-          "down": 3,
+          "down": 4,
           "direction": "easing",
           "indicators": {
             "DGS10": {
@@ -67,27 +67,27 @@
               }
             },
             "JGB10_DAILY": {
-              "change": -0.129,
+              "change": -0.19700000000000006,
               "direction": "easing",
               "current": {
-                "value": 2.681,
-                "date": "2026-12-10"
+                "value": 2.586,
+                "date": "2026-12-11"
               },
               "previous": {
-                "value": 2.81,
-                "date": "2026-12-03"
+                "value": 2.783,
+                "date": "2026-12-04"
               }
             },
             "JGB30": {
-              "change": -0.09199999999999964,
-              "direction": "stable",
+              "change": -0.14800000000000013,
+              "direction": "easing",
               "current": {
-                "value": 3.947,
-                "date": "2026-12-10"
+                "value": 3.895,
+                "date": "2026-12-11"
               },
               "previous": {
-                "value": 4.039,
-                "date": "2026-12-03"
+                "value": 4.043,
+                "date": "2026-12-04"
               }
             }
           }
@@ -386,7 +386,7 @@
       "structural_indicator_breadth": {
         "matched": 12,
         "increasing": 2,
-        "easing": 4
+        "easing": 5
       },
       "acute_indicator_breadth": {
         "matched": 12,
@@ -440,7 +440,7 @@
     },
     "IORB": {
       "value": 4.15,
-      "date": "2026-12-13"
+      "date": "2026-12-14"
     },
     "RRPONTSYD": {
       "value": 0.376,
@@ -627,16 +627,16 @@
       "date": "2026-12-09"
     },
     "JGB30": {
-      "value": 3.947,
-      "date": "2026-12-10"
+      "value": 3.895,
+      "date": "2026-12-11"
     },
     "JGB10_DAILY": {
-      "value": 2.681,
-      "date": "2026-12-10"
+      "value": 2.586,
+      "date": "2026-12-11"
     },
     "GOLD": {
-      "value": 3743.699951171875,
-      "date": "2026-12-11"
+      "value": 3715.0,
+      "date": "2026-12-14"
     },
     "MOVE": {
       "value": 87.58999633789062,
