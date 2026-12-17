@@ -26,14 +26,21 @@ def ofr():
     value=next(keys[k] for k in ("ofr fsi","fsi","ofr financial stress index") if k in keys)
     return series([(r[date],r[value]) for r in rows],"OFR FSI","index")
 def auctions():
-    rows=json.loads(get("https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=security_type:eq:Note,security_term:eq:10-Year&sort=-auction_date&page%5Bsize%5D=100"))
-    rows=rows["data"]
-    # Preserve the published term and exclude future auctions.
-    rows=[r for r in rows if r.get("auction_date","")[:10]<=dt.date.today().isoformat()]
-    return series([(r["auction_date"],r.get("bid_to_cover_ratio")) for r in rows],"Treasury Fiscal Data 10-year note auction","bid-to-cover ratio",45)
+    url=("https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/"
+         "treasury_securities_auctions_v2?filter=security_type:eq:Note,original_security_term:eq:10-Year"
+         "&sort=-comp_auction_close_date&page%5Bsize%5D=100")
+    rows=json.loads(get(url))["data"]
+    # Use the original tenor for reopenings; exclude inflation-linked notes.
+    return series([(r.get("comp_auction_close_date",""),r.get("bid_to_cover_ratio"))
+                   for r in rows if r.get("original_security_term")=="10-Year"
+                   and (r.get("security_desc") or "").endswith(" Note")],
+                  "Treasury Fiscal Data 10-year note auction","bid-to-cover ratio",45)
 def treasury_direct():
     rows=json.loads(get("https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&type=Note"))
-    return series([(r.get("auctionDate",""),r.get("bidToCoverRatio")) for r in rows if r.get("securityTerm")=="10-Year"],"TreasuryDirect 10-year note auction","bid-to-cover ratio",45)
+    return series([((r.get("competitiveAuctionCloseDate") or r.get("auctionDate") or ""),r.get("bidToCoverRatio"))
+                   for r in rows if r.get("originalSecurityTerm")=="10-Year"
+                   and (r.get("securityDescription") or "").endswith(" Note")],
+                  "TreasuryDirect 10-year note auction","bid-to-cover ratio",45)
 def auction_best():
     candidates=[]
     for fn in (auctions,treasury_direct):
