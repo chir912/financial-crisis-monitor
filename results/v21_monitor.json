@@ -1,7 +1,7 @@
 {
   "version": "v2.1-monitoring-preview",
-  "observed_at": "2026-12-18T01:29:40.494324+00:00",
-  "run_id": "d11210b1-0445-4f6d-9ff7-694ae10e136e",
+  "observed_at": "2026-12-19T01:16:48.613083+00:00",
+  "run_id": "e9f3404e-358d-45b2-8060-c97cac42732a",
   "official_score": null,
   "baseline": 6.3,
   "baseline_date": "2026-11-18",
@@ -15,12 +15,10 @@
   },
   "quality": {
     "implemented_count": 54,
-    "fresh_count": 50,
+    "fresh_count": 52,
     "missing_or_stale": [
       "BAA",
-      "AAA",
-      "DPSACBW027SBOG",
-      "DPSACBW027NBOG"
+      "AAA"
     ],
     "not_implemented": [
       "PRIVATE_CREDIT",
@@ -30,11 +28,11 @@
     "external_fresh_count": 9,
     "external_unavailable": []
   },
-  "history_days": 13,
+  "history_days": 14,
   "trends": {
     "7": {
       "status": "available",
-      "reference": "2026-12-11T11:34:17.042189+00:00",
+      "reference": "2026-12-12T11:51:45.867957+00:00",
       "domains": {
         "sovereign": {
           "matched": 4,
@@ -44,27 +42,27 @@
           "direction": "stable",
           "indicators": {
             "DGS10": {
-              "change": -0.019999999999999574,
+              "change": 0.0600000000000005,
               "direction": "stable",
               "current": {
-                "value": 4.9,
-                "date": "2026-12-16"
+                "value": 4.99,
+                "date": "2026-12-17"
               },
               "previous": {
-                "value": 4.92,
-                "date": "2026-12-09"
+                "value": 4.93,
+                "date": "2026-12-10"
               }
             },
             "DGS30": {
-              "change": -0.009999999999999787,
+              "change": 0.08000000000000007,
               "direction": "stable",
               "current": {
-                "value": 5.3,
-                "date": "2026-12-16"
+                "value": 5.38,
+                "date": "2026-12-17"
               },
               "previous": {
-                "value": 5.31,
-                "date": "2026-12-09"
+                "value": 5.3,
+                "date": "2026-12-10"
               }
             },
             "JGB10_DAILY": {
@@ -94,58 +92,70 @@
           }
         },
         "credit": {
-          "matched": 4,
+          "matched": 5,
           "configured": 5,
-          "up": 1,
+          "up": 0,
           "down": 0,
-          "direction": "increasing",
+          "direction": "stable",
           "indicators": {
             "BAMLH0A0HYM2": {
-              "change": 0.2400000000000002,
-              "direction": "increasing",
+              "change": -0.04999999999999982,
+              "direction": "stable",
               "current": {
-                "value": 3.89,
-                "date": "2026-12-16"
+                "value": 3.71,
+                "date": "2026-12-17"
               },
               "previous": {
-                "value": 3.65,
-                "date": "2026-12-09"
+                "value": 3.76,
+                "date": "2026-12-10"
               }
             },
             "BAMLH0A3HYC": {
-              "change": 0.009999999999999787,
+              "change": -0.27000000000000135,
               "direction": "stable",
               "current": {
-                "value": 13.7,
-                "date": "2026-12-16"
+                "value": 13.54,
+                "date": "2026-12-17"
               },
               "previous": {
-                "value": 13.69,
-                "date": "2026-12-09"
+                "value": 13.81,
+                "date": "2026-12-10"
               }
             },
             "BAMLC0A4CBBB": {
-              "change": 0.09000000000000008,
+              "change": 0.040000000000000036,
               "direction": "stable",
               "current": {
-                "value": 1.29,
-                "date": "2026-12-16"
+                "value": 1.25,
+                "date": "2026-12-17"
               },
               "previous": {
-                "value": 1.2,
+                "value": 1.21,
+                "date": "2026-12-10"
+              }
+            },
+            "DPSACBW027SBOG": {
+              "change": 70.79100000000108,
+              "direction": "stable",
+              "current": {
+                "value": 19999.983,
                 "date": "2026-12-09"
+              },
+              "previous": {
+                "value": 19929.192,
+                "date": "2026-12-02"
               }
             },
             "BAA10Y": {
-              "change": 0.07999999999999985,
+              "change": 0.030000000000000027,
               "direction": "stable",
               "current": {
-                "value": 1.65,
-                "date": "2026-12-16"
+                "value": 1.59,
+                "date": "2026-12-17"
               },
               "previous": {
-                "value": 1.57,
-                "date": "2026-12-09"
+                "value": 1.56,
+                "date": "2026-12-10"
               }
             }
           }
@@ -161,12 +171,12 @@
               "change": 2.0,
               "direction": "stable",
               "current": {
-                "value": 4.0,
-                "date": "2026-12-16"
+                "value": 3.0,
+                "date": "2026-12-17"
               },
               "previous": {
-                "value": 2.0,
-                "date": "2026-12-09"
+                "value": 1.0,
+                "date": "2026-12-10"
               }
             },
             "WPC": {
@@ -210,56 +220,56 @@
         "leverage": {
           "matched": 5,
           "configured": 5,
-          "up": 2,
-          "down": 1,
-          "direction": "increasing",
+          "up": 0,
+          "down": 2,
+          "direction": "easing",
           "indicators": {
             "VIXCLS": {
-              "change": 3.039999999999999,
-              "direction": "increasing",
+              "change": -5.850000000000001,
+              "direction": "easing",
               "current": {
-                "value": 23.77,
-                "date": "2026-12-16"
+                "value": 20.38,
+                "date": "2026-12-17"
               },
               "previous": {
-                "value": 20.73,
-                "date": "2026-12-09"
+                "value": 26.23,
+                "date": "2026-12-10"
               }
             },
             "VIX9D": {
-              "change": -8.86,
+              "change": -9.0,
               "direction": "easing",
               "current": {
-                "value": 19.48,
-                "date": "2026-12-17"
+                "value": 14.29,
+                "date": "2026-12-18"
               },
               "previous": {
-                "value": 28.34,
-                "date": "2026-12-10"
+                "value": 23.29,
+                "date": "2026-12-11"
               }
             },
             "MOVE": {
-              "change": 1.751800537109375,
+              "change": -0.5495986938476562,
               "direction": "stable",
               "current": {
-                "value": 87.841796875,
-                "date": "2026-12-17"
+                "value": 87.04039764404297,
+                "date": "2026-12-18"
               },
               "previous": {
-                "value": 86.08999633789062,
-                "date": "2026-12-10"
+                "value": 87.58999633789062,
+                "date": "2026-12-11"
               }
             },
             "BASIS_PROXY": {
-              "change": 114603.0,
-              "direction": "increasing",
+              "change": -78163.0,
+              "direction": "stable",
               "current": {
-                "value": 2583067.0,
-                "date": "2026-12-14"
+                "value": 2539222.0,
+                "date": "2026-12-16"
               },
               "previous": {
-                "value": 2468464.0,
-                "date": "2026-12-01"
+                "value": 2617385.0,
+                "date": "2026-12-08"
               }
             },
             "DEXJPUS": {
@@ -296,15 +306,15 @@
               }
             },
             "T10YIE": {
-              "change": 0.0,
+              "change": 0.050000000000000266,
               "direction": "stable",
               "current": {
-                "value": 2.13,
-                "date": "2026-12-17"
+                "value": 2.14,
+                "date": "2026-12-18"
               },
               "previous": {
-                "value": 2.13,
-                "date": "2026-12-10"
+                "value": 2.09,
+                "date": "2026-12-11"
               }
             },
             "GPR": {
@@ -353,15 +363,15 @@
               }
             },
             "OFR_FSI": {
-              "change": 0.2410000000000001,
+              "change": 0.43399999999999994,
               "direction": "increasing",
               "current": {
-                "value": -1.317,
-                "date": "2026-12-15"
+                "value": -1.294,
+                "date": "2026-12-16"
               },
               "previous": {
-                "value": -1.558,
-                "date": "2026-12-08"
+                "value": -1.728,
+                "date": "2026-12-09"
               }
             }
           }
@@ -369,18 +379,18 @@
       },
       "domain_breadth": {
         "matched": 6,
-        "increasing": 3,
-        "easing": 1
+        "increasing": 1,
+        "easing": 2
       },
       "structural_indicator_breadth": {
-        "matched": 11,
-        "increasing": 2,
+        "matched": 12,
+        "increasing": 0,
         "easing": 0
       },
       "acute_indicator_breadth": {
         "matched": 12,
-        "increasing": 3,
-        "easing": 3
+        "increasing": 2,
+        "easing": 4
       },
       "matched_weight": 100
     },
@@ -396,44 +406,44 @@
   },
   "latest": {
     "DGS2": {
-      "value": 4.71,
-      "date": "2026-12-16"
+      "value": 4.81,
+      "date": "2026-12-17"
     },
     "DGS10": {
-      "value": 4.9,
-      "date": "2026-12-16"
+      "value": 4.99,
+      "date": "2026-12-17"
     },
     "DGS30": {
-      "value": 5.3,
-      "date": "2026-12-16"
+      "value": 5.38,
+      "date": "2026-12-17"
     },
     "DEXJPUS": {
       "value": 161.33,
       "date": "2026-12-11"
     },
     "BAMLH0A0HYM2": {
-      "value": 3.89,
-      "date": "2026-12-16"
+      "value": 3.71,
+      "date": "2026-12-17"
     },
     "BAMLC0A0CM": {
-      "value": 1.03,
-      "date": "2026-12-16"
+      "value": 0.99,
+      "date": "2026-12-17"
     },
     "BAMLH0A3HYC": {
-      "value": 13.7,
-      "date": "2026-12-16"
+      "value": 13.54,
+      "date": "2026-12-17"
     },
     "SOFR": {
-      "value": 4.18,
-      "date": "2026-12-16"
+      "value": 4.17,
+      "date": "2026-12-17"
     },
     "IORB": {
       "value": 4.15,
-      "date": "2026-12-18"
+      "date": "2026-12-19"
     },
     "RRPONTSYD": {
-      "value": 19.502,
-      "date": "2026-12-17"
+      "value": 0.468,
+      "date": "2026-12-18"
     },
     "WRESBAL": {
       "value": 2995713.0,
@@ -456,8 +466,8 @@
       "date": "2026-12-16"
     },
     "VIXCLS": {
-      "value": 23.77,
-      "date": "2026-12-16"
+      "value": 20.38,
+      "date": "2026-12-17"
     },
     "DCOILWTICO": {
       "value": 77.73,
@@ -476,8 +486,8 @@
       "date": "2026-11-01"
     },
     "T10YIE": {
-      "value": 2.13,
-      "date": "2026-12-17"
+      "value": 2.14,
+      "date": "2026-12-18"
     },
     "STLFSI4": {
       "value": -0.2243,
@@ -516,64 +526,72 @@
       "date": "2026-12-11"
     },
     "BAMLC0A4CBBB": {
-      "value": 1.29,
-      "date": "2026-12-16"
+      "value": 1.25,
+      "date": "2026-12-17"
     },
     "DFF": {
       "value": 4.14,
-      "date": "2026-12-16"
+      "date": "2026-12-17"
     },
     "DPRIME": {
       "value": 7.25,
       "date": "2026-12-14"
     },
     "T10Y2Y": {
-      "value": 0.18,
-      "date": "2026-12-17"
+      "value": 0.17,
+      "date": "2026-12-18"
     },
     "T5YIE": {
-      "value": 2.11,
-      "date": "2026-12-17"
+      "value": 2.13,
+      "date": "2026-12-18"
     },
     "DRSFRMACBS": {
       "value": 1.81,
       "date": "2026-07-01"
     },
     "VXVCLS": {
-      "value": 24.51,
-      "date": "2026-12-16"
+      "value": 22.01,
+      "date": "2026-12-17"
     },
     "EFFR": {
       "value": 4.14,
-      "date": "2026-12-16"
+      "date": "2026-12-17"
     },
     "OBFR": {
-      "value": 4.13,
-      "date": "2026-12-16"
+      "value": 4.14,
+      "date": "2026-12-17"
     },
     "DTWEXBGS": {
       "value": 125.1602,
       "date": "2026-12-11"
     },
     "SP500": {
-      "value": 6974.08,
-      "date": "2026-12-16"
+      "value": 7196.6,
+      "date": "2026-12-17"
     },
     "NASDAQCOM": {
-      "value": 23448.5,
-      "date": "2026-12-16"
+      "value": 24420.18,
+      "date": "2026-12-17"
     },
     "BAA10Y": {
-      "value": 1.65,
-      "date": "2026-12-16"
+      "value": 1.59,
+      "date": "2026-12-17"
     },
     "AAA10Y": {
-      "value": 1.15,
-      "date": "2026-12-16"
+      "value": 1.08,
+      "date": "2026-12-17"
     },
     "T10Y3M": {
-      "value": 0.59,
-      "date": "2026-12-17"
+      "value": 0.56,
+      "date": "2026-12-18"
+    },
+    "DPSACBW027SBOG": {
+      "value": 19999.983,
+      "date": "2026-12-09"
+    },
+    "DPSACBW027NBOG": {
+      "value": 20081.978,
+      "date": "2026-12-09"
     },
     "NFCINONFINLEVERAGE": {
       "value": -0.39,
@@ -596,12 +614,12 @@
       "date": "2026-07-01"
     },
     "VIX9D": {
-      "value": 19.48,
-      "date": "2026-12-17"
+      "value": 14.29,
+      "date": "2026-12-18"
     },
     "OFR_FSI": {
-      "value": -1.317,
-      "date": "2026-12-15"
+      "value": -1.294,
+      "date": "2026-12-16"
     },
     "UST10Y_AUCTION_BTC": {
       "value": 2.64,
@@ -616,24 +634,24 @@
       "date": "2026-12-17"
     },
     "GOLD": {
-      "value": 3722.0,
+      "value": 3675.10009765625,
       "date": "2026-12-18"
     },
     "MOVE": {
-      "value": 87.841796875,
-      "date": "2026-12-17"
+      "value": 87.04039764404297,
+      "date": "2026-12-18"
     },
     "BASIS_PROXY": {
-      "value": 2583067.0,
-      "date": "2026-12-14"
+      "value": 2539222.0,
+      "date": "2026-12-16"
     },
     "GPR": {
       "value": 73.40869903564453,
       "date": "2026-12-14"
     },
     "SOFR_EFFR_BP": {
-      "value": 4.0,
-      "date": "2026-12-16"
+      "value": 3.0,
+      "date": "2026-12-17"
     }
   },
   "experimental_alert": {
@@ -642,7 +660,7 @@
     "active_groups": [],
     "legacy_signals": [],
     "diagnostic_signals": [],
-    "coverage": 0.9259259259259259,
+    "coverage": 0.9629629629629629,
     "limitations": [
       "Not historically validated",
       "No automatic crisis declaration",
