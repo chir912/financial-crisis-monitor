@@ -1,0 +1,1439 @@
+{
+  "run_id": "dbd73c93-f225-4f47-9e9b-a3adc558ed20",
+  "observed_at": "2026-12-23T02:17:24.261835+00:00",
+  "model": "v2.0",
+  "baseline": 6.3,
+  "baseline_date": "2026-11-18",
+  "weights": [
+    25,
+    25,
+    20,
+    15,
+    10,
+    5
+  ],
+  "series": {
+    "DGS2": {
+      "date": "2026-12-21",
+      "value": 4.86,
+      "previous_date": "2026-12-18",
+      "previous_value": 4.81,
+      "change": 0.05000000000000071,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DGS10": {
+      "date": "2026-12-21",
+      "value": 5.02,
+      "previous_date": "2026-12-18",
+      "previous_value": 4.98,
+      "change": 0.03999999999999915,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DGS30": {
+      "date": "2026-12-21",
+      "value": 5.41,
+      "previous_date": "2026-12-18",
+      "previous_value": 5.37,
+      "change": 0.040000000000000036,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DEXJPUS": {
+      "date": "2026-12-18",
+      "value": 161.67,
+      "previous_date": "2026-12-17",
+      "previous_value": 161.64,
+      "change": 0.030000000000001137,
+      "age_days": 5,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "BAMLH0A0HYM2": {
+      "date": "2026-12-21",
+      "value": 3.57,
+      "previous_date": "2026-12-18",
+      "previous_value": 3.65,
+      "change": -0.08000000000000007,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "BAMLC0A0CM": {
+      "date": "2026-12-21",
+      "value": 0.96,
+      "previous_date": "2026-12-18",
+      "previous_value": 0.97,
+      "change": -0.010000000000000009,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "BAMLH0A3HYC": {
+      "date": "2026-12-21",
+      "value": 13.42,
+      "previous_date": "2026-12-18",
+      "previous_value": 13.49,
+      "change": -0.07000000000000028,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "SOFR": {
+      "date": "2026-12-21",
+      "value": 4.17,
+      "previous_date": "2026-12-18",
+      "previous_value": 4.18,
+      "change": -0.009999999999999787,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "IORB": {
+      "date": "2026-12-23",
+      "value": 4.15,
+      "previous_date": "2026-12-22",
+      "previous_value": 4.15,
+      "change": 0.0,
+      "age_days": 0,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "RRPONTSYD": {
+      "date": "2026-12-22",
+      "value": 0.262,
+      "previous_date": "2026-12-21",
+      "previous_value": 0.296,
+      "change": -0.033999999999999975,
+      "age_days": 1,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "WRESBAL": {
+      "date": "2026-12-16",
+      "value": 2995713.0,
+      "previous_date": "2026-12-09",
+      "previous_value": 2992295.0,
+      "change": 3418.0,
+      "age_days": 7,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "WALCL": {
+      "date": "2026-12-16",
+      "value": 6749679.0,
+      "previous_date": "2026-12-09",
+      "previous_value": 6743107.0,
+      "change": 6572.0,
+      "age_days": 7,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "TREAST": {
+      "date": "2026-12-16",
+      "value": 4606635.0,
+      "previous_date": "2026-12-09",
+      "previous_value": 4602286.0,
+      "change": 4349.0,
+      "age_days": 7,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "WREPO": {
+      "date": "2026-12-16",
+      "value": 4.0,
+      "previous_date": "2026-12-09",
+      "previous_value": 163.0,
+      "change": -159.0,
+      "age_days": 7,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "WPC": {
+      "date": "2026-12-16",
+      "value": 8746.0,
+      "previous_date": "2026-12-09",
+      "previous_value": 8679.0,
+      "change": 67.0,
+      "age_days": 7,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "VIXCLS": {
+      "date": "2026-12-21",
+      "value": 17.0,
+      "previous_date": "2026-12-18",
+      "previous_value": 17.39,
+      "change": -0.39000000000000057,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DCOILWTICO": {
+      "date": "2026-12-15",
+      "value": 77.73,
+      "previous_date": "2026-12-14",
+      "previous_value": 79.19,
+      "change": -1.4599999999999937,
+      "age_days": 8,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DCOILBRENTEU": {
+      "date": "2026-12-15",
+      "value": 83.33,
+      "previous_date": "2026-12-14",
+      "previous_value": 84.28,
+      "change": -0.9500000000000028,
+      "age_days": 8,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "CPIAUCSL": {
+      "yoy_pct": 3.7325072370586687,
+      "date": "2026-11-01",
+      "value": 337.196,
+      "previous_date": "2026-10-01",
+      "previous_value": 337.476,
+      "change": -0.2799999999999727,
+      "age_days": 52,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "CPILFESL": {
+      "yoy_pct": 2.926810112281486,
+      "date": "2026-11-01",
+      "value": 340.732,
+      "previous_date": "2026-10-01",
+      "previous_value": 339.9,
+      "change": 0.8320000000000505,
+      "age_days": 52,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "T10YIE": {
+      "date": "2026-12-22",
+      "value": 2.16,
+      "previous_date": "2026-12-21",
+      "previous_value": 2.15,
+      "change": 0.010000000000000231,
+      "age_days": 1,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "STLFSI4": {
+      "date": "2026-12-11",
+      "value": -0.2243,
+      "previous_date": "2026-12-04",
+      "previous_value": -0.4515,
+      "change": 0.2272,
+      "age_days": 12,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "NFCI": {
+      "date": "2026-12-11",
+      "value": -0.433,
+      "previous_date": "2026-12-04",
+      "previous_value": -0.429,
+      "change": -0.0040000000000000036,
+      "age_days": 12,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "ANFCI": {
+      "date": "2026-12-11",
+      "value": -0.458,
+      "previous_date": "2026-12-04",
+      "previous_value": -0.457,
+      "change": -0.0010000000000000009,
+      "age_days": 12,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DRTSCILM": {
+      "date": "2026-10-01",
+      "value": 1.7,
+      "previous_date": "2026-07-01",
+      "previous_value": 0.0,
+      "change": 1.7,
+      "age_days": 83,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DRALACBN": {
+      "date": "2026-07-01",
+      "value": 1.38,
+      "previous_date": "2026-04-01",
+      "previous_value": 1.38,
+      "change": 0.0,
+      "age_days": 175,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "IRLTLT01JPM156N": {
+      "date": "2026-11-01",
+      "value": 2.64,
+      "previous_date": "2026-10-01",
+      "previous_value": 2.755,
+      "change": -0.11499999999999977,
+      "age_days": 52,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "NFCICREDIT": {
+      "date": "2026-12-11",
+      "value": 0.008,
+      "previous_date": "2026-12-04",
+      "previous_value": 0.009,
+      "change": -0.0009999999999999992,
+      "age_days": 12,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "NFCILEVERAGE": {
+      "date": "2026-12-11",
+      "value": -0.023,
+      "previous_date": "2026-12-04",
+      "previous_value": -0.008,
+      "change": -0.015,
+      "age_days": 12,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "NFCIRISK": {
+      "date": "2026-12-11",
+      "value": -0.472,
+      "previous_date": "2026-12-04",
+      "previous_value": -0.468,
+      "change": -0.003999999999999948,
+      "age_days": 12,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "BAMLC0A4CBBB": {
+      "date": "2026-12-21",
+      "value": 1.21,
+      "previous_date": "2026-12-18",
+      "previous_value": 1.22,
+      "change": -0.010000000000000009,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DFF": {
+      "date": "2026-12-21",
+      "value": 4.14,
+      "previous_date": "2026-12-20",
+      "previous_value": 4.14,
+      "change": 0.0,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DPRIME": {
+      "date": "2026-12-14",
+      "value": 7.25,
+      "previous_date": "2026-12-11",
+      "previous_value": 7.25,
+      "change": 0.0,
+      "age_days": 9,
+      "status": "stale",
+      "source": "FRED"
+    },
+    "T10Y2Y": {
+      "date": "2026-12-22",
+      "value": 0.17,
+      "previous_date": "2026-12-21",
+      "previous_value": 0.16,
+      "change": 0.010000000000000009,
+      "age_days": 1,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "T5YIE": {
+      "date": "2026-12-22",
+      "value": 2.16,
+      "previous_date": "2026-12-21",
+      "previous_value": 2.13,
+      "change": 0.03000000000000025,
+      "age_days": 1,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DRSFRMACBS": {
+      "date": "2026-07-01",
+      "value": 1.81,
+      "previous_date": "2026-04-01",
+      "previous_value": 1.85,
+      "change": -0.040000000000000036,
+      "age_days": 175,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "VXVCLS": {
+      "date": "2026-12-21",
+      "value": 19.89,
+      "previous_date": "2026-12-18",
+      "previous_value": 20.29,
+      "change": -0.3999999999999986,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "EFFR": {
+      "date": "2026-12-21",
+      "value": 4.14,
+      "previous_date": "2026-12-18",
+      "previous_value": 4.14,
+      "change": 0.0,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "OBFR": {
+      "date": "2026-12-21",
+      "value": 4.13,
+      "previous_date": "2026-12-18",
+      "previous_value": 4.13,
+      "change": 0.0,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DTWEXBGS": {
+      "date": "2026-12-18",
+      "value": 125.8799,
+      "previous_date": "2026-12-17",
+      "previous_value": 125.7824,
+      "change": 0.0975000000000108,
+      "age_days": 5,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "SP500": {
+      "date": "2026-12-21",
+      "value": 7349.16,
+      "previous_date": "2026-12-18",
+      "previous_value": 7301.33,
+      "change": 47.82999999999993,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "NASDAQCOM": {
+      "date": "2026-12-21",
+      "value": 25017.28,
+      "previous_date": "2026-12-18",
+      "previous_value": 24888.18,
+      "change": 129.09999999999854,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "BAA10Y": {
+      "date": "2026-12-21",
+      "value": 1.56,
+      "previous_date": "2026-12-18",
+      "previous_value": 1.57,
+      "change": -0.010000000000000009,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "AAA10Y": {
+      "date": "2026-12-21",
+      "value": 1.07,
+      "previous_date": "2026-12-18",
+      "previous_value": 1.09,
+      "change": -0.020000000000000018,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "BAA": {
+      "date": "2026-11-01",
+      "value": 6.51,
+      "previous_date": "2026-10-01",
+      "previous_value": 6.59,
+      "change": -0.08000000000000007,
+      "age_days": 52,
+      "status": "stale",
+      "source": "FRED"
+    },
+    "AAA": {
+      "date": "2026-11-01",
+      "value": 6.06,
+      "previous_date": "2026-10-01",
+      "previous_value": 6.12,
+      "change": -0.0600000000000005,
+      "age_days": 52,
+      "status": "stale",
+      "source": "FRED"
+    },
+    "T10Y3M": {
+      "date": "2026-12-22",
+      "value": 0.57,
+      "previous_date": "2026-12-21",
+      "previous_value": 0.57,
+      "change": 0.0,
+      "age_days": 1,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DPSACBW027SBOG": {
+      "date": "2026-12-09",
+      "value": 19999.983,
+      "previous_date": "2026-12-02",
+      "previous_value": 19930.0602,
+      "change": 69.92280000000028,
+      "age_days": 14,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DPSACBW027NBOG": {
+      "date": "2026-12-09",
+      "value": 20081.978,
+      "previous_date": "2026-12-02",
+      "previous_value": 20008.039,
+      "change": 73.93899999999849,
+      "age_days": 14,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "NFCINONFINLEVERAGE": {
+      "date": "2026-12-11",
+      "value": -0.39,
+      "previous_date": "2026-12-04",
+      "previous_value": -0.393,
+      "change": 0.0030000000000000027,
+      "age_days": 12,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DRTSCIS": {
+      "date": "2026-10-01",
+      "value": 5.1,
+      "previous_date": "2026-07-01",
+      "previous_value": 1.8,
+      "change": 3.3,
+      "age_days": 83,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DRTSCLCC": {
+      "date": "2026-10-01",
+      "value": 4.0,
+      "previous_date": "2026-07-01",
+      "previous_value": 6.7,
+      "change": -2.7,
+      "age_days": 83,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "CORCCACBS": {
+      "date": "2026-07-01",
+      "value": 3.64,
+      "previous_date": "2026-04-01",
+      "previous_value": 3.82,
+      "change": -0.17999999999999972,
+      "age_days": 175,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DRCCLACBS": {
+      "date": "2026-07-01",
+      "value": 2.83,
+      "previous_date": "2026-04-01",
+      "previous_value": 2.85,
+      "change": -0.020000000000000018,
+      "age_days": 175,
+      "status": "ok",
+      "source": "FRED"
+    }
+  },
+  "unimplemented": [
+    "PRIVATE_CREDIT",
+    "BASIS_TRADE",
+    "MARKET_DEPTH"
+  ],
+  "score": null,
+  "score_status": "not_calibrated",
+  "status": "partial",
+  "coverage": 0.9444444444444444,
+  "external_series": {
+    "VIX9D": {
+      "status": "ok",
+      "date": "2026-12-22",
+      "value": 15.0,
+      "previous_date": "2026-12-21",
+      "previous_value": 14.83,
+      "change": 0.16999999999999993,
+      "age_days": 1,
+      "source": "Cboe VIX9D",
+      "unit": "index"
+    },
+    "OFR_FSI": {
+      "status": "ok",
+      "date": "2026-12-18",
+      "value": -2.015,
+      "previous_date": "2026-12-17",
+      "previous_value": -1.755,
+      "change": -0.26000000000000023,
+      "age_days": 5,
+      "source": "OFR FSI",
+      "unit": "index"
+    },
+    "UST10Y_AUCTION_BTC": {
+      "status": "ok",
+      "date": "2026-12-08",
+      "value": 2.64,
+      "previous_date": "2026-11-10",
+      "previous_value": 2.46,
+      "change": 0.18000000000000016,
+      "age_days": 15,
+      "source": "Treasury Fiscal Data 10-year note auction",
+      "unit": "bid-to-cover ratio"
+    },
+    "JGB30": {
+      "status": "ok",
+      "date": "2026-12-22",
+      "value": 3.998,
+      "previous_date": "2026-12-21",
+      "previous_value": 3.977,
+      "change": 0.02100000000000035,
+      "age_days": 1,
+      "source": "Ministry of Finance Japan JGB 30Y",
+      "unit": "percent"
+    },
+    "JGB10_DAILY": {
+      "status": "ok",
+      "date": "2026-12-22",
+      "value": 2.754,
+      "previous_date": "2026-12-21",
+      "previous_value": 2.744,
+      "change": 0.009999999999999787,
+      "age_days": 1,
+      "source": "Ministry of Finance Japan JGB 10Y",
+      "unit": "percent"
+    },
+    "GOLD": {
+      "status": "ok",
+      "date": "2026-12-23",
+      "value": 3616.5,
+      "previous_date": "2026-12-22",
+      "previous_value": 3607.300048828125,
+      "change": 9.199951171875,
+      "age_days": 0,
+      "source": "Yahoo Finance COMEX gold futures proxy (not spot)",
+      "unit": "USD per troy ounce"
+    },
+    "MOVE": {
+      "status": "ok",
+      "date": "2026-12-22",
+      "value": 86.88929748535156,
+      "previous_date": "2026-12-21",
+      "previous_value": 86.93000030517578,
+      "change": -0.04070281982421875,
+      "age_days": 1,
+      "source": "Yahoo Finance MOVE index",
+      "unit": "index"
+    },
+    "BASIS_PROXY": {
+      "status": "ok",
+      "date": "2026-12-16",
+      "value": 2539222.0,
+      "previous_date": "2026-12-14",
+      "previous_value": 2583067.0,
+      "change": -43845.0,
+      "age_days": 7,
+      "source": "CFTC TFF 10-year Treasury futures leveraged funds",
+      "unit": "net short contracts",
+      "proxy": true,
+      "limitation": "Net futures shorts are not identified basis trades"
+    },
+    "GPR": {
+      "status": "ok",
+      "date": "2026-12-21",
+      "value": 214.8692626953125,
+      "previous_date": "2026-12-20",
+      "previous_value": 94.10704040527344,
+      "change": 120.76222229003906,
+      "age_days": 2,
+      "source": "Caldara-Iacoviello daily GPR",
+      "unit": "index",
+      "source_url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.xls",
+      "download_date": "2026-12-23",
+      "release_frequency": "weekly",
+      "revisable": true
+    }
+  },
+  "structural_proxies": {
+    "PRIVATE_CREDIT": {
+      "status": "proxy_only",
+      "series": {
+        "DRTSCILM": {
+          "date": "2026-10-01",
+          "value": 1.7,
+          "previous_date": "2026-07-01",
+          "previous_value": 0.0,
+          "change": 1.7,
+          "age_days": 83,
+          "status": "ok",
+          "source": "FRED"
+        },
+        "DRTSCIS": {
+          "date": "2026-10-01",
+          "value": 5.1,
+          "previous_date": "2026-07-01",
+          "previous_value": 1.8,
+          "change": 3.3,
+          "age_days": 83,
+          "status": "ok",
+          "source": "FRED"
+        },
+        "DRALACBN": {
+          "date": "2026-07-01",
+          "value": 1.38,
+          "previous_date": "2026-04-01",
+          "previous_value": 1.38,
+          "change": 0.0,
+          "age_days": 175,
+          "status": "ok",
+          "source": "FRED"
+        },
+        "DRCCLACBS": {
+          "date": "2026-07-01",
+          "value": 2.83,
+          "previous_date": "2026-04-01",
+          "previous_value": 2.85,
+          "change": -0.020000000000000018,
+          "age_days": 175,
+          "status": "ok",
+          "source": "FRED"
+        }
+      },
+      "limitation": "Indirect stress context, not direct private credit defaults or Treasury order book depth"
+    },
+    "MARKET_DEPTH": {
+      "status": "proxy_only",
+      "series": {
+        "SOFR": {
+          "date": "2026-12-21",
+          "value": 4.17,
+          "previous_date": "2026-12-18",
+          "previous_value": 4.18,
+          "change": -0.009999999999999787,
+          "age_days": 2,
+          "status": "ok",
+          "source": "FRED"
+        },
+        "EFFR": {
+          "date": "2026-12-21",
+          "value": 4.14,
+          "previous_date": "2026-12-18",
+          "previous_value": 4.14,
+          "change": 0.0,
+          "age_days": 2,
+          "status": "ok",
+          "source": "FRED"
+        },
+        "WREPO": {
+          "date": "2026-12-16",
+          "value": 4.0,
+          "previous_date": "2026-12-09",
+          "previous_value": 163.0,
+          "change": -159.0,
+          "age_days": 7,
+          "status": "ok",
+          "source": "FRED"
+        },
+        "VIXCLS": {
+          "date": "2026-12-21",
+          "value": 17.0,
+          "previous_date": "2026-12-18",
+          "previous_value": 17.39,
+          "change": -0.39000000000000057,
+          "age_days": 2,
+          "status": "ok",
+          "source": "FRED"
+        }
+      },
+      "limitation": "Indirect stress context, not direct private credit defaults or Treasury order book depth"
+    }
+  },
+  "external_coverage": 1.0,
+  "analytics": {
+    "version": "experimental-0.1",
+    "component_proxies": {
+      "sovereign": 5.54,
+      "credit": 2.49,
+      "funding": 0.42,
+      "leverage": null,
+      "inflation": 2.09,
+      "observed_stress": 0.51
+    },
+    "official_score": null,
+    "alerts": [],
+    "sofr_iorb_bp": 1.9999999999999574,
+    "stress_values": {
+      "STLFSI4": -0.2243,
+      "NFCI": -0.433,
+      "ANFCI": -0.458,
+      "VIXCLS": 17.0
+    },
+    "limitations": [
+      "Thresholds uncalibrated",
+      "SOFR and IORB may have different observation dates",
+      "No complete six-domain score",
+      "Alerts are review triggers, not crisis declarations"
+    ]
+  },
+  "shadow_score": {
+    "version": "shadow-0.1",
+    "score": 2.6,
+    "components": {
+      "sovereign": 5.89,
+      "credit": 2.43,
+      "funding": 0.49,
+      "leverage": 1.61,
+      "inflation": 1.7,
+      "observed_stress": 0.51
+    },
+    "weights": {
+      "sovereign": 25,
+      "credit": 25,
+      "funding": 20,
+      "leverage": 15,
+      "inflation": 10,
+      "observed_stress": 5
+    },
+    "domain_weight_coverage": 100,
+    "official": false,
+    "limitations": [
+      "Illustrative thresholds; not calibrated to 6.3 baseline",
+      "Missing structural inputs within domains",
+      "No official grade or crisis declaration"
+    ]
+  },
+  "shadow_candidate": {
+    "version": "shadow-0.2",
+    "score": 2.4,
+    "components": {
+      "sovereign": 5.89,
+      "credit": 1.57,
+      "funding": 0.49,
+      "leverage": 1.61,
+      "inflation": 1.7,
+      "observed_stress": 0.51
+    },
+    "weights": {
+      "sovereign": 25,
+      "credit": 25,
+      "funding": 20,
+      "leverage": 15,
+      "inflation": 10,
+      "observed_stress": 5
+    },
+    "domain_weight_coverage": 100,
+    "official": false,
+    "limitations": [
+      "Illustrative thresholds; not calibrated to 6.3 baseline",
+      "Missing structural inputs within domains",
+      "No official grade or crisis declaration"
+    ]
+  },
+  "bank_deposit_monitor": {
+    "status": "ok",
+    "weekly_pct": 0.3508408870736892,
+    "experimental": true,
+    "date": "2026-12-09",
+    "source": "FRED DPSACBW027SBOG",
+    "limitation": "Aggregate deposits only; not a bank-run detector; no score contribution"
+  },
+  "diagnostics": {
+    "sofr_effr_bp": 3.0,
+    "sofr_iorb_bp": null,
+    "vix_term_spread": -2.8900000000000006,
+    "signals": []
+  },
+  "data_quality": {
+    "implemented_count": 54,
+    "fresh_count": 51,
+    "missing_or_stale": [
+      "DPRIME",
+      "BAA",
+      "AAA"
+    ],
+    "not_implemented": [
+      "PRIVATE_CREDIT",
+      "BASIS_TRADE",
+      "MARKET_DEPTH"
+    ],
+    "external_fresh_count": 9,
+    "external_unavailable": []
+  },
+  "review_required": false,
+  "alert_policy": {
+    "version": "experimental-0.2",
+    "level": "no_observed_trigger",
+    "active_groups": [],
+    "legacy_signals": [],
+    "diagnostic_signals": [],
+    "coverage": 0.9444444444444444,
+    "limitations": [
+      "Not historically validated",
+      "No automatic crisis declaration",
+      "No notification delivery"
+    ]
+  },
+  "previous_run_id": "9e23f4b0-bbe3-4c6d-9aea-e42c345a70d2",
+  "last_known_good": {
+    "DGS2": {
+      "date": "2026-12-21",
+      "value": 4.86,
+      "previous_date": "2026-12-18",
+      "previous_value": 4.81,
+      "change": 0.05000000000000071,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DGS10": {
+      "date": "2026-12-21",
+      "value": 5.02,
+      "previous_date": "2026-12-18",
+      "previous_value": 4.98,
+      "change": 0.03999999999999915,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DGS30": {
+      "date": "2026-12-21",
+      "value": 5.41,
+      "previous_date": "2026-12-18",
+      "previous_value": 5.37,
+      "change": 0.040000000000000036,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "BAMLH0A0HYM2": {
+      "date": "2026-12-21",
+      "value": 3.57,
+      "previous_date": "2026-12-18",
+      "previous_value": 3.65,
+      "change": -0.08000000000000007,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "BAMLC0A0CM": {
+      "date": "2026-12-21",
+      "value": 0.96,
+      "previous_date": "2026-12-18",
+      "previous_value": 0.97,
+      "change": -0.010000000000000009,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "BAMLH0A3HYC": {
+      "date": "2026-12-21",
+      "value": 13.42,
+      "previous_date": "2026-12-18",
+      "previous_value": 13.49,
+      "change": -0.07000000000000028,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "SOFR": {
+      "date": "2026-12-21",
+      "value": 4.17,
+      "previous_date": "2026-12-18",
+      "previous_value": 4.18,
+      "change": -0.009999999999999787,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "RRPONTSYD": {
+      "date": "2026-12-22",
+      "value": 0.262,
+      "previous_date": "2026-12-21",
+      "previous_value": 0.296,
+      "change": -0.033999999999999975,
+      "age_days": 1,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "WRESBAL": {
+      "date": "2026-12-16",
+      "value": 2995713.0,
+      "previous_date": "2026-12-09",
+      "previous_value": 2992295.0,
+      "change": 3418.0,
+      "age_days": 7,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "WALCL": {
+      "date": "2026-12-16",
+      "value": 6749679.0,
+      "previous_date": "2026-12-09",
+      "previous_value": 6743107.0,
+      "change": 6572.0,
+      "age_days": 7,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "TREAST": {
+      "date": "2026-12-16",
+      "value": 4606635.0,
+      "previous_date": "2026-12-09",
+      "previous_value": 4602286.0,
+      "change": 4349.0,
+      "age_days": 7,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "WREPO": {
+      "date": "2026-12-16",
+      "value": 4.0,
+      "previous_date": "2026-12-09",
+      "previous_value": 163.0,
+      "change": -159.0,
+      "age_days": 7,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "WPC": {
+      "date": "2026-12-16",
+      "value": 8746.0,
+      "previous_date": "2026-12-09",
+      "previous_value": 8679.0,
+      "change": 67.0,
+      "age_days": 7,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "VIXCLS": {
+      "date": "2026-12-21",
+      "value": 17.0,
+      "previous_date": "2026-12-18",
+      "previous_value": 17.39,
+      "change": -0.39000000000000057,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DCOILWTICO": {
+      "date": "2026-12-15",
+      "value": 77.73,
+      "previous_date": "2026-12-14",
+      "previous_value": 79.19,
+      "change": -1.4599999999999937,
+      "age_days": 8,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DCOILBRENTEU": {
+      "date": "2026-12-15",
+      "value": 83.33,
+      "previous_date": "2026-12-14",
+      "previous_value": 84.28,
+      "change": -0.9500000000000028,
+      "age_days": 8,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "T10YIE": {
+      "date": "2026-12-22",
+      "value": 2.16,
+      "previous_date": "2026-12-21",
+      "previous_value": 2.15,
+      "change": 0.010000000000000231,
+      "age_days": 1,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "STLFSI4": {
+      "date": "2026-12-11",
+      "value": -0.2243,
+      "previous_date": "2026-12-04",
+      "previous_value": -0.4515,
+      "change": 0.2272,
+      "age_days": 12,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "NFCI": {
+      "date": "2026-12-11",
+      "value": -0.433,
+      "previous_date": "2026-12-04",
+      "previous_value": -0.429,
+      "change": -0.0040000000000000036,
+      "age_days": 12,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "ANFCI": {
+      "date": "2026-12-11",
+      "value": -0.458,
+      "previous_date": "2026-12-04",
+      "previous_value": -0.457,
+      "change": -0.0010000000000000009,
+      "age_days": 12,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DRTSCILM": {
+      "date": "2026-10-01",
+      "value": 1.7,
+      "previous_date": "2026-07-01",
+      "previous_value": 0.0,
+      "change": 1.7,
+      "age_days": 83,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DEXJPUS": {
+      "date": "2026-12-18",
+      "value": 161.67,
+      "previous_date": "2026-12-17",
+      "previous_value": 161.64,
+      "change": 0.030000000000001137,
+      "age_days": 5,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "IORB": {
+      "date": "2026-12-23",
+      "value": 4.15,
+      "previous_date": "2026-12-22",
+      "previous_value": 4.15,
+      "change": 0.0,
+      "age_days": 0,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "CPIAUCSL": {
+      "yoy_pct": 3.7325072370586687,
+      "date": "2026-11-01",
+      "value": 337.196,
+      "previous_date": "2026-10-01",
+      "previous_value": 337.476,
+      "change": -0.2799999999999727,
+      "age_days": 52,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "CPILFESL": {
+      "yoy_pct": 2.926810112281486,
+      "date": "2026-11-01",
+      "value": 340.732,
+      "previous_date": "2026-10-01",
+      "previous_value": 339.9,
+      "change": 0.8320000000000505,
+      "age_days": 52,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DRALACBN": {
+      "date": "2026-07-01",
+      "value": 1.38,
+      "previous_date": "2026-04-01",
+      "previous_value": 1.38,
+      "change": 0.0,
+      "age_days": 175,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "IRLTLT01JPM156N": {
+      "date": "2026-11-01",
+      "value": 2.64,
+      "previous_date": "2026-10-01",
+      "previous_value": 2.755,
+      "change": -0.11499999999999977,
+      "age_days": 52,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "NFCICREDIT": {
+      "date": "2026-12-11",
+      "value": 0.008,
+      "previous_date": "2026-12-04",
+      "previous_value": 0.009,
+      "change": -0.0009999999999999992,
+      "age_days": 12,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "NFCILEVERAGE": {
+      "date": "2026-12-11",
+      "value": -0.023,
+      "previous_date": "2026-12-04",
+      "previous_value": -0.008,
+      "change": -0.015,
+      "age_days": 12,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "NFCIRISK": {
+      "date": "2026-12-11",
+      "value": -0.472,
+      "previous_date": "2026-12-04",
+      "previous_value": -0.468,
+      "change": -0.003999999999999948,
+      "age_days": 12,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "BAMLC0A4CBBB": {
+      "date": "2026-12-21",
+      "value": 1.21,
+      "previous_date": "2026-12-18",
+      "previous_value": 1.22,
+      "change": -0.010000000000000009,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DFF": {
+      "date": "2026-12-21",
+      "value": 4.14,
+      "previous_date": "2026-12-20",
+      "previous_value": 4.14,
+      "change": 0.0,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DPRIME": {
+      "date": "2026-12-14",
+      "value": 7.25,
+      "previous_date": "2026-12-11",
+      "previous_value": 7.25,
+      "change": 0.0,
+      "age_days": 7,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "T10Y2Y": {
+      "date": "2026-12-22",
+      "value": 0.17,
+      "previous_date": "2026-12-21",
+      "previous_value": 0.16,
+      "change": 0.010000000000000009,
+      "age_days": 1,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "T5YIE": {
+      "date": "2026-12-22",
+      "value": 2.16,
+      "previous_date": "2026-12-21",
+      "previous_value": 2.13,
+      "change": 0.03000000000000025,
+      "age_days": 1,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DRSFRMACBS": {
+      "date": "2026-07-01",
+      "value": 1.81,
+      "previous_date": "2026-04-01",
+      "previous_value": 1.85,
+      "change": -0.040000000000000036,
+      "age_days": 175,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "VXVCLS": {
+      "date": "2026-12-21",
+      "value": 19.89,
+      "previous_date": "2026-12-18",
+      "previous_value": 20.29,
+      "change": -0.3999999999999986,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "EFFR": {
+      "date": "2026-12-21",
+      "value": 4.14,
+      "previous_date": "2026-12-18",
+      "previous_value": 4.14,
+      "change": 0.0,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "OBFR": {
+      "date": "2026-12-21",
+      "value": 4.13,
+      "previous_date": "2026-12-18",
+      "previous_value": 4.13,
+      "change": 0.0,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "SP500": {
+      "date": "2026-12-21",
+      "value": 7349.16,
+      "previous_date": "2026-12-18",
+      "previous_value": 7301.33,
+      "change": 47.82999999999993,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "NASDAQCOM": {
+      "date": "2026-12-21",
+      "value": 25017.28,
+      "previous_date": "2026-12-18",
+      "previous_value": 24888.18,
+      "change": 129.09999999999854,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DTWEXBGS": {
+      "date": "2026-12-18",
+      "value": 125.8799,
+      "previous_date": "2026-12-17",
+      "previous_value": 125.7824,
+      "change": 0.0975000000000108,
+      "age_days": 5,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "BAA10Y": {
+      "date": "2026-12-21",
+      "value": 1.56,
+      "previous_date": "2026-12-18",
+      "previous_value": 1.57,
+      "change": -0.010000000000000009,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "AAA10Y": {
+      "date": "2026-12-21",
+      "value": 1.07,
+      "previous_date": "2026-12-18",
+      "previous_value": 1.09,
+      "change": -0.020000000000000018,
+      "age_days": 2,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "BAA": {
+      "date": "2026-11-01",
+      "value": 6.51,
+      "previous_date": "2026-10-01",
+      "previous_value": 6.59,
+      "change": -0.08000000000000007,
+      "age_days": 45,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "AAA": {
+      "date": "2026-11-01",
+      "value": 6.06,
+      "previous_date": "2026-10-01",
+      "previous_value": 6.12,
+      "change": -0.0600000000000005,
+      "age_days": 45,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "T10Y3M": {
+      "date": "2026-12-22",
+      "value": 0.57,
+      "previous_date": "2026-12-21",
+      "previous_value": 0.57,
+      "change": 0.0,
+      "age_days": 1,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DPSACBW027SBOG": {
+      "date": "2026-12-09",
+      "value": 19999.983,
+      "previous_date": "2026-12-02",
+      "previous_value": 19930.0602,
+      "change": 69.92280000000028,
+      "age_days": 14,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DPSACBW027NBOG": {
+      "date": "2026-12-09",
+      "value": 20081.978,
+      "previous_date": "2026-12-02",
+      "previous_value": 20008.039,
+      "change": 73.93899999999849,
+      "age_days": 14,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "NFCINONFINLEVERAGE": {
+      "date": "2026-12-11",
+      "value": -0.39,
+      "previous_date": "2026-12-04",
+      "previous_value": -0.393,
+      "change": 0.0030000000000000027,
+      "age_days": 12,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DRTSCIS": {
+      "date": "2026-10-01",
+      "value": 5.1,
+      "previous_date": "2026-07-01",
+      "previous_value": 1.8,
+      "change": 3.3,
+      "age_days": 83,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DRTSCLCC": {
+      "date": "2026-10-01",
+      "value": 4.0,
+      "previous_date": "2026-07-01",
+      "previous_value": 6.7,
+      "change": -2.7,
+      "age_days": 83,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "CORCCACBS": {
+      "date": "2026-07-01",
+      "value": 3.64,
+      "previous_date": "2026-04-01",
+      "previous_value": 3.82,
+      "change": -0.17999999999999972,
+      "age_days": 175,
+      "status": "ok",
+      "source": "FRED"
+    },
+    "DRCCLACBS": {
+      "date": "2026-07-01",
+      "value": 2.83,
+      "previous_date": "2026-04-01",
+      "previous_value": 2.85,
+      "change": -0.020000000000000018,
+      "age_days": 175,
+      "status": "ok",
+      "source": "FRED"
+    }
+  }
+}
