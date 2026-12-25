@@ -5605,5 +5605,292 @@
         "No official grade or crisis declaration"
       ]
     }
+  },
+  {
+    "observed_at": "2026-12-25T02:33:42.774027+00:00",
+    "run_id": "4b9837bd-721e-4e20-aa31-8da48d43daf5",
+    "values": {
+      "DGS2": {
+        "value": 4.85,
+        "date": "2026-12-22"
+      },
+      "DGS10": {
+        "value": 5.02,
+        "date": "2026-12-22"
+      },
+      "DGS30": {
+        "value": 5.41,
+        "date": "2026-12-22"
+      },
+      "DEXJPUS": {
+        "value": 161.67,
+        "date": "2026-12-18"
+      },
+      "BAMLH0A0HYM2": {
+        "value": 3.55,
+        "date": "2026-12-23"
+      },
+      "BAMLC0A0CM": {
+        "value": 0.96,
+        "date": "2026-12-23"
+      },
+      "BAMLH0A3HYC": {
+        "value": 13.32,
+        "date": "2026-12-23"
+      },
+      "SOFR": {
+        "value": 4.19,
+        "date": "2026-12-23"
+      },
+      "IORB": {
+        "value": 4.15,
+        "date": "2026-12-25"
+      },
+      "RRPONTSYD": {
+        "value": 0.85,
+        "date": "2026-12-24"
+      },
+      "WRESBAL": {
+        "value": 2995713.0,
+        "date": "2026-12-16"
+      },
+      "WALCL": {
+        "value": 6749679.0,
+        "date": "2026-12-16"
+      },
+      "TREAST": {
+        "value": 4606635.0,
+        "date": "2026-12-16"
+      },
+      "WREPO": {
+        "value": 4.0,
+        "date": "2026-12-16"
+      },
+      "WPC": {
+        "value": 8746.0,
+        "date": "2026-12-16"
+      },
+      "VIXCLS": {
+        "value": 15.68,
+        "date": "2026-12-23"
+      },
+      "DCOILWTICO": {
+        "value": 86.64,
+        "date": "2026-12-22"
+      },
+      "DCOILBRENTEU": {
+        "value": 93.05,
+        "date": "2026-12-22"
+      },
+      "CPIAUCSL": {
+        "value": 337.196,
+        "date": "2026-11-01"
+      },
+      "CPILFESL": {
+        "value": 340.732,
+        "date": "2026-11-01"
+      },
+      "T10YIE": {
+        "value": 2.17,
+        "date": "2026-12-24"
+      },
+      "STLFSI4": {
+        "value": -0.2358,
+        "date": "2026-12-18"
+      },
+      "NFCI": {
+        "value": -0.438,
+        "date": "2026-12-18"
+      },
+      "ANFCI": {
+        "value": -0.443,
+        "date": "2026-12-18"
+      },
+      "DRTSCILM": {
+        "value": 1.7,
+        "date": "2026-10-01"
+      },
+      "DRALACBN": {
+        "value": 1.38,
+        "date": "2026-07-01"
+      },
+      "IRLTLT01JPM156N": {
+        "value": 2.64,
+        "date": "2026-11-01"
+      },
+      "NFCICREDIT": {
+        "value": 0.009,
+        "date": "2026-12-18"
+      },
+      "NFCILEVERAGE": {
+        "value": -0.023,
+        "date": "2026-12-18"
+      },
+      "NFCIRISK": {
+        "value": -0.482,
+        "date": "2026-12-18"
+      },
+      "BAMLC0A4CBBB": {
+        "value": 1.21,
+        "date": "2026-12-23"
+      },
+      "DFF": {
+        "value": 4.14,
+        "date": "2026-12-22"
+      },
+      "T10Y2Y": {
+        "value": 0.19,
+        "date": "2026-12-24"
+      },
+      "T5YIE": {
+        "value": 2.16,
+        "date": "2026-12-24"
+      },
+      "DRSFRMACBS": {
+        "value": 1.81,
+        "date": "2026-07-01"
+      },
+      "VXVCLS": {
+        "value": 19.16,
+        "date": "2026-12-23"
+      },
+      "EFFR": {
+        "value": 4.14,
+        "date": "2026-12-23"
+      },
+      "OBFR": {
+        "value": 4.13,
+        "date": "2026-12-23"
+      },
+      "DTWEXBGS": {
+        "value": 125.8799,
+        "date": "2026-12-18"
+      },
+      "SP500": {
+        "value": 7378.44,
+        "date": "2026-12-23"
+      },
+      "NASDAQCOM": {
+        "value": 25028.96,
+        "date": "2026-12-23"
+      },
+      "BAA10Y": {
+        "value": 1.58,
+        "date": "2026-12-23"
+      },
+      "AAA10Y": {
+        "value": 1.09,
+        "date": "2026-12-23"
+      },
+      "T10Y3M": {
+        "value": 0.58,
+        "date": "2026-12-24"
+      },
+      "NFCINONFINLEVERAGE": {
+        "value": -0.387,
+        "date": "2026-12-18"
+      },
+      "DRTSCIS": {
+        "value": 5.1,
+        "date": "2026-10-01"
+      },
+      "DRTSCLCC": {
+        "value": 4.0,
+        "date": "2026-10-01"
+      },
+      "CORCCACBS": {
+        "value": 3.64,
+        "date": "2026-07-01"
+      },
+      "DRCCLACBS": {
+        "value": 2.83,
+        "date": "2026-07-01"
+      },
+      "VIX9D": {
+        "value": 11.71,
+        "date": "2026-12-24"
+      },
+      "OFR_FSI": {
+        "value": -2.145,
+        "date": "2026-12-22"
+      },
+      "UST10Y_AUCTION_BTC": {
+        "value": 2.64,
+        "date": "2026-12-08"
+      },
+      "JGB30": {
+        "value": 4.023,
+        "date": "2026-12-24"
+      },
+      "JGB10_DAILY": {
+        "value": 2.774,
+        "date": "2026-12-24"
+      },
+      "GOLD": {
+        "value": 3646.699951171875,
+        "date": "2026-12-24"
+      },
+      "MOVE": {
+        "value": 82.73310089111328,
+        "date": "2026-12-24"
+      },
+      "BASIS_PROXY": {
+        "value": 2607232.0,
+        "date": "2026-12-21"
+      },
+      "GPR": {
+        "value": 214.8692626953125,
+        "date": "2026-12-21"
+      },
+      "SOFR_EFFR_BP": {
+        "value": 5.0,
+        "date": "2026-12-23"
+      }
+    },
+    "quality": {
+      "implemented_count": 54,
+      "fresh_count": 49,
+      "missing_or_stale": [
+        "DPRIME",
+        "BAA",
+        "AAA",
+        "DPSACBW027SBOG",
+        "DPSACBW027NBOG"
+      ],
+      "not_implemented": [
+        "PRIVATE_CREDIT",
+        "BASIS_TRADE",
+        "MARKET_DEPTH"
+      ],
+      "external_fresh_count": 9,
+      "external_unavailable": []
+    },
+    "shadow_candidate": {
+      "version": "shadow-0.2",
+      "score": 2.5,
+      "components": {
+        "sovereign": 5.89,
+        "credit": 1.59,
+        "funding": 0.63,
+        "leverage": 1.44,
+        "inflation": 2.26,
+        "observed_stress": 0.51
+      },
+      "weights": {
+        "sovereign": 25,
+        "credit": 25,
+        "funding": 20,
+        "leverage": 15,
+        "inflation": 10,
+        "observed_stress": 5
+      },
+      "domain_weight_coverage": 100,
+      "official": false,
+      "limitations": [
+        "Illustrative thresholds; not calibrated to 6.3 baseline",
+        "Missing structural inputs within domains",
+        "No official grade or crisis declaration"
+      ]
+    }
   }
 ]
