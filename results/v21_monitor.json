@@ -1,7 +1,7 @@
 {
   "version": "v2.1-monitoring-preview",
-  "observed_at": "2026-12-26T02:20:12.117674+00:00",
-  "run_id": "a76115ff-3c8a-4c69-918e-edfc9acd694c",
+  "observed_at": "2026-12-27T01:29:15.831356+00:00",
+  "run_id": "524f5ab8-b121-44f5-b70e-b0a8e20dc819",
   "official_score": null,
   "baseline": 6.3,
   "baseline_date": "2026-11-18",
@@ -31,11 +31,11 @@
     "external_fresh_count": 9,
     "external_unavailable": []
   },
-  "history_days": 21,
+  "history_days": 22,
   "trends": {
     "7": {
       "status": "available",
-      "reference": "2026-12-19T01:16:48.613083+00:00",
+      "reference": "2026-12-20T00:55:23.092431+00:00",
       "domains": {
         "sovereign": {
           "matched": 4,
@@ -204,14 +204,14 @@
               }
             },
             "MOVE": {
-              "change": -4.310394287109375,
+              "change": -4.30999755859375,
               "direction": "stable",
               "current": {
                 "value": 82.7300033569336,
                 "date": "2026-12-24"
               },
               "previous": {
-                "value": 87.04039764404297,
+                "value": 87.04000091552734,
                 "date": "2026-12-18"
               }
             },
@@ -351,7 +351,7 @@
     },
     "14": {
       "status": "available",
-      "reference": "2026-12-12T11:51:45.867957+00:00",
+      "reference": "2026-12-13T09:40:03.333674+00:00",
       "domains": {
         "sovereign": {
           "matched": 4,
@@ -743,7 +743,7 @@
     },
     "IORB": {
       "value": 4.15,
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     "RRPONTSYD": {
       "value": 0.85,
