@@ -1,7 +1,7 @@
 {
   "version": "v2.1-monitoring-preview",
-  "observed_at": "2026-12-27T01:29:15.831356+00:00",
-  "run_id": "524f5ab8-b121-44f5-b70e-b0a8e20dc819",
+  "observed_at": "2026-12-28T02:07:58.678188+00:00",
+  "run_id": "903a639b-5e37-4d85-a421-23f9e954e4de",
   "official_score": null,
   "baseline": 6.3,
   "baseline_date": "2026-11-18",
@@ -31,11 +31,11 @@
     "external_fresh_count": 9,
     "external_unavailable": []
   },
-  "history_days": 22,
+  "history_days": 23,
   "trends": {
     "7": {
       "status": "available",
-      "reference": "2026-12-20T00:55:23.092431+00:00",
+      "reference": "2026-12-21T01:15:12.723584+00:00",
       "domains": {
         "sovereign": {
           "matched": 4,
@@ -69,27 +69,27 @@
               }
             },
             "JGB10_DAILY": {
-              "change": 0.07299999999999995,
+              "change": 0.03200000000000003,
               "direction": "stable",
               "current": {
-                "value": 2.774,
-                "date": "2026-12-24"
+                "value": 2.765,
+                "date": "2026-12-25"
               },
               "previous": {
-                "value": 2.701,
-                "date": "2026-12-17"
+                "value": 2.733,
+                "date": "2026-12-18"
               }
             },
             "JGB30": {
-              "change": 0.08399999999999963,
+              "change": 0.07900000000000018,
               "direction": "stable",
               "current": {
-                "value": 4.023,
-                "date": "2026-12-24"
+                "value": 4.032,
+                "date": "2026-12-25"
               },
               "previous": {
-                "value": 3.939,
-                "date": "2026-12-17"
+                "value": 3.953,
+                "date": "2026-12-18"
               }
             }
           }
@@ -351,12 +351,12 @@
     },
     "14": {
       "status": "available",
-      "reference": "2026-12-13T09:40:03.333674+00:00",
+      "reference": "2026-12-14T09:59:02.596528+00:00",
       "domains": {
         "sovereign": {
           "matched": 4,
           "configured": 5,
-          "up": 1,
+          "up": 3,
           "down": 0,
           "direction": "increasing",
           "indicators": {
@@ -385,27 +385,27 @@
               }
             },
             "JGB10_DAILY": {
-              "change": 0.09299999999999997,
-              "direction": "stable",
+              "change": 0.17900000000000027,
+              "direction": "increasing",
               "current": {
-                "value": 2.774,
-                "date": "2026-12-24"
+                "value": 2.765,
+                "date": "2026-12-25"
               },
               "previous": {
-                "value": 2.681,
-                "date": "2026-12-10"
+                "value": 2.586,
+                "date": "2026-12-11"
               }
             },
             "JGB30": {
-              "change": 0.07599999999999962,
-              "direction": "stable",
+              "change": 0.137,
+              "direction": "increasing",
               "current": {
-                "value": 4.023,
-                "date": "2026-12-24"
+                "value": 4.032,
+                "date": "2026-12-25"
               },
               "previous": {
-                "value": 3.947,
-                "date": "2026-12-10"
+                "value": 3.895,
+                "date": "2026-12-11"
               }
             }
           }
@@ -691,7 +691,7 @@
       },
       "structural_indicator_breadth": {
         "matched": 11,
-        "increasing": 1,
+        "increasing": 3,
         "easing": 1
       },
       "acute_indicator_breadth": {
@@ -743,7 +743,7 @@
     },
     "IORB": {
       "value": 4.15,
-      "date": "2026-12-27"
+      "date": "2026-12-28"
     },
     "RRPONTSYD": {
       "value": 0.85,
@@ -918,16 +918,16 @@
       "date": "2026-12-08"
     },
     "JGB30": {
-      "value": 4.023,
-      "date": "2026-12-24"
+      "value": 4.032,
+      "date": "2026-12-25"
     },
     "JGB10_DAILY": {
-      "value": 2.774,
-      "date": "2026-12-24"
+      "value": 2.765,
+      "date": "2026-12-25"
     },
     "GOLD": {
-      "value": 3646.699951171875,
-      "date": "2026-12-24"
+      "value": 3628.300048828125,
+      "date": "2026-12-28"
     },
     "MOVE": {
       "value": 82.7300033569336,
