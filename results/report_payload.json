@@ -1,20 +1,18 @@
 {
-  "observed_at": "2026-12-31T02:39:44.483392+00:00",
-  "run_id": "1bcc846a-7bad-4180-afd8-741b554033fa",
+  "observed_at": "2027-01-01T02:43:41.522734+00:00",
+  "run_id": "ab183db7-dc8e-426a-a458-992ce6e18c15",
   "official_score": null,
   "baseline": 6.3,
   "baseline_date": "2026-11-18",
   "quality": {
     "implemented_count": 54,
-    "fresh_count": 45,
+    "fresh_count": 47,
     "missing_or_stale": [
       "DRALACBN",
       "DPRIME",
       "DRSFRMACBS",
       "BAA",
       "AAA",
-      "DPSACBW027SBOG",
-      "DPSACBW027NBOG",
       "CORCCACBS",
       "DRCCLACBS"
     ],
@@ -30,11 +28,11 @@
     "version": "shadow-0.2",
     "score": 2.5,
     "components": {
-      "sovereign": 5.98,
-      "credit": 1.56,
-      "funding": 0.79,
-      "leverage": 1.4,
-      "inflation": 1.96,
+      "sovereign": 5.97,
+      "credit": 1.61,
+      "funding": 0.77,
+      "leverage": 1.56,
+      "inflation": 2.06,
       "observed_stress": 0.09
     },
     "weights": {
@@ -59,7 +57,7 @@
     "active_groups": [],
     "legacy_signals": [],
     "diagnostic_signals": [],
-    "coverage": 0.8333333333333334,
+    "coverage": 0.8703703703703703,
     "limitations": [
       "Not historically validated",
       "No automatic crisis declaration",
@@ -67,9 +65,11 @@
     ]
   },
   "bank": {
-    "status": "unavailable",
-    "weekly_pct": null,
+    "status": "ok",
+    "weekly_pct": 0.5141919475193684,
     "experimental": true,
+    "date": "2026-12-23",
+    "source": "FRED DPSACBW027SBOG",
     "limitation": "Aggregate deposits only; not a bank-run detector; no score contribution"
   },
   "notification_enabled": false,
@@ -83,7 +83,7 @@
           "previous_date": "2026-07-01",
           "previous_value": 0.0,
           "change": 1.7,
-          "age_days": 91,
+          "age_days": 92,
           "status": "ok",
           "source": "FRED"
         },
@@ -93,7 +93,7 @@
           "previous_date": "2026-07-01",
           "previous_value": 1.8,
           "change": 3.3,
-          "age_days": 91,
+          "age_days": 92,
           "status": "ok",
           "source": "FRED"
         },
@@ -103,7 +103,7 @@
           "previous_date": "2026-04-01",
           "previous_value": 1.38,
           "change": 0.0,
-          "age_days": 183,
+          "age_days": 184,
           "status": "stale",
           "source": "FRED"
         },
@@ -113,7 +113,7 @@
           "previous_date": "2026-04-01",
           "previous_value": 2.85,
           "change": -0.020000000000000018,
-          "age_days": 183,
+          "age_days": 184,
           "status": "stale",
           "source": "FRED"
         }
@@ -124,19 +124,19 @@
       "status": "proxy_only",
       "series": {
         "SOFR": {
-          "date": "2026-12-29",
-          "value": 4.21,
-          "previous_date": "2026-12-28",
-          "previous_value": 4.22,
+          "date": "2026-12-30",
+          "value": 4.2,
+          "previous_date": "2026-12-29",
+          "previous_value": 4.21,
           "change": -0.009999999999999787,
           "age_days": 2,
           "status": "ok",
           "source": "FRED"
         },
         "EFFR": {
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "value": 4.14,
-          "previous_date": "2026-12-28",
+          "previous_date": "2026-12-29",
           "previous_value": 4.14,
           "change": 0.0,
           "age_days": 2,
@@ -144,21 +144,21 @@
           "source": "FRED"
         },
         "WREPO": {
-          "date": "2026-12-23",
-          "value": 430.0,
-          "previous_date": "2026-12-16",
-          "previous_value": 4.0,
-          "change": 426.0,
-          "age_days": 8,
+          "date": "2026-12-30",
+          "value": 0.0,
+          "previous_date": "2026-12-23",
+          "previous_value": 430.0,
+          "change": -430.0,
+          "age_days": 2,
           "status": "ok",
           "source": "FRED"
         },
         "VIXCLS": {
-          "date": "2026-12-29",
-          "value": 15.55,
-          "previous_date": "2026-12-28",
-          "previous_value": 15.43,
-          "change": 0.120000000000001,
+          "date": "2026-12-30",
+          "value": 16.82,
+          "previous_date": "2026-12-29",
+          "previous_value": 15.55,
+          "change": 1.2699999999999996,
           "age_days": 2,
           "status": "ok",
           "source": "FRED"
@@ -170,22 +170,22 @@
   "external_series": {
     "VIX9D": {
       "status": "ok",
-      "date": "2026-12-30",
-      "value": 14.8,
-      "previous_date": "2026-12-29",
-      "previous_value": 13.08,
-      "change": 1.7200000000000006,
+      "date": "2026-12-31",
+      "value": 15.28,
+      "previous_date": "2026-12-30",
+      "previous_value": 14.8,
+      "change": 0.47999999999999865,
       "age_days": 1,
       "source": "Cboe VIX9D",
       "unit": "index"
     },
     "OFR_FSI": {
       "status": "ok",
-      "date": "2026-12-28",
-      "value": -2.321,
-      "previous_date": "2026-12-25",
-      "previous_value": -2.39,
-      "change": 0.06899999999999995,
+      "date": "2026-12-29",
+      "value": -2.377,
+      "previous_date": "2026-12-28",
+      "previous_value": -2.321,
+      "change": -0.055999999999999606,
       "age_days": 3,
       "source": "OFR FSI",
       "unit": "index"
@@ -197,7 +197,7 @@
       "previous_date": "2026-11-10",
       "previous_value": 2.46,
       "change": 0.18000000000000016,
-      "age_days": 23,
+      "age_days": 24,
       "source": "Treasury Fiscal Data 10-year note auction",
       "unit": "bid-to-cover ratio"
     },
@@ -208,7 +208,7 @@
       "previous_date": "2026-12-24",
       "previous_value": 4.023,
       "change": 0.009000000000000341,
-      "age_days": 6,
+      "age_days": 7,
       "source": "Ministry of Finance Japan JGB 30Y",
       "unit": "percent"
     },
@@ -219,28 +219,28 @@
       "previous_date": "2026-12-24",
       "previous_value": 2.774,
       "change": -0.008999999999999897,
-      "age_days": 6,
+      "age_days": 7,
       "source": "Ministry of Finance Japan JGB 10Y",
       "unit": "percent"
     },
     "GOLD": {
       "status": "ok",
       "date": "2026-12-31",
-      "value": 3541.699951171875,
+      "value": 3588.89990234375,
       "previous_date": "2026-12-30",
       "previous_value": 3533.60009765625,
-      "change": 8.099853515625,
-      "age_days": 0,
+      "change": 55.2998046875,
+      "age_days": 1,
       "source": "Yahoo Finance COMEX gold futures proxy (not spot)",
       "unit": "USD per troy ounce"
     },
     "MOVE": {
       "status": "ok",
-      "date": "2026-12-30",
-      "value": 88.64189910888672,
-      "previous_date": "2026-12-29",
-      "previous_value": 89.13999938964844,
-      "change": -0.49810028076171875,
+      "date": "2026-12-31",
+      "value": 100.29389953613281,
+      "previous_date": "2026-12-30",
+      "previous_value": 88.63999938964844,
+      "change": 11.653900146484375,
       "age_days": 1,
       "source": "Yahoo Finance MOVE index",
       "unit": "index"
@@ -252,7 +252,7 @@
       "previous_date": "2026-12-21",
       "previous_value": 2607232.0,
       "change": 89703.0,
-      "age_days": 3,
+      "age_days": 4,
       "source": "CFTC TFF 10-year Treasury futures leveraged funds",
       "unit": "net short contracts",
       "proxy": true,
@@ -265,11 +265,11 @@
       "previous_date": "2026-12-27",
       "previous_value": 133.39198303222656,
       "change": 42.27449035644531,
-      "age_days": 3,
+      "age_days": 4,
       "source": "Caldara-Iacoviello daily GPR",
       "unit": "index",
       "source_url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.xls",
-      "download_date": "2026-12-31",
+      "download_date": "2027-01-01",
       "release_frequency": "weekly",
       "revisable": true
     }
