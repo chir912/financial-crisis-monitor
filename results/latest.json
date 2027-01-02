@@ -1,6 +1,6 @@
 {
-  "run_id": "ab183db7-dc8e-426a-a458-992ce6e18c15",
-  "observed_at": "2027-01-01T02:43:41.522734+00:00",
+  "run_id": "fcec0eaa-656b-4046-9f2e-0e651a7d01ed",
+  "observed_at": "2027-01-02T02:41:07.919306+00:00",
   "model": "v2.0",
   "baseline": 6.3,
   "baseline_date": "2026-11-18",
@@ -19,7 +19,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 4.85,
       "change": -0.019999999999999574,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -29,7 +29,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 5.07,
       "change": -0.010000000000000675,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -39,7 +39,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 5.46,
       "change": 0.009999999999999787,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -49,7 +49,7 @@
       "previous_date": "2026-12-23",
       "previous_value": 161.89,
       "change": -0.05999999999997385,
-      "age_days": 8,
+      "age_days": 9,
       "status": "ok",
       "source": "FRED"
     },
@@ -59,7 +59,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 3.51,
       "change": 0.050000000000000266,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -69,7 +69,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 0.96,
       "change": 0.0,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -79,7 +79,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 13.35,
       "change": 0.08999999999999986,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -89,14 +89,14 @@
       "previous_date": "2026-12-29",
       "previous_value": 4.21,
       "change": -0.009999999999999787,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
     "IORB": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "value": 4.15,
-      "previous_date": "2026-12-31",
+      "previous_date": "2027-01-01",
       "previous_value": 4.15,
       "change": 0.0,
       "age_days": 0,
@@ -109,7 +109,7 @@
       "previous_date": "2026-12-30",
       "previous_value": 0.6,
       "change": 21.676,
-      "age_days": 1,
+      "age_days": 2,
       "status": "ok",
       "source": "FRED"
     },
@@ -119,7 +119,7 @@
       "previous_date": "2026-12-23",
       "previous_value": 2950373.0,
       "change": 11649.0,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -129,7 +129,7 @@
       "previous_date": "2026-12-23",
       "previous_value": 6758063.0,
       "change": -7426.0,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -139,7 +139,7 @@
       "previous_date": "2026-12-23",
       "previous_value": 4613782.0,
       "change": 149.0,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -149,7 +149,7 @@
       "previous_date": "2026-12-23",
       "previous_value": 430.0,
       "change": -430.0,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -159,7 +159,7 @@
       "previous_date": "2026-12-23",
       "previous_value": 9129.0,
       "change": 1828.0,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -169,7 +169,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 15.55,
       "change": 1.2699999999999996,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -179,7 +179,7 @@
       "previous_date": "2026-12-28",
       "previous_value": 82.42,
       "change": -1.519999999999996,
-      "age_days": 3,
+      "age_days": 4,
       "status": "ok",
       "source": "FRED"
     },
@@ -189,7 +189,7 @@
       "previous_date": "2026-12-24",
       "previous_value": 90.11,
       "change": -2.019999999999996,
-      "age_days": 3,
+      "age_days": 4,
       "status": "ok",
       "source": "FRED"
     },
@@ -200,7 +200,7 @@
       "previous_date": "2026-10-01",
       "previous_value": 337.476,
       "change": -0.2799999999999727,
-      "age_days": 61,
+      "age_days": 62,
       "status": "ok",
       "source": "FRED"
     },
@@ -211,7 +211,7 @@
       "previous_date": "2026-10-01",
       "previous_value": 339.9,
       "change": 0.8320000000000505,
-      "age_days": 61,
+      "age_days": 62,
       "status": "ok",
       "source": "FRED"
     },
@@ -221,7 +221,7 @@
       "previous_date": "2026-12-30",
       "previous_value": 2.16,
       "change": 0.040000000000000036,
-      "age_days": 1,
+      "age_days": 2,
       "status": "ok",
       "source": "FRED"
     },
@@ -231,7 +231,7 @@
       "previous_date": "2026-12-18",
       "previous_value": -0.2351,
       "change": -0.48940000000000006,
-      "age_days": 7,
+      "age_days": 8,
       "status": "ok",
       "source": "FRED"
     },
@@ -241,7 +241,7 @@
       "previous_date": "2026-12-18",
       "previous_value": -0.445,
       "change": -0.013000000000000012,
-      "age_days": 7,
+      "age_days": 8,
       "status": "ok",
       "source": "FRED"
     },
@@ -251,7 +251,7 @@
       "previous_date": "2026-12-18",
       "previous_value": -0.468,
       "change": -0.008999999999999952,
-      "age_days": 7,
+      "age_days": 8,
       "status": "ok",
       "source": "FRED"
     },
@@ -261,7 +261,7 @@
       "previous_date": "2026-07-01",
       "previous_value": 0.0,
       "change": 1.7,
-      "age_days": 92,
+      "age_days": 93,
       "status": "ok",
       "source": "FRED"
     },
@@ -271,7 +271,7 @@
       "previous_date": "2026-04-01",
       "previous_value": 1.38,
       "change": 0.0,
-      "age_days": 184,
+      "age_days": 185,
       "status": "stale",
       "source": "FRED"
     },
@@ -281,7 +281,7 @@
       "previous_date": "2026-10-01",
       "previous_value": 2.755,
       "change": -0.11499999999999977,
-      "age_days": 61,
+      "age_days": 62,
       "status": "ok",
       "source": "FRED"
     },
@@ -291,7 +291,7 @@
       "previous_date": "2026-12-18",
       "previous_value": 0.018,
       "change": 0.0010000000000000009,
-      "age_days": 7,
+      "age_days": 8,
       "status": "ok",
       "source": "FRED"
     },
@@ -301,7 +301,7 @@
       "previous_date": "2026-12-18",
       "previous_value": -0.031,
       "change": -0.0049999999999999975,
-      "age_days": 7,
+      "age_days": 8,
       "status": "ok",
       "source": "FRED"
     },
@@ -311,7 +311,7 @@
       "previous_date": "2026-12-18",
       "previous_value": -0.503,
       "change": -0.018000000000000016,
-      "age_days": 7,
+      "age_days": 8,
       "status": "ok",
       "source": "FRED"
     },
@@ -321,7 +321,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 1.21,
       "change": 0.0,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -331,7 +331,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 4.14,
       "change": 0.0,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -341,7 +341,7 @@
       "previous_date": "2026-12-11",
       "previous_value": 7.25,
       "change": 0.0,
-      "age_days": 18,
+      "age_days": 19,
       "status": "stale",
       "source": "FRED"
     },
@@ -351,7 +351,7 @@
       "previous_date": "2026-12-30",
       "previous_value": 0.23,
       "change": 0.0,
-      "age_days": 1,
+      "age_days": 2,
       "status": "ok",
       "source": "FRED"
     },
@@ -361,7 +361,7 @@
       "previous_date": "2026-12-30",
       "previous_value": 2.15,
       "change": 0.07000000000000028,
-      "age_days": 1,
+      "age_days": 2,
       "status": "ok",
       "source": "FRED"
     },
@@ -371,7 +371,7 @@
       "previous_date": "2026-04-01",
       "previous_value": 1.85,
       "change": -0.040000000000000036,
-      "age_days": 184,
+      "age_days": 185,
       "status": "stale",
       "source": "FRED"
     },
@@ -381,7 +381,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 18.45,
       "change": 0.6700000000000017,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -391,7 +391,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 4.14,
       "change": 0.0,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -401,7 +401,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 4.14,
       "change": 0.0,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -411,7 +411,7 @@
       "previous_date": "2026-12-23",
       "previous_value": 125.7082,
       "change": -0.3334000000000117,
-      "age_days": 8,
+      "age_days": 9,
       "status": "ok",
       "source": "FRED"
     },
@@ -421,16 +421,16 @@
       "previous_date": "2026-12-29",
       "previous_value": 7393.4,
       "change": -61.960000000000036,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
     "NASDAQCOM": {
-      "date": "2026-12-30",
-      "value": 24729.82,
-      "previous_date": "2026-12-29",
-      "previous_value": 24936.33,
-      "change": -206.51000000000204,
+      "date": "2026-12-31",
+      "value": 24493.17,
+      "previous_date": "2026-12-30",
+      "previous_value": 24729.82,
+      "change": -236.65000000000146,
       "age_days": 2,
       "status": "ok",
       "source": "FRED"
@@ -441,7 +441,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 1.57,
       "change": 0.020000000000000018,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -451,7 +451,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 1.08,
       "change": 0.020000000000000018,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -461,7 +461,7 @@
       "previous_date": "2026-10-01",
       "previous_value": 6.59,
       "change": -0.08000000000000007,
-      "age_days": 61,
+      "age_days": 62,
       "status": "stale",
       "source": "FRED"
     },
@@ -471,7 +471,7 @@
       "previous_date": "2026-10-01",
       "previous_value": 6.12,
       "change": -0.0600000000000005,
-      "age_days": 61,
+      "age_days": 62,
       "status": "stale",
       "source": "FRED"
     },
@@ -481,7 +481,7 @@
       "previous_date": "2026-12-30",
       "previous_value": 0.6,
       "change": 0.15000000000000002,
-      "age_days": 1,
+      "age_days": 2,
       "status": "ok",
       "source": "FRED"
     },
@@ -491,7 +491,7 @@
       "previous_date": "2026-12-16",
       "previous_value": 19922.5018,
       "change": 102.43990000000122,
-      "age_days": 9,
+      "age_days": 10,
       "status": "ok",
       "source": "FRED"
     },
@@ -501,7 +501,7 @@
       "previous_date": "2026-12-16",
       "previous_value": 20096.388,
       "change": 91.7280000000028,
-      "age_days": 9,
+      "age_days": 10,
       "status": "ok",
       "source": "FRED"
     },
@@ -511,7 +511,7 @@
       "previous_date": "2026-12-18",
       "previous_value": -0.389,
       "change": 0.0030000000000000027,
-      "age_days": 7,
+      "age_days": 8,
       "status": "ok",
       "source": "FRED"
     },
@@ -521,7 +521,7 @@
       "previous_date": "2026-07-01",
       "previous_value": 1.8,
       "change": 3.3,
-      "age_days": 92,
+      "age_days": 93,
       "status": "ok",
       "source": "FRED"
     },
@@ -531,7 +531,7 @@
       "previous_date": "2026-07-01",
       "previous_value": 6.7,
       "change": -2.7,
-      "age_days": 92,
+      "age_days": 93,
       "status": "ok",
       "source": "FRED"
     },
@@ -541,7 +541,7 @@
       "previous_date": "2026-04-01",
       "previous_value": 3.82,
       "change": -0.17999999999999972,
-      "age_days": 184,
+      "age_days": 185,
       "status": "stale",
       "source": "FRED"
     },
@@ -551,7 +551,7 @@
       "previous_date": "2026-04-01",
       "previous_value": 2.85,
       "change": -0.020000000000000018,
-      "age_days": 184,
+      "age_days": 185,
       "status": "stale",
       "source": "FRED"
     }
@@ -573,17 +573,17 @@
       "previous_date": "2026-12-30",
       "previous_value": 14.8,
       "change": 0.47999999999999865,
-      "age_days": 1,
+      "age_days": 2,
       "source": "Cboe VIX9D",
       "unit": "index"
     },
     "OFR_FSI": {
       "status": "ok",
-      "date": "2026-12-29",
-      "value": -2.377,
-      "previous_date": "2026-12-28",
-      "previous_value": -2.321,
-      "change": -0.055999999999999606,
+      "date": "2026-12-30",
+      "value": -2.146,
+      "previous_date": "2026-12-29",
+      "previous_value": -2.377,
+      "change": 0.23099999999999987,
       "age_days": 3,
       "source": "OFR FSI",
       "unit": "index"
@@ -595,7 +595,7 @@
       "previous_date": "2026-11-10",
       "previous_value": 2.46,
       "change": 0.18000000000000016,
-      "age_days": 24,
+      "age_days": 25,
       "source": "Treasury Fiscal Data 10-year note auction",
       "unit": "bid-to-cover ratio"
     },
@@ -606,7 +606,7 @@
       "previous_date": "2026-12-24",
       "previous_value": 4.023,
       "change": 0.009000000000000341,
-      "age_days": 7,
+      "age_days": 8,
       "source": "Ministry of Finance Japan JGB 30Y",
       "unit": "percent"
     },
@@ -617,29 +617,29 @@
       "previous_date": "2026-12-24",
       "previous_value": 2.774,
       "change": -0.008999999999999897,
-      "age_days": 7,
+      "age_days": 8,
       "source": "Ministry of Finance Japan JGB 10Y",
       "unit": "percent"
     },
     "GOLD": {
       "status": "ok",
       "date": "2026-12-31",
-      "value": 3588.89990234375,
+      "value": 3596.699951171875,
       "previous_date": "2026-12-30",
       "previous_value": 3533.60009765625,
-      "change": 55.2998046875,
-      "age_days": 1,
+      "change": 63.099853515625,
+      "age_days": 2,
       "source": "Yahoo Finance COMEX gold futures proxy (not spot)",
       "unit": "USD per troy ounce"
     },
     "MOVE": {
       "status": "ok",
       "date": "2026-12-31",
-      "value": 100.29389953613281,
+      "value": 100.29000091552734,
       "previous_date": "2026-12-30",
       "previous_value": 88.63999938964844,
-      "change": 11.653900146484375,
-      "age_days": 1,
+      "change": 11.650001525878906,
+      "age_days": 2,
       "source": "Yahoo Finance MOVE index",
       "unit": "index"
     },
@@ -650,7 +650,7 @@
       "previous_date": "2026-12-21",
       "previous_value": 2607232.0,
       "change": 89703.0,
-      "age_days": 4,
+      "age_days": 5,
       "source": "CFTC TFF 10-year Treasury futures leveraged funds",
       "unit": "net short contracts",
       "proxy": true,
@@ -663,11 +663,11 @@
       "previous_date": "2026-12-27",
       "previous_value": 133.39198303222656,
       "change": 42.27449035644531,
-      "age_days": 4,
+      "age_days": 5,
       "source": "Caldara-Iacoviello daily GPR",
       "unit": "index",
       "source_url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.xls",
-      "download_date": "2027-01-01",
+      "download_date": "2027-01-02",
       "release_frequency": "weekly",
       "revisable": true
     }
@@ -682,7 +682,7 @@
           "previous_date": "2026-07-01",
           "previous_value": 0.0,
           "change": 1.7,
-          "age_days": 92,
+          "age_days": 93,
           "status": "ok",
           "source": "FRED"
         },
@@ -692,7 +692,7 @@
           "previous_date": "2026-07-01",
           "previous_value": 1.8,
           "change": 3.3,
-          "age_days": 92,
+          "age_days": 93,
           "status": "ok",
           "source": "FRED"
         },
@@ -702,7 +702,7 @@
           "previous_date": "2026-04-01",
           "previous_value": 1.38,
           "change": 0.0,
-          "age_days": 184,
+          "age_days": 185,
           "status": "stale",
           "source": "FRED"
         },
@@ -712,7 +712,7 @@
           "previous_date": "2026-04-01",
           "previous_value": 2.85,
           "change": -0.020000000000000018,
-          "age_days": 184,
+          "age_days": 185,
           "status": "stale",
           "source": "FRED"
         }
@@ -728,7 +728,7 @@
           "previous_date": "2026-12-29",
           "previous_value": 4.21,
           "change": -0.009999999999999787,
-          "age_days": 2,
+          "age_days": 3,
           "status": "ok",
           "source": "FRED"
         },
@@ -738,7 +738,7 @@
           "previous_date": "2026-12-29",
           "previous_value": 4.14,
           "change": 0.0,
-          "age_days": 2,
+          "age_days": 3,
           "status": "ok",
           "source": "FRED"
         },
@@ -748,7 +748,7 @@
           "previous_date": "2026-12-23",
           "previous_value": 430.0,
           "change": -430.0,
-          "age_days": 2,
+          "age_days": 3,
           "status": "ok",
           "source": "FRED"
         },
@@ -758,7 +758,7 @@
           "previous_date": "2026-12-29",
           "previous_value": 15.55,
           "change": 1.2699999999999996,
-          "age_days": 2,
+          "age_days": 3,
           "status": "ok",
           "source": "FRED"
         }
@@ -895,7 +895,7 @@
       "No notification delivery"
     ]
   },
-  "previous_run_id": "1bcc846a-7bad-4180-afd8-741b554033fa",
+  "previous_run_id": "ab183db7-dc8e-426a-a458-992ce6e18c15",
   "last_known_good": {
     "DGS2": {
       "date": "2026-12-30",
@@ -903,7 +903,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 4.85,
       "change": -0.019999999999999574,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -913,7 +913,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 5.07,
       "change": -0.010000000000000675,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -923,7 +923,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 5.46,
       "change": 0.009999999999999787,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -933,7 +933,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 3.51,
       "change": 0.050000000000000266,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -943,7 +943,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 0.96,
       "change": 0.0,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -953,7 +953,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 13.35,
       "change": 0.08999999999999986,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -963,7 +963,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 4.21,
       "change": -0.009999999999999787,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -973,7 +973,7 @@
       "previous_date": "2026-12-30",
       "previous_value": 0.6,
       "change": 21.676,
-      "age_days": 1,
+      "age_days": 2,
       "status": "ok",
       "source": "FRED"
     },
@@ -983,7 +983,7 @@
       "previous_date": "2026-12-23",
       "previous_value": 2950373.0,
       "change": 11649.0,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -993,7 +993,7 @@
       "previous_date": "2026-12-23",
       "previous_value": 6758063.0,
       "change": -7426.0,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -1003,7 +1003,7 @@
       "previous_date": "2026-12-23",
       "previous_value": 4613782.0,
       "change": 149.0,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -1013,7 +1013,7 @@
       "previous_date": "2026-12-23",
       "previous_value": 430.0,
       "change": -430.0,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -1023,7 +1023,7 @@
       "previous_date": "2026-12-23",
       "previous_value": 9129.0,
       "change": 1828.0,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -1033,7 +1033,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 15.55,
       "change": 1.2699999999999996,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -1043,7 +1043,7 @@
       "previous_date": "2026-12-28",
       "previous_value": 82.42,
       "change": -1.519999999999996,
-      "age_days": 3,
+      "age_days": 4,
       "status": "ok",
       "source": "FRED"
     },
@@ -1053,7 +1053,7 @@
       "previous_date": "2026-12-24",
       "previous_value": 90.11,
       "change": -2.019999999999996,
-      "age_days": 3,
+      "age_days": 4,
       "status": "ok",
       "source": "FRED"
     },
@@ -1063,7 +1063,7 @@
       "previous_date": "2026-12-30",
       "previous_value": 2.16,
       "change": 0.040000000000000036,
-      "age_days": 1,
+      "age_days": 2,
       "status": "ok",
       "source": "FRED"
     },
@@ -1073,7 +1073,7 @@
       "previous_date": "2026-12-18",
       "previous_value": -0.2351,
       "change": -0.48940000000000006,
-      "age_days": 7,
+      "age_days": 8,
       "status": "ok",
       "source": "FRED"
     },
@@ -1083,7 +1083,7 @@
       "previous_date": "2026-12-18",
       "previous_value": -0.445,
       "change": -0.013000000000000012,
-      "age_days": 7,
+      "age_days": 8,
       "status": "ok",
       "source": "FRED"
     },
@@ -1093,7 +1093,7 @@
       "previous_date": "2026-12-18",
       "previous_value": -0.468,
       "change": -0.008999999999999952,
-      "age_days": 7,
+      "age_days": 8,
       "status": "ok",
       "source": "FRED"
     },
@@ -1103,7 +1103,7 @@
       "previous_date": "2026-07-01",
       "previous_value": 0.0,
       "change": 1.7,
-      "age_days": 92,
+      "age_days": 93,
       "status": "ok",
       "source": "FRED"
     },
@@ -1113,14 +1113,14 @@
       "previous_date": "2026-12-23",
       "previous_value": 161.89,
       "change": -0.05999999999997385,
-      "age_days": 8,
+      "age_days": 9,
       "status": "ok",
       "source": "FRED"
     },
     "IORB": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "value": 4.15,
-      "previous_date": "2026-12-31",
+      "previous_date": "2027-01-01",
       "previous_value": 4.15,
       "change": 0.0,
       "age_days": 0,
@@ -1134,7 +1134,7 @@
       "previous_date": "2026-10-01",
       "previous_value": 337.476,
       "change": -0.2799999999999727,
-      "age_days": 61,
+      "age_days": 62,
       "status": "ok",
       "source": "FRED"
     },
@@ -1145,7 +1145,7 @@
       "previous_date": "2026-10-01",
       "previous_value": 339.9,
       "change": 0.8320000000000505,
-      "age_days": 61,
+      "age_days": 62,
       "status": "ok",
       "source": "FRED"
     },
@@ -1165,7 +1165,7 @@
       "previous_date": "2026-10-01",
       "previous_value": 2.755,
       "change": -0.11499999999999977,
-      "age_days": 61,
+      "age_days": 62,
       "status": "ok",
       "source": "FRED"
     },
@@ -1175,7 +1175,7 @@
       "previous_date": "2026-12-18",
       "previous_value": 0.018,
       "change": 0.0010000000000000009,
-      "age_days": 7,
+      "age_days": 8,
       "status": "ok",
       "source": "FRED"
     },
@@ -1185,7 +1185,7 @@
       "previous_date": "2026-12-18",
       "previous_value": -0.031,
       "change": -0.0049999999999999975,
-      "age_days": 7,
+      "age_days": 8,
       "status": "ok",
       "source": "FRED"
     },
@@ -1195,7 +1195,7 @@
       "previous_date": "2026-12-18",
       "previous_value": -0.503,
       "change": -0.018000000000000016,
-      "age_days": 7,
+      "age_days": 8,
       "status": "ok",
       "source": "FRED"
     },
@@ -1205,7 +1205,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 1.21,
       "change": 0.0,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -1215,7 +1215,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 4.14,
       "change": 0.0,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -1235,7 +1235,7 @@
       "previous_date": "2026-12-30",
       "previous_value": 0.23,
       "change": 0.0,
-      "age_days": 1,
+      "age_days": 2,
       "status": "ok",
       "source": "FRED"
     },
@@ -1245,7 +1245,7 @@
       "previous_date": "2026-12-30",
       "previous_value": 2.15,
       "change": 0.07000000000000028,
-      "age_days": 1,
+      "age_days": 2,
       "status": "ok",
       "source": "FRED"
     },
@@ -1265,7 +1265,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 18.45,
       "change": 0.6700000000000017,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -1275,7 +1275,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 4.14,
       "change": 0.0,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -1285,7 +1285,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 4.14,
       "change": 0.0,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -1295,16 +1295,16 @@
       "previous_date": "2026-12-29",
       "previous_value": 7393.4,
       "change": -61.960000000000036,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
     "NASDAQCOM": {
-      "date": "2026-12-30",
-      "value": 24729.82,
-      "previous_date": "2026-12-29",
-      "previous_value": 24936.33,
-      "change": -206.51000000000204,
+      "date": "2026-12-31",
+      "value": 24493.17,
+      "previous_date": "2026-12-30",
+      "previous_value": 24729.82,
+      "change": -236.65000000000146,
       "age_days": 2,
       "status": "ok",
       "source": "FRED"
@@ -1315,7 +1315,7 @@
       "previous_date": "2026-12-23",
       "previous_value": 125.7082,
       "change": -0.3334000000000117,
-      "age_days": 8,
+      "age_days": 9,
       "status": "ok",
       "source": "FRED"
     },
@@ -1325,7 +1325,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 1.57,
       "change": 0.020000000000000018,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -1335,7 +1335,7 @@
       "previous_date": "2026-12-29",
       "previous_value": 1.08,
       "change": 0.020000000000000018,
-      "age_days": 2,
+      "age_days": 3,
       "status": "ok",
       "source": "FRED"
     },
@@ -1365,7 +1365,7 @@
       "previous_date": "2026-12-30",
       "previous_value": 0.6,
       "change": 0.15000000000000002,
-      "age_days": 1,
+      "age_days": 2,
       "status": "ok",
       "source": "FRED"
     },
@@ -1375,7 +1375,7 @@
       "previous_date": "2026-12-16",
       "previous_value": 19922.5018,
       "change": 102.43990000000122,
-      "age_days": 9,
+      "age_days": 10,
       "status": "ok",
       "source": "FRED"
     },
@@ -1385,7 +1385,7 @@
       "previous_date": "2026-12-16",
       "previous_value": 20096.388,
       "change": 91.7280000000028,
-      "age_days": 9,
+      "age_days": 10,
       "status": "ok",
       "source": "FRED"
     },
@@ -1395,7 +1395,7 @@
       "previous_date": "2026-12-18",
       "previous_value": -0.389,
       "change": 0.0030000000000000027,
-      "age_days": 7,
+      "age_days": 8,
       "status": "ok",
       "source": "FRED"
     },
@@ -1405,7 +1405,7 @@
       "previous_date": "2026-07-01",
       "previous_value": 1.8,
       "change": 3.3,
-      "age_days": 92,
+      "age_days": 93,
       "status": "ok",
       "source": "FRED"
     },
@@ -1415,7 +1415,7 @@
       "previous_date": "2026-07-01",
       "previous_value": 6.7,
       "change": -2.7,
-      "age_days": 92,
+      "age_days": 93,
       "status": "ok",
       "source": "FRED"
     },
